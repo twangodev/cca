@@ -20,5 +20,5 @@ For this player, what are all possible numbers of free-throws made and attempted
 that were just made)? (Hint: There are a finite number of solutions)
 
 ## Solution
-Click [here](/files/assets/Take_Home_Quiz_1.pdf) to view the solution.
+Click [here](/files/ap-calculus-bc/assets/Take_Home_Quiz_1.pdf) to view the solution.
 
