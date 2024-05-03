@@ -44,15 +44,3 @@ You must submit me to me no later than Tuesday, May 7th. Your proposal should in
 | Presentation and Explanation (30 points)       | Presentation is engaging, clear, and well-organized. The student effectively explains their choices and responds confidently to questions.                                                                                                 | Presentation is clear and organized, with a good explanation of choices. Responses to questions are adequate but may lack depth.                                                    | Presentation is somewhat clear but poorly organized or explained. Responses to questions are tentative or superficial.                                                     | Presentation is unclear or disorganized with poor explanations and weak responses to questions.                      |
 | Adherence to Project Guidelines (25 points)    | Fully adheres to all project guidelines, including deadlines, format, and content requirements.                                                                                                                                            | Generally adheres to guidelines with minor deviations.                                                                                                                              | Adheres to most guidelines but overlooks or incorrectly implements some aspects.                                                                                           | Fails to adhere to multiple key aspects of the guidelines.                                                           |
 
-
-
-
-
-
-
-
-
-
-
-
-
