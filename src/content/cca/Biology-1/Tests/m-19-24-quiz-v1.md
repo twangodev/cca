@@ -49,7 +49,7 @@
 
 7. In the diagram below, structure E refers to, and male gametes are produced and found on structure _.
 
-    ![flower](/files/Biology-1/Quizzes/assets/flower.png)
+    ![flower](/files/Biology-1/Tests/assets/flower.png)
 
     1. Stigma; D
     2. Style; H
