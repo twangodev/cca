@@ -7,6 +7,7 @@ import rehypeKatexSvelte from 'rehype-katex-svelte';
 import { highlighter } from './src/lib/markdown/highlight.js';
 import { remarkAdmonitions } from './src/lib/markdown/remark-admonitions.js';
 import { rehypeAttrList } from './src/lib/markdown/rehype-attr-list.js';
+import { rehypeEscapeSvelte } from './src/lib/markdown/rehype-escape-svelte.js';
 import { docMarkdownPreprocess } from './src/lib/markdown/preprocess.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -22,7 +23,18 @@ const mdsvexOptions = {
 	// Desmos <iframe> blocks) must pass through untouched.
 	highlight: { highlighter },
 	remarkPlugins: [remarkAdmonitions, remarkMath],
-	rehypePlugins: [rehypeAttrList, rehypeKatexSvelte],
+	rehypePlugins: [
+		rehypeAttrList,
+		// Render KaTeX. `throwOnError: false` makes a single malformed LaTeX
+		// expression degrade to a visible inline error (as MkDocs + MathJax do)
+		// instead of aborting the whole build; `strict: false` silences benign
+		// LaTeX-compat warnings (e.g. `\\` in display mode).
+		[rehypeKatexSvelte, { throwOnError: false, strict: false }],
+		// MUST be last: escape stray `<` / `{` / `}` left in prose TEXT nodes so
+		// the Svelte compiler treats them literally. Runs after KaTeX + Shiki so
+		// their output (already inert HTML / raw nodes) is never touched.
+		rehypeEscapeSvelte
+	],
 	layout: {
 		// Default layout applied to every doc page.
 		_: join(__dirname, 'src/lib/components/doc/DocLayout.svelte')

@@ -1,12 +1,16 @@
 import { transformAdmonitions } from './admonitions.js';
+import { normalizeDisplayMath } from './normalize-math.js';
 
 /**
  * A Svelte preprocessor that runs *before* mdsvex on `.md` / `.svx` files.
  *
  * Responsibilities:
- *   1. Rewrite MkDocs/Material admonitions into marked blockquotes (so they
+ *   1. Normalize single-line `$$…$$` display math into the block form that
+ *      `remark-math@3` reliably tokenizes (see `normalize-math.js`); otherwise
+ *      the LaTeX leaks to the Svelte compiler and crashes the build.
+ *   2. Rewrite MkDocs/Material admonitions into marked blockquotes (so they
  *      survive CommonMark parsing — see `admonitions.js`).
- *   2. Auto-inject component imports for embeds the highlighter emits
+ *   3. Auto-inject component imports for embeds the highlighter emits
  *      (`<Mermaid />`, `<VegaLite />`), so authored content doesn't need to
  *      import them manually. Imports are only added when the corresponding fence
  *      is present, keeping bundles lean.
@@ -22,7 +26,10 @@ export function docMarkdownPreprocess() {
 		markup({ content, filename }) {
 			if (!filename || !/\.(md|svx)$/.test(filename)) return;
 
-			let code = transformAdmonitions(content);
+			// Normalize display math first (on clean indentation) so any rewritten
+			// `$$…$$` blocks are in place before admonitions add `> ` prefixes.
+			let code = normalizeDisplayMath(content);
+			code = transformAdmonitions(code);
 
 			/** @type {string[]} */
 			const imports = [];
