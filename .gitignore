@@ -25,6 +25,11 @@ Thumbs.db
 !.env.example
 !.env.test
 
+# wrangler dev (local Worker preview) secrets
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*

@@ -8,6 +8,12 @@
 		"binding": "ASSETS",
 		"directory": ".svelte-kit/cloudflare"
 	},
+	"r2_buckets": [
+		{
+			"binding": "FILES",
+			"bucket_name": "cca-files"
+		}
+	],
 	"workers_dev": true,
 	"preview_urls": true
 }
