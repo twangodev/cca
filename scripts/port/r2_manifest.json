@@ -1,0 +1,2564 @@
+[
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/CW5.2.pdf",
+    "key": "AP-Calculus-AB/assets/CW5.2.pdf",
+    "size": 541901,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/CW5.3.pdf",
+    "key": "AP-Calculus-AB/assets/CW5.3.pdf",
+    "size": 515794,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/ECS2.pdf",
+    "key": "AP-Calculus-AB/assets/ECS2.pdf",
+    "size": 3131191,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ1.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ1.pdf",
+    "size": 493671,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ12.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ12.pdf",
+    "size": 522903,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ13.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ13.pdf",
+    "size": 675833,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ14-15.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ14-15.pdf",
+    "size": 1387404,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ16.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ16.pdf",
+    "size": 664150,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ17-18-19.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ17-18-19.pdf",
+    "size": 2177619,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ2.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ2.pdf",
+    "size": 643804,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ20-21.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ20-21.pdf",
+    "size": 1076965,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ22.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ22.pdf",
+    "size": 696224,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ23.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ23.pdf",
+    "size": 573124,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ24-25.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ24-25.pdf",
+    "size": 1045036,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ26-30.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ26-30.pdf",
+    "size": 1146287,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ27-28.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ27-28.pdf",
+    "size": 1528378,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ29.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ29.pdf",
+    "size": 754288,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ3.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ3.pdf",
+    "size": 865115,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ31.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ31.pdf",
+    "size": 528180,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ32.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ32.pdf",
+    "size": 754474,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ33.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ33.pdf",
+    "size": 644086,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ34-35.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ34-35.pdf",
+    "size": 1067412,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ37.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ37.pdf",
+    "size": 601126,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ38.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ38.pdf",
+    "size": 760395,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ39.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ39.pdf",
+    "size": 383243,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ40.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ40.pdf",
+    "size": 435195,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ41.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ41.pdf",
+    "size": 474374,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ42.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ42.pdf",
+    "size": 478224,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ43.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ43.pdf",
+    "size": 850069,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ7-8.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ7-8.pdf",
+    "size": 1041135,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/FRQ9-10-11.pdf",
+    "key": "AP-Calculus-AB/assets/FRQ9-10-11.pdf",
+    "size": 1684256,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW-Derivatives.pdf",
+    "key": "AP-Calculus-AB/assets/HW-Derivatives.pdf",
+    "size": 1052838,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.4.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.4.pdf",
+    "size": 419717,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.5A.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.5A.pdf",
+    "size": 266709,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.5B.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.5B.pdf",
+    "size": 330389,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.5C.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.5C.pdf",
+    "size": 476959,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.6A.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.6A.pdf",
+    "size": 997270,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.6B.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.6B.pdf",
+    "size": 672122,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.7A.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.7A.pdf",
+    "size": 836205,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.7B.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.7B.pdf",
+    "size": 840697,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.8A.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.8A.pdf",
+    "size": 566804,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW1.8B.pdf",
+    "key": "AP-Calculus-AB/assets/HW1.8B.pdf",
+    "size": 764215,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.1A.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.1A.pdf",
+    "size": 739138,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.1B.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.1B.pdf",
+    "size": 288881,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.2A.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.2A.pdf",
+    "size": 199166,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.2B.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.2B.pdf",
+    "size": 451005,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.3A.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.3A.pdf",
+    "size": 269001,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.3B.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.3B.pdf",
+    "size": 694945,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.4A.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.4A.pdf",
+    "size": 535182,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.4B.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.4B.pdf",
+    "size": 832633,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.5A.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.5A.pdf",
+    "size": 517576,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.5B.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.5B.pdf",
+    "size": 631453,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.6A.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.6A.pdf",
+    "size": 496644,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.6B.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.6B.pdf",
+    "size": 808893,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.7.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.7.pdf",
+    "size": 792286,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.8A.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.8A.pdf",
+    "size": 236255,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.8B.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.8B.pdf",
+    "size": 649451,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW2.9.pdf",
+    "key": "AP-Calculus-AB/assets/HW2.9.pdf",
+    "size": 527470,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.1.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.1.pdf",
+    "size": 432469,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.2.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.2.pdf",
+    "size": 1013699,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.3A.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.3A.pdf",
+    "size": 2115321,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.3B.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.3B.pdf",
+    "size": 1847492,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.4.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.4.pdf",
+    "size": 1557781,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.5.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.5.pdf",
+    "size": 1399833,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.7.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.7.pdf",
+    "size": 2678030,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.8.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.8.pdf",
+    "size": 1070488,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW3.9.pdf",
+    "key": "AP-Calculus-AB/assets/HW3.9.pdf",
+    "size": 1401998,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.1A.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.1A.pdf",
+    "size": 891793,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.1B.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.1B.pdf",
+    "size": 1562474,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.1C.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.1C.pdf",
+    "size": 1609247,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.2A.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.2A.pdf",
+    "size": 835015,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.2B.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.2B.pdf",
+    "size": 891887,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.2C.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.2C.pdf",
+    "size": 886883,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.3.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.3.pdf",
+    "size": 1416611,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.4A.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.4A.pdf",
+    "size": 992366,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.4B.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.4B.pdf",
+    "size": 954515,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.5A.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.5A.pdf",
+    "size": 1784535,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW4.5B.pdf",
+    "key": "AP-Calculus-AB/assets/HW4.5B.pdf",
+    "size": 1731955,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW5.1.pdf",
+    "key": "AP-Calculus-AB/assets/HW5.1.pdf",
+    "size": 1713745,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW5.2A.pdf",
+    "key": "AP-Calculus-AB/assets/HW5.2A.pdf",
+    "size": 873420,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW5.2B.pdf",
+    "key": "AP-Calculus-AB/assets/HW5.2B.pdf",
+    "size": 1333789,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW5.2C.pdf",
+    "key": "AP-Calculus-AB/assets/HW5.2C.pdf",
+    "size": 896305,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW5.2D.pdf",
+    "key": "AP-Calculus-AB/assets/HW5.2D.pdf",
+    "size": 1388416,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW6.4.pdf",
+    "key": "AP-Calculus-AB/assets/HW6.4.pdf",
+    "size": 593147,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW6.6.pdf",
+    "key": "AP-Calculus-AB/assets/HW6.6.pdf",
+    "size": 531492,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW6.8.pdf",
+    "key": "AP-Calculus-AB/assets/HW6.8.pdf",
+    "size": 877039,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_1.pdf",
+    "key": "AP-Calculus-AB/assets/HW_1.pdf",
+    "size": 974503,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_10.pdf",
+    "key": "AP-Calculus-AB/assets/HW_10.pdf",
+    "size": 1187023,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_11.pdf",
+    "key": "AP-Calculus-AB/assets/HW_11.pdf",
+    "size": 1019036,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_12.pdf",
+    "key": "AP-Calculus-AB/assets/HW_12.pdf",
+    "size": 899488,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_13.pdf",
+    "key": "AP-Calculus-AB/assets/HW_13.pdf",
+    "size": 1157407,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_2.pdf",
+    "key": "AP-Calculus-AB/assets/HW_2.pdf",
+    "size": 963331,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_3.pdf",
+    "key": "AP-Calculus-AB/assets/HW_3.pdf",
+    "size": 1389926,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_4.pdf",
+    "key": "AP-Calculus-AB/assets/HW_4.pdf",
+    "size": 1238627,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_5.pdf",
+    "key": "AP-Calculus-AB/assets/HW_5.pdf",
+    "size": 2185421,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_6.pdf",
+    "key": "AP-Calculus-AB/assets/HW_6.pdf",
+    "size": 1267985,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_7.pdf",
+    "key": "AP-Calculus-AB/assets/HW_7.pdf",
+    "size": 1202571,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_8.pdf",
+    "key": "AP-Calculus-AB/assets/HW_8.pdf",
+    "size": 1246240,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/HW_9.pdf",
+    "key": "AP-Calculus-AB/assets/HW_9.pdf",
+    "size": 1412130,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/Practice-FTC.pdf",
+    "key": "AP-Calculus-AB/assets/Practice-FTC.pdf",
+    "size": 623990,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/Practice-Integrals.pdf",
+    "key": "AP-Calculus-AB/assets/Practice-Integrals.pdf",
+    "size": 1337136,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/Practice-Particle.pdf",
+    "key": "AP-Calculus-AB/assets/Practice-Particle.pdf",
+    "size": 330425,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-AB/assets/Practice-Velocity.pdf",
+    "key": "AP-Calculus-AB/assets/Practice-Velocity.pdf",
+    "size": 569159,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-BC/Assignments/limits-review.pdf",
+    "key": "AP-Calculus-BC/Assignments/limits-review.pdf",
+    "size": 2182418,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-BC/Take-Home-Quizzes/cone.svg",
+    "key": "AP-Calculus-BC/Take-Home-Quizzes/cone.svg",
+    "size": 13863,
+    "content_type": "image/svg+xml"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-BC/Take-Home-Quizzes/cylinder.svg",
+    "key": "AP-Calculus-BC/Take-Home-Quizzes/cylinder.svg",
+    "size": 18880,
+    "content_type": "image/svg+xml"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-BC/assets/take-home-quiz-1.pdf",
+    "key": "AP-Calculus-BC/assets/take-home-quiz-1.pdf",
+    "size": 4168023,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-BC/assets/take-home-quiz-2.pdf",
+    "key": "AP-Calculus-BC/assets/take-home-quiz-2.pdf",
+    "size": 2064276,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-BC/assets/take-home-quiz-3.pdf",
+    "key": "AP-Calculus-BC/assets/take-home-quiz-3.pdf",
+    "size": 2617897,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Calculus-BC/assets/take-home-quiz-4.pdf",
+    "key": "AP-Calculus-BC/assets/take-home-quiz-4.pdf",
+    "size": 2551996,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-English-Literature-and-Composition/Final-Project/visual.jpg",
+    "key": "AP-English-Literature-and-Composition/Final-Project/visual.jpg",
+    "size": 1120909,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-English-Literature-and-Composition/assets/the-fall-of-the-house-of-usher.pdf",
+    "key": "AP-English-Literature-and-Composition/assets/the-fall-of-the-house-of-usher.pdf",
+    "size": 239511,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-11.pdf",
+    "key": "AP-Physics-1/Homework/chapter-11.pdf",
+    "size": 393089,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-16-19.pdf",
+    "key": "AP-Physics-1/Homework/chapter-16-19.pdf",
+    "size": 123921,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-2-p1.pdf",
+    "key": "AP-Physics-1/Homework/chapter-2-p1.pdf",
+    "size": 45027,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-2-p2.pdf",
+    "key": "AP-Physics-1/Homework/chapter-2-p2.pdf",
+    "size": 361150,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-3.pdf",
+    "key": "AP-Physics-1/Homework/chapter-3.pdf",
+    "size": 104466,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-4.pdf",
+    "key": "AP-Physics-1/Homework/chapter-4.pdf",
+    "size": 197555,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-5.pdf",
+    "key": "AP-Physics-1/Homework/chapter-5.pdf",
+    "size": 327780,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-6.pdf",
+    "key": "AP-Physics-1/Homework/chapter-6.pdf",
+    "size": 102549,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-7.pdf",
+    "key": "AP-Physics-1/Homework/chapter-7.pdf",
+    "size": 108142,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Homework/chapter-8.pdf",
+    "key": "AP-Physics-1/Homework/chapter-8.pdf",
+    "size": 151259,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/data-newtons-second-law.pdf",
+    "key": "AP-Physics-1/Labs/data-newtons-second-law.pdf",
+    "size": 84593,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/data-velocity-and-acceleration.pdf",
+    "key": "AP-Physics-1/Labs/data-velocity-and-acceleration.pdf",
+    "size": 292291,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-collisions-and-momentum-virtual.pdf",
+    "key": "AP-Physics-1/Labs/lab-collisions-and-momentum-virtual.pdf",
+    "size": 70317,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-intro-to-circuits.pdf",
+    "key": "AP-Physics-1/Labs/lab-intro-to-circuits.pdf",
+    "size": 134522,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-newtons-second-law.pdf",
+    "key": "AP-Physics-1/Labs/lab-newtons-second-law.pdf",
+    "size": 179978,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-pendulum-virtual.pdf",
+    "key": "AP-Physics-1/Labs/lab-pendulum-virtual.pdf",
+    "size": 125012,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-projectile-motion.pdf",
+    "key": "AP-Physics-1/Labs/lab-projectile-motion.pdf",
+    "size": 116758,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-rolling-race-v2.pdf",
+    "key": "AP-Physics-1/Labs/lab-rolling-race-v2.pdf",
+    "size": 53283,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-rolling-race.pdf",
+    "key": "AP-Physics-1/Labs/lab-rolling-race.pdf",
+    "size": 50810,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-sound.pdf",
+    "key": "AP-Physics-1/Labs/lab-sound.pdf",
+    "size": 42734,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/lab-velocity-and-acceleration.pdf",
+    "key": "AP-Physics-1/Labs/lab-velocity-and-acceleration.pdf",
+    "size": 233333,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Labs/prelab-collisions-and-momentum.pdf",
+    "key": "AP-Physics-1/Labs/prelab-collisions-and-momentum.pdf",
+    "size": 39568,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-11.pdf",
+    "key": "AP-Physics-1/Notes/chapter-11.pdf",
+    "size": 149451,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-12.pdf",
+    "key": "AP-Physics-1/Notes/chapter-12.pdf",
+    "size": 106586,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-2.pdf",
+    "key": "AP-Physics-1/Notes/chapter-2.pdf",
+    "size": 134513,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-3.pdf",
+    "key": "AP-Physics-1/Notes/chapter-3.pdf",
+    "size": 122241,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-4.pdf",
+    "key": "AP-Physics-1/Notes/chapter-4.pdf",
+    "size": 76292,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-5.pdf",
+    "key": "AP-Physics-1/Notes/chapter-5.pdf",
+    "size": 63482,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-6.pdf",
+    "key": "AP-Physics-1/Notes/chapter-6.pdf",
+    "size": 62030,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/chapter-8.pdf",
+    "key": "AP-Physics-1/Notes/chapter-8.pdf",
+    "size": 173981,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Notes/unit-8.pdf",
+    "key": "AP-Physics-1/Notes/unit-8.pdf",
+    "size": 169196,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2015-review-frq.pdf",
+    "key": "AP-Physics-1/Review/2015-review-frq.pdf",
+    "size": 813331,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2016-review-frq.pdf",
+    "key": "AP-Physics-1/Review/2016-review-frq.pdf",
+    "size": 296038,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2016-review-mc.pdf",
+    "key": "AP-Physics-1/Review/2016-review-mc.pdf",
+    "size": 15576,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2017-review-frq.pdf",
+    "key": "AP-Physics-1/Review/2017-review-frq.pdf",
+    "size": 251534,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2017-review-mc.pdf",
+    "key": "AP-Physics-1/Review/2017-review-mc.pdf",
+    "size": 65564,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2018-review-frq.pdf",
+    "key": "AP-Physics-1/Review/2018-review-frq.pdf",
+    "size": 582818,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2018-review-mc.pdf",
+    "key": "AP-Physics-1/Review/2018-review-mc.pdf",
+    "size": 46004,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2019-review-frq.pdf",
+    "key": "AP-Physics-1/Review/2019-review-frq.pdf",
+    "size": 375456,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/2019-review-mc.pdf",
+    "key": "AP-Physics-1/Review/2019-review-mc.pdf",
+    "size": 65775,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Physics-1/Review/mit-review.pdf",
+    "key": "AP-Physics-1/Review/mit-review.pdf",
+    "size": 120394,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Statistics/S1-Final-Project/convenience-sample.csv",
+    "key": "AP-Statistics/S1-Final-Project/convenience-sample.csv",
+    "size": 4146,
+    "content_type": "text/csv"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Statistics/S1-Final-Project/presentation.pdf",
+    "key": "AP-Statistics/S1-Final-Project/presentation.pdf",
+    "size": 784634,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Statistics/S1-Final-Project/s1-report.pdf",
+    "key": "AP-Statistics/S1-Final-Project/s1-report.pdf",
+    "size": 961565,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Statistics/S1-Final-Project/stratified-random-sample.csv",
+    "key": "AP-Statistics/S1-Final-Project/stratified-random-sample.csv",
+    "size": 5642,
+    "content_type": "text/csv"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Statistics/S2-Final-Project/convenience-sample.csv",
+    "key": "AP-Statistics/S2-Final-Project/convenience-sample.csv",
+    "size": 35455,
+    "content_type": "text/csv"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-Statistics/S2-Final-Project/s2-report.pdf",
+    "key": "AP-Statistics/S2-Final-Project/s2-report.pdf",
+    "size": 668856,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-United-States-Government-and-Politics/FRQ-Practice/american-dreams.png",
+    "key": "AP-United-States-Government-and-Politics/FRQ-Practice/american-dreams.png",
+    "size": 104128,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-United-States-Government-and-Politics/FRQ-Practice/government.png",
+    "key": "AP-United-States-Government-and-Politics/FRQ-Practice/government.png",
+    "size": 362055,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-United-States-Government-and-Politics/FRQ-Practice/texan-voting.png",
+    "key": "AP-United-States-Government-and-Politics/FRQ-Practice/texan-voting.png",
+    "size": 376197,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-United-States-Government-and-Politics/assets/republican-supreme-court.png",
+    "key": "AP-United-States-Government-and-Politics/assets/republican-supreme-court.png",
+    "size": 115178,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/AP-United-States-Government-and-Politics/assets/stahler.png",
+    "key": "AP-United-States-Government-and-Politics/assets/stahler.png",
+    "size": 582395,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Algebra-2-Honors/additional-topics.pdf",
+    "key": "Algebra-2-Honors/additional-topics.pdf",
+    "size": 980211,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Algebra-2-Honors/cheat-sheet.pdf",
+    "key": "Algebra-2-Honors/cheat-sheet.pdf",
+    "size": 83942,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Algebra-2-Honors/final-notes.pdf",
+    "key": "Algebra-2-Honors/final-notes.pdf",
+    "size": 1221913,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Algebra-2-Honors/notes.pdf",
+    "key": "Algebra-2-Honors/notes.pdf",
+    "size": 1169979,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/adp.png",
+    "key": "Biology-1/Tests/assets/adp.png",
+    "size": 6766,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/chloroplast.png",
+    "key": "Biology-1/Tests/assets/chloroplast.png",
+    "size": 63870,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/cladogram-1.png",
+    "key": "Biology-1/Tests/assets/cladogram-1.png",
+    "size": 6128827,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/cladogram-2.png",
+    "key": "Biology-1/Tests/assets/cladogram-2.png",
+    "size": 3508267,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/diagram.png",
+    "key": "Biology-1/Tests/assets/diagram.png",
+    "size": 48795,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/dna-replication.png",
+    "key": "Biology-1/Tests/assets/dna-replication.png",
+    "size": 133522,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/flower.png",
+    "key": "Biology-1/Tests/assets/flower.png",
+    "size": 197821,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/graph.png",
+    "key": "Biology-1/Tests/assets/graph.png",
+    "size": 19134,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/inheritance-1.jpg",
+    "key": "Biology-1/Tests/assets/inheritance-1.jpg",
+    "size": 183296,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/inheritance-2.png",
+    "key": "Biology-1/Tests/assets/inheritance-2.png",
+    "size": 4762594,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/inheritance-3.png",
+    "key": "Biology-1/Tests/assets/inheritance-3.png",
+    "size": 18822,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/inheritance-4.png",
+    "key": "Biology-1/Tests/assets/inheritance-4.png",
+    "size": 57505,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/karyotype.png",
+    "key": "Biology-1/Tests/assets/karyotype.png",
+    "size": 2136232,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/meiosis-1.png",
+    "key": "Biology-1/Tests/assets/meiosis-1.png",
+    "size": 12027,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/metaphase.png",
+    "key": "Biology-1/Tests/assets/metaphase.png",
+    "size": 444139,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/mitochondria-1.png",
+    "key": "Biology-1/Tests/assets/mitochondria-1.png",
+    "size": 52457,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/mitochondria-2.png",
+    "key": "Biology-1/Tests/assets/mitochondria-2.png",
+    "size": 31212,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Tests/assets/terrarium.png",
+    "key": "Biology-1/Tests/assets/terrarium.png",
+    "size": 290484,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Unit-2-The-Cell/hypertonic.svg",
+    "key": "Biology-1/Unit-2-The-Cell/hypertonic.svg",
+    "size": 24390,
+    "content_type": "image/svg+xml"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-1/Unit-2-The-Cell/nondisjunction.svg",
+    "key": "Biology-1/Unit-2-The-Cell/nondisjunction.svg",
+    "size": 54414,
+    "content_type": "image/svg+xml"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-7/Notes/mb-test-notes.pdf",
+    "key": "Biology-7/Notes/mb-test-notes.pdf",
+    "size": 66389,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Biology-7/ma-u2-review.pdf",
+    "key": "Biology-7/ma-u2-review.pdf",
+    "size": 172451,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Economics/assets/kidney-dialysis-assignment.pdf",
+    "key": "Economics/assets/kidney-dialysis-assignment.pdf",
+    "size": 288399,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Economics/assets/production-possibility-curve.jpg",
+    "key": "Economics/assets/production-possibility-curve.jpg",
+    "size": 18961,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/8-Step-Grammar/direct-objects.pdf",
+    "key": "English-1-Honors/8-Step-Grammar/direct-objects.pdf",
+    "size": 161966,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/8-Step-Grammar/indirect-objects.pdf",
+    "key": "English-1-Honors/8-Step-Grammar/indirect-objects.pdf",
+    "size": 108511,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/8-Step-Grammar/objective-complements.pdf",
+    "key": "English-1-Honors/8-Step-Grammar/objective-complements.pdf",
+    "size": 117523,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/8-Step-Grammar/prepositional-phrases.pdf",
+    "key": "English-1-Honors/8-Step-Grammar/prepositional-phrases.pdf",
+    "size": 138700,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/8-Step-Grammar/subjects.pdf",
+    "key": "English-1-Honors/8-Step-Grammar/subjects.pdf",
+    "size": 164005,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/8-Step-Grammar/verb-phrases.pdf",
+    "key": "English-1-Honors/8-Step-Grammar/verb-phrases.pdf",
+    "size": 156515,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Animal-Farm/Squealer-Speech-Analysis/ch-3.pdf",
+    "key": "English-1-Honors/Animal-Farm/Squealer-Speech-Analysis/ch-3.pdf",
+    "size": 128637,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Animal-Farm/Squealer-Speech-Analysis/ch-5.pdf",
+    "key": "English-1-Honors/Animal-Farm/Squealer-Speech-Analysis/ch-5.pdf",
+    "size": 133986,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Animal-Farm/Squealer-Speech-Analysis/ch-6.pdf",
+    "key": "English-1-Honors/Animal-Farm/Squealer-Speech-Analysis/ch-6.pdf",
+    "size": 135523,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Finals/s1-final-exam.pdf",
+    "key": "English-1-Honors/Finals/s1-final-exam.pdf",
+    "size": 127653,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Great-Expectations/analytical-notes.pdf",
+    "key": "English-1-Honors/Great-Expectations/analytical-notes.pdf",
+    "size": 35583,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Great-Expectations/analytical-paragraph.pdf",
+    "key": "English-1-Honors/Great-Expectations/analytical-paragraph.pdf",
+    "size": 51539,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Great-Expectations/c1-c7-style-analysis-worksheet.pdf",
+    "key": "English-1-Honors/Great-Expectations/c1-c7-style-analysis-worksheet.pdf",
+    "size": 360362,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Great-Expectations/c15-c21.pdf",
+    "key": "English-1-Honors/Great-Expectations/c15-c21.pdf",
+    "size": 43514,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Great-Expectations/c22-c28.pdf",
+    "key": "English-1-Honors/Great-Expectations/c22-c28.pdf",
+    "size": 47329,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Night/dialectical-journal.pdf",
+    "key": "English-1-Honors/Night/dialectical-journal.pdf",
+    "size": 112393,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Night/genocide-presentation-notes.pdf",
+    "key": "English-1-Honors/Night/genocide-presentation-notes.pdf",
+    "size": 92432,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Persepolis/Reading-Questions/c1-c6.pdf",
+    "key": "English-1-Honors/Persepolis/Reading-Questions/c1-c6.pdf",
+    "size": 61904,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Persepolis/Reading-Questions/c14-c19.pdf",
+    "key": "English-1-Honors/Persepolis/Reading-Questions/c14-c19.pdf",
+    "size": 62814,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Persepolis/Reading-Questions/c7-c13.pdf",
+    "key": "English-1-Honors/Persepolis/Reading-Questions/c7-c13.pdf",
+    "size": 65974,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/a1-literary-analysis.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/a1-literary-analysis.pdf",
+    "size": 50709,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/a1-s1-a.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/a1-s1-a.pdf",
+    "size": 119901,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/a1-s1-b.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/a1-s1-b.pdf",
+    "size": 70298,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/a2-literary-analysis.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/a2-literary-analysis.pdf",
+    "size": 69119,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/a2-s3-close-reading.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/a2-s3-close-reading.pdf",
+    "size": 37364,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/a3-irony-handout.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/a3-irony-handout.pdf",
+    "size": 51473,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/a3-jigsaw-questions.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/a3-jigsaw-questions.pdf",
+    "size": 52212,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/blame-essay.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/blame-essay.pdf",
+    "size": 61309,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/conflict-and-problems-in-romeo-and-juliet.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/conflict-and-problems-in-romeo-and-juliet.pdf",
+    "size": 66598,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/prologue-translation-sheet.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/prologue-translation-sheet.pdf",
+    "size": 100591,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/Romeo-and-Juliet/who-is-to-blame.pdf",
+    "key": "English-1-Honors/Romeo-and-Juliet/who-is-to-blame.pdf",
+    "size": 55695,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/English-1-Honors/The-Odyssey/packet.pdf",
+    "key": "English-1-Honors/The-Odyssey/packet.pdf",
+    "size": 126414,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/convergent-boundaries.png",
+    "key": "General-Science-6/assets/convergent-boundaries.png",
+    "size": 56535,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/desert.png",
+    "key": "General-Science-6/assets/desert.png",
+    "size": 192133,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/divergent-boundaries.png",
+    "key": "General-Science-6/assets/divergent-boundaries.png",
+    "size": 19007,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/earths-energy-budget.png",
+    "key": "General-Science-6/assets/earths-energy-budget.png",
+    "size": 582297,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/faults.png",
+    "key": "General-Science-6/assets/faults.png",
+    "size": 206160,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/folding.png",
+    "key": "General-Science-6/assets/folding.png",
+    "size": 262242,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/rock-cycle.png",
+    "key": "General-Science-6/assets/rock-cycle.png",
+    "size": 69662,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/sand-erosion.png",
+    "key": "General-Science-6/assets/sand-erosion.png",
+    "size": 380412,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/tilting.png",
+    "key": "General-Science-6/assets/tilting.png",
+    "size": 24939,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/General-Science-6/assets/transform-boundaries.png",
+    "key": "General-Science-6/assets/transform-boundaries.png",
+    "size": 19594,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Geometry/c1-review-hw.pdf",
+    "key": "Geometry/c1-review-hw.pdf",
+    "size": 79274,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Geometry/cheat-sheet.pdf",
+    "key": "Geometry/cheat-sheet.pdf",
+    "size": 267361,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Geometry/finals-1-study-guide.pdf",
+    "key": "Geometry/finals-1-study-guide.pdf",
+    "size": 3353083,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Current-Events/1-massachusetts.pdf",
+    "key": "History-6/Current-Events/1-massachusetts.pdf",
+    "size": 52957,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Current-Events/2-arizona.pdf",
+    "key": "History-6/Current-Events/2-arizona.pdf",
+    "size": 53846,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Current-Events/3-arizona.pdf",
+    "key": "History-6/Current-Events/3-arizona.pdf",
+    "size": 50843,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Current-Events/4-arizona.pdf",
+    "key": "History-6/Current-Events/4-arizona.pdf",
+    "size": 52770,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Notes/ancient-china.pdf",
+    "key": "History-6/Notes/ancient-china.pdf",
+    "size": 40782,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Notes/ancient-greece.pdf",
+    "key": "History-6/Notes/ancient-greece.pdf",
+    "size": 65861,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Notes/ancient-india.pdf",
+    "key": "History-6/Notes/ancient-india.pdf",
+    "size": 45624,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-6/Notes/israel.pdf",
+    "key": "History-6/Notes/israel.pdf",
+    "size": 48206,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/1.pdf",
+    "key": "History-7/Current-Events/Countries/1.pdf",
+    "size": 43272,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/2.pdf",
+    "key": "History-7/Current-Events/Countries/2.pdf",
+    "size": 43338,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/3.pdf",
+    "key": "History-7/Current-Events/Countries/3.pdf",
+    "size": 43471,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/4.pdf",
+    "key": "History-7/Current-Events/Countries/4.pdf",
+    "size": 40828,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/5.pdf",
+    "key": "History-7/Current-Events/Countries/5.pdf",
+    "size": 42740,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/6.pdf",
+    "key": "History-7/Current-Events/Countries/6.pdf",
+    "size": 48798,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/7.pdf",
+    "key": "History-7/Current-Events/Countries/7.pdf",
+    "size": 43765,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/8.pdf",
+    "key": "History-7/Current-Events/Countries/8.pdf",
+    "size": 44364,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/Countries/9.pdf",
+    "key": "History-7/Current-Events/Countries/9.pdf",
+    "size": 47561,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/States/1.pdf",
+    "key": "History-7/Current-Events/States/1.pdf",
+    "size": 45213,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/History-7/Current-Events/States/2.pdf",
+    "key": "History-7/Current-Events/States/2.pdf",
+    "size": 41488,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/1.4-1.jpg",
+    "key": "Precalculus-Honors/assets/1.4-1.jpg",
+    "size": 5532683,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/1.4-2.jpg",
+    "key": "Precalculus-Honors/assets/1.4-2.jpg",
+    "size": 4870615,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/1.5.jpg",
+    "key": "Precalculus-Honors/assets/1.5.jpg",
+    "size": 5223825,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/1.6-1.jpg",
+    "key": "Precalculus-Honors/assets/1.6-1.jpg",
+    "size": 5832442,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/1.6-2.jpg",
+    "key": "Precalculus-Honors/assets/1.6-2.jpg",
+    "size": 5783190,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/1.7-1.jpg",
+    "key": "Precalculus-Honors/assets/1.7-1.jpg",
+    "size": 5693564,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/1.7-2.jpg",
+    "key": "Precalculus-Honors/assets/1.7-2.jpg",
+    "size": 5793973,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.2-1.jpg",
+    "key": "Precalculus-Honors/assets/10.2-1.jpg",
+    "size": 4426062,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.2-2.jpg",
+    "key": "Precalculus-Honors/assets/10.2-2.jpg",
+    "size": 4049485,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.3-1.jpg",
+    "key": "Precalculus-Honors/assets/10.3-1.jpg",
+    "size": 3937520,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.3-2.jpg",
+    "key": "Precalculus-Honors/assets/10.3-2.jpg",
+    "size": 3866911,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.4.jpg",
+    "key": "Precalculus-Honors/assets/10.4.jpg",
+    "size": 3702203,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.5-1.jpg",
+    "key": "Precalculus-Honors/assets/10.5-1.jpg",
+    "size": 4545303,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.5-2.jpg",
+    "key": "Precalculus-Honors/assets/10.5-2.jpg",
+    "size": 4410261,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.6A.jpg",
+    "key": "Precalculus-Honors/assets/10.6A.jpg",
+    "size": 4863516,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.6B-1.jpg",
+    "key": "Precalculus-Honors/assets/10.6B-1.jpg",
+    "size": 4666264,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.6B-2.jpg",
+    "key": "Precalculus-Honors/assets/10.6B-2.jpg",
+    "size": 4194964,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.7A.jpg",
+    "key": "Precalculus-Honors/assets/10.7A.jpg",
+    "size": 4714897,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.7B.jpg",
+    "key": "Precalculus-Honors/assets/10.7B.jpg",
+    "size": 4661719,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.8-1.jpg",
+    "key": "Precalculus-Honors/assets/10.8-1.jpg",
+    "size": 4781852,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/10.8-2.jpg",
+    "key": "Precalculus-Honors/assets/10.8-2.jpg",
+    "size": 4384430,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.2.jpg",
+    "key": "Precalculus-Honors/assets/12.2.jpg",
+    "size": 5265534,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.4-1.jpg",
+    "key": "Precalculus-Honors/assets/12.4-1.jpg",
+    "size": 5702294,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.4-2.jpg",
+    "key": "Precalculus-Honors/assets/12.4-2.jpg",
+    "size": 5444033,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.5-1.jpg",
+    "key": "Precalculus-Honors/assets/12.5-1.jpg",
+    "size": 6303588,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.5-2.jpg",
+    "key": "Precalculus-Honors/assets/12.5-2.jpg",
+    "size": 6283613,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.5A-1.jpg",
+    "key": "Precalculus-Honors/assets/12.5A-1.jpg",
+    "size": 4422152,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.5A-2.jpg",
+    "key": "Precalculus-Honors/assets/12.5A-2.jpg",
+    "size": 4311769,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.6-1.jpg",
+    "key": "Precalculus-Honors/assets/12.6-1.jpg",
+    "size": 4592291,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.6-2.jpg",
+    "key": "Precalculus-Honors/assets/12.6-2.jpg",
+    "size": 3779884,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.7.jpg",
+    "key": "Precalculus-Honors/assets/12.7.jpg",
+    "size": 4187577,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.8.jpg",
+    "key": "Precalculus-Honors/assets/12.8.jpg",
+    "size": 5265561,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.9-1.jpg",
+    "key": "Precalculus-Honors/assets/12.9-1.jpg",
+    "size": 5817711,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/12.9-2.jpg",
+    "key": "Precalculus-Honors/assets/12.9-2.jpg",
+    "size": 6154517,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.1.jpg",
+    "key": "Precalculus-Honors/assets/13.1.jpg",
+    "size": 5575320,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.2.jpg",
+    "key": "Precalculus-Honors/assets/13.2.jpg",
+    "size": 5469089,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.3.jpg",
+    "key": "Precalculus-Honors/assets/13.3.jpg",
+    "size": 4828711,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.4-1.jpg",
+    "key": "Precalculus-Honors/assets/13.4-1.jpg",
+    "size": 5380650,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.4-2.jpg",
+    "key": "Precalculus-Honors/assets/13.4-2.jpg",
+    "size": 5649083,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.5.jpg",
+    "key": "Precalculus-Honors/assets/13.5.jpg",
+    "size": 5409026,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.6.jpg",
+    "key": "Precalculus-Honors/assets/13.6.jpg",
+    "size": 6018852,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.7-1.jpg",
+    "key": "Precalculus-Honors/assets/13.7-1.jpg",
+    "size": 5658363,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/13.7-2.jpg",
+    "key": "Precalculus-Honors/assets/13.7-2.jpg",
+    "size": 4992421,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/14.1-1.jpg",
+    "key": "Precalculus-Honors/assets/14.1-1.jpg",
+    "size": 4657300,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/14.1-2.jpg",
+    "key": "Precalculus-Honors/assets/14.1-2.jpg",
+    "size": 4591704,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/14.2.jpg",
+    "key": "Precalculus-Honors/assets/14.2.jpg",
+    "size": 3812311,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/14.3.jpg",
+    "key": "Precalculus-Honors/assets/14.3.jpg",
+    "size": 4942211,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/14.4.jpg",
+    "key": "Precalculus-Honors/assets/14.4.jpg",
+    "size": 4880371,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/14.5-1.jpg",
+    "key": "Precalculus-Honors/assets/14.5-1.jpg",
+    "size": 4552078,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/14.5-2.jpg",
+    "key": "Precalculus-Honors/assets/14.5-2.jpg",
+    "size": 4767667,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/16.4.jpg",
+    "key": "Precalculus-Honors/assets/16.4.jpg",
+    "size": 5224384,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/16.5.jpg",
+    "key": "Precalculus-Honors/assets/16.5.jpg",
+    "size": 5360131,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/16.6.jpg",
+    "key": "Precalculus-Honors/assets/16.6.jpg",
+    "size": 4620245,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/17.1.jpg",
+    "key": "Precalculus-Honors/assets/17.1.jpg",
+    "size": 5500642,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/17.2.jpg",
+    "key": "Precalculus-Honors/assets/17.2.jpg",
+    "size": 5501834,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/17.3.jpg",
+    "key": "Precalculus-Honors/assets/17.3.jpg",
+    "size": 4971041,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/17.4.jpg",
+    "key": "Precalculus-Honors/assets/17.4.jpg",
+    "size": 5501646,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.1-1.jpg",
+    "key": "Precalculus-Honors/assets/2.1-1.jpg",
+    "size": 6194969,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.1-2.jpg",
+    "key": "Precalculus-Honors/assets/2.1-2.jpg",
+    "size": 5972061,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.2-1.jpg",
+    "key": "Precalculus-Honors/assets/2.2-1.jpg",
+    "size": 5202428,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.2-2.jpg",
+    "key": "Precalculus-Honors/assets/2.2-2.jpg",
+    "size": 4975374,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.2-3.jpg",
+    "key": "Precalculus-Honors/assets/2.2-3.jpg",
+    "size": 4878574,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.3-1.jpg",
+    "key": "Precalculus-Honors/assets/2.3-1.jpg",
+    "size": 5517813,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.3-2.jpg",
+    "key": "Precalculus-Honors/assets/2.3-2.jpg",
+    "size": 5888661,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.4-1.jpg",
+    "key": "Precalculus-Honors/assets/2.4-1.jpg",
+    "size": 5780679,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.4-2.jpg",
+    "key": "Precalculus-Honors/assets/2.4-2.jpg",
+    "size": 5842469,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/2.4-3.jpg",
+    "key": "Precalculus-Honors/assets/2.4-3.jpg",
+    "size": 5569294,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.1-1.jpg",
+    "key": "Precalculus-Honors/assets/3.1-1.jpg",
+    "size": 5155867,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.1-2.jpg",
+    "key": "Precalculus-Honors/assets/3.1-2.jpg",
+    "size": 4524765,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.2.jpg",
+    "key": "Precalculus-Honors/assets/3.2.jpg",
+    "size": 5606623,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.3.jpg",
+    "key": "Precalculus-Honors/assets/3.3.jpg",
+    "size": 4395245,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.4A-1.jpg",
+    "key": "Precalculus-Honors/assets/3.4A-1.jpg",
+    "size": 5283993,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.4A-2.jpg",
+    "key": "Precalculus-Honors/assets/3.4A-2.jpg",
+    "size": 5144730,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.4B.jpg",
+    "key": "Precalculus-Honors/assets/3.4B.jpg",
+    "size": 4877287,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.5-1.jpg",
+    "key": "Precalculus-Honors/assets/3.5-1.jpg",
+    "size": 5341185,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.5-2.jpg",
+    "key": "Precalculus-Honors/assets/3.5-2.jpg",
+    "size": 4672454,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/3.6.jpg",
+    "key": "Precalculus-Honors/assets/3.6.jpg",
+    "size": 5920411,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.1-1.jpg",
+    "key": "Precalculus-Honors/assets/4.1-1.jpg",
+    "size": 6320106,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.1-2.jpg",
+    "key": "Precalculus-Honors/assets/4.1-2.jpg",
+    "size": 5897929,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.2.jpg",
+    "key": "Precalculus-Honors/assets/4.2.jpg",
+    "size": 5341028,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.4-1.jpg",
+    "key": "Precalculus-Honors/assets/4.4-1.jpg",
+    "size": 5626050,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.4-2.jpg",
+    "key": "Precalculus-Honors/assets/4.4-2.jpg",
+    "size": 5273467,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.5-1.jpg",
+    "key": "Precalculus-Honors/assets/4.5-1.jpg",
+    "size": 5866610,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.5-2.jpg",
+    "key": "Precalculus-Honors/assets/4.5-2.jpg",
+    "size": 5693849,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.6-1.jpg",
+    "key": "Precalculus-Honors/assets/4.6-1.jpg",
+    "size": 5466439,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.6-2.jpg",
+    "key": "Precalculus-Honors/assets/4.6-2.jpg",
+    "size": 5373076,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.7A.jpg",
+    "key": "Precalculus-Honors/assets/4.7A.jpg",
+    "size": 4931476,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.7B-1.jpg",
+    "key": "Precalculus-Honors/assets/4.7B-1.jpg",
+    "size": 5841831,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/4.7B-2.jpg",
+    "key": "Precalculus-Honors/assets/4.7B-2.jpg",
+    "size": 5022893,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/5.1.jpg",
+    "key": "Precalculus-Honors/assets/5.1.jpg",
+    "size": 5663849,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/5.3.jpg",
+    "key": "Precalculus-Honors/assets/5.3.jpg",
+    "size": 4915071,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/5.4.jpg",
+    "key": "Precalculus-Honors/assets/5.4.jpg",
+    "size": 4692804,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/5.5.jpg",
+    "key": "Precalculus-Honors/assets/5.5.jpg",
+    "size": 5468352,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/5.6.jpg",
+    "key": "Precalculus-Honors/assets/5.6.jpg",
+    "size": 5754007,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/5.7.jpg",
+    "key": "Precalculus-Honors/assets/5.7.jpg",
+    "size": 5764380,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.1-1.jpg",
+    "key": "Precalculus-Honors/assets/6.1-1.jpg",
+    "size": 5436562,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.1-2.jpg",
+    "key": "Precalculus-Honors/assets/6.1-2.jpg",
+    "size": 3780663,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.2-1-1.jpg",
+    "key": "Precalculus-Honors/assets/6.2-1-1.jpg",
+    "size": 5208558,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.2-1-2.jpg",
+    "key": "Precalculus-Honors/assets/6.2-1-2.jpg",
+    "size": 5449441,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.2-2-1.jpg",
+    "key": "Precalculus-Honors/assets/6.2-2-1.jpg",
+    "size": 4879938,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.2-2-2.jpg",
+    "key": "Precalculus-Honors/assets/6.2-2-2.jpg",
+    "size": 4586305,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.3-1-corrected.jpg",
+    "key": "Precalculus-Honors/assets/6.3-1-corrected.jpg",
+    "size": 2435710,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.3-1.jpg",
+    "key": "Precalculus-Honors/assets/6.3-1.jpg",
+    "size": 5388178,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.3-2-1.jpg",
+    "key": "Precalculus-Honors/assets/6.3-2-1.jpg",
+    "size": 4782978,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.3-2-2.jpg",
+    "key": "Precalculus-Honors/assets/6.3-2-2.jpg",
+    "size": 4551454,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.4-1.jpg",
+    "key": "Precalculus-Honors/assets/6.4-1.jpg",
+    "size": 4748072,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.4-2.jpg",
+    "key": "Precalculus-Honors/assets/6.4-2.jpg",
+    "size": 4857422,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/6.5.jpg",
+    "key": "Precalculus-Honors/assets/6.5.jpg",
+    "size": 4505858,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/7.1A.jpg",
+    "key": "Precalculus-Honors/assets/7.1A.jpg",
+    "size": 5946733,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/7.1B.jpg",
+    "key": "Precalculus-Honors/assets/7.1B.jpg",
+    "size": 5077168,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/8.1.jpg",
+    "key": "Precalculus-Honors/assets/8.1.jpg",
+    "size": 4397895,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/8.2.jpg",
+    "key": "Precalculus-Honors/assets/8.2.jpg",
+    "size": 4455384,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/8.3.jpg",
+    "key": "Precalculus-Honors/assets/8.3.jpg",
+    "size": 4778624,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/8.3B.jpg",
+    "key": "Precalculus-Honors/assets/8.3B.jpg",
+    "size": 4766766,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/8.5A.jpg",
+    "key": "Precalculus-Honors/assets/8.5A.jpg",
+    "size": 4474314,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/8.5B.jpg",
+    "key": "Precalculus-Honors/assets/8.5B.jpg",
+    "size": 4224262,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.1A-1.jpg",
+    "key": "Precalculus-Honors/assets/9.1A-1.jpg",
+    "size": 4609975,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.1A-2.jpg",
+    "key": "Precalculus-Honors/assets/9.1A-2.jpg",
+    "size": 4602766,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.1B.jpg",
+    "key": "Precalculus-Honors/assets/9.1B.jpg",
+    "size": 4020872,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.2-1.jpg",
+    "key": "Precalculus-Honors/assets/9.2-1.jpg",
+    "size": 4299481,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.2-2.jpg",
+    "key": "Precalculus-Honors/assets/9.2-2.jpg",
+    "size": 4357126,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.3.jpg",
+    "key": "Precalculus-Honors/assets/9.3.jpg",
+    "size": 4509973,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.4A.jpg",
+    "key": "Precalculus-Honors/assets/9.4A.jpg",
+    "size": 4470311,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.4B.jpg",
+    "key": "Precalculus-Honors/assets/9.4B.jpg",
+    "size": 4594099,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.5A.jpg",
+    "key": "Precalculus-Honors/assets/9.5A.jpg",
+    "size": 3733554,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.5B-1.jpg",
+    "key": "Precalculus-Honors/assets/9.5B-1.jpg",
+    "size": 4303497,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/9.5B-2.jpg",
+    "key": "Precalculus-Honors/assets/9.5B-2.jpg",
+    "size": 4412616,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/exam-demoires-theorem-1.jpg",
+    "key": "Precalculus-Honors/assets/exam-demoires-theorem-1.jpg",
+    "size": 4584548,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/exam-demoires-theorem-2.jpg",
+    "key": "Precalculus-Honors/assets/exam-demoires-theorem-2.jpg",
+    "size": 4211197,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/hw-augmented-matrix.jpg",
+    "key": "Precalculus-Honors/assets/hw-augmented-matrix.jpg",
+    "size": 4761056,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/hw-fahfah-xaxa.jpg",
+    "key": "Precalculus-Honors/assets/hw-fahfah-xaxa.jpg",
+    "size": 5780664,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/hw-inverse-matrices.jpg",
+    "key": "Precalculus-Honors/assets/hw-inverse-matrices.jpg",
+    "size": 4477527,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/hw-limits-1-1.jpg",
+    "key": "Precalculus-Honors/assets/hw-limits-1-1.jpg",
+    "size": 5537258,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/hw-limits-1-2.jpg",
+    "key": "Precalculus-Honors/assets/hw-limits-1-2.jpg",
+    "size": 5050334,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/hw-limits-2.jpg",
+    "key": "Precalculus-Honors/assets/hw-limits-2.jpg",
+    "size": 5301661,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/hw-vector-practice.jpg",
+    "key": "Precalculus-Honors/assets/hw-vector-practice.jpg",
+    "size": 4278429,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/quiz-function-values.jpg",
+    "key": "Precalculus-Honors/assets/quiz-function-values.jpg",
+    "size": 4109977,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/quiz-trigonometric-expressions.jpg",
+    "key": "Precalculus-Honors/assets/quiz-trigonometric-expressions.jpg",
+    "size": 4395201,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-exponentials-and-logarithms-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-exponentials-and-logarithms-1.jpg",
+    "size": 4282130,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-exponentials-and-logarithms-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-exponentials-and-logarithms-2.jpg",
+    "size": 5046550,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-exponentials-and-logarithms-3.jpg",
+    "key": "Precalculus-Honors/assets/ws-exponentials-and-logarithms-3.jpg",
+    "size": 4465416,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-inverse-1-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-inverse-1-1.jpg",
+    "size": 4538353,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-inverse-1-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-inverse-1-2.jpg",
+    "size": 4268629,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-inverse-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-inverse-2.jpg",
+    "size": 4378255,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-maximum-minimum-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-maximum-minimum-1.jpg",
+    "size": 5244495,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-maximum-minimum-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-maximum-minimum-2.jpg",
+    "size": 5231588,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-navigation.jpg",
+    "key": "Precalculus-Honors/assets/ws-navigation.jpg",
+    "size": 5674286,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-pet-food.jpg",
+    "key": "Precalculus-Honors/assets/ws-pet-food.jpg",
+    "size": 5079990,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-polar-graphs-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-polar-graphs-1.jpg",
+    "size": 4435899,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-polar-graphs-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-polar-graphs-2.jpg",
+    "size": 4401664,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-polar-practice-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-polar-practice-1.jpg",
+    "size": 4295320,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-polar-practice-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-polar-practice-2.jpg",
+    "size": 4322337,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-polar-practice-3.jpg",
+    "key": "Precalculus-Honors/assets/ws-polar-practice-3.jpg",
+    "size": 4499458,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-sample-vector-problems-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-sample-vector-problems-1.jpg",
+    "size": 3955362,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-sample-vector-problems-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-sample-vector-problems-2.jpg",
+    "size": 4054909,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-sample-vector-problems-3.jpg",
+    "key": "Precalculus-Honors/assets/ws-sample-vector-problems-3.jpg",
+    "size": 3656714,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-shifted-conics.jpg",
+    "key": "Precalculus-Honors/assets/ws-shifted-conics.jpg",
+    "size": 5925479,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-trigonometric-2-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-trigonometric-2-1.jpg",
+    "size": 4140743,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-trigonometric-2-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-trigonometric-2-2.jpg",
+    "size": 4380218,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-trigonometric-equations-3.jpg",
+    "key": "Precalculus-Honors/assets/ws-trigonometric-equations-3.jpg",
+    "size": 4412806,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-trigonometry.jpg",
+    "key": "Precalculus-Honors/assets/ws-trigonometry.jpg",
+    "size": 4038075,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-vectors-and-work-1.jpg",
+    "key": "Precalculus-Honors/assets/ws-vectors-and-work-1.jpg",
+    "size": 4949384,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/Precalculus-Honors/assets/ws-vectors-and-work-2.jpg",
+    "key": "Precalculus-Honors/assets/ws-vectors-and-work-2.jpg",
+    "size": 4100326,
+    "content_type": "image/jpeg"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/World-History/djoser.png",
+    "key": "World-History/djoser.png",
+    "size": 273533,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/World-History/kafre.png",
+    "key": "World-History/kafre.png",
+    "size": 232505,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/assets/cca.png",
+    "key": "assets/cca.png",
+    "size": 41359,
+    "content_type": "image/png"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/assets/favicon.ico",
+    "key": "assets/favicon.ico",
+    "size": 15406,
+    "content_type": "image/x-icon"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/assets/the-first-day-annotated.pdf",
+    "key": "assets/the-first-day-annotated.pdf",
+    "size": 587580,
+    "content_type": "application/pdf"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/javascripts/kotlin.js",
+    "key": "javascripts/kotlin.js",
+    "size": 104,
+    "content_type": "text/javascript"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/javascripts/mathjax.js",
+    "key": "javascripts/mathjax.js",
+    "size": 449,
+    "content_type": "text/javascript"
+  },
+  {
+    "local_path": "/home/jding/PycharmProjects/cca/docs/stylesheets/kotlin.css",
+    "key": "stylesheets/kotlin.css",
+    "size": 2705,
+    "content_type": "text/css"
+  }
+]

@@ -28,3 +28,9 @@ Thumbs.db
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Python (content port scripts under scripts/port/)
+__pycache__/
+*.py[cod]
+.venv/
+scripts/port/.venv/
