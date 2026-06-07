@@ -11,7 +11,7 @@
 	"r2_buckets": [
 		{
 			"binding": "FILES",
-			"bucket_name": "cca-files"
+			"bucket_name": "cca"
 		}
 	],
 	"workers_dev": true,
