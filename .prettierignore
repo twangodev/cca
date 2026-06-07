@@ -8,3 +8,8 @@ bun.lockb
 # Miscellaneous
 /static/
 /drizzle/
+
+# Documentation content is raw MkDocs/Material markdown. Prettier reflows it
+# (e.g. de-indents admonition bodies), which corrupts the source the render
+# pipeline depends on. Never format content markdown.
+/src/content/

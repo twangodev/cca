@@ -8,6 +8,9 @@ node_modules
 /.svelte-kit
 /build
 
+# Generated Cloudflare Worker types (run `wrangler types` to regenerate)
+worker-configuration.d.ts
+
 # OS
 .DS_Store
 Thumbs.db
