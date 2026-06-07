@@ -20,6 +20,23 @@ import type { RequestHandler } from './$types';
  */
 const CACHE_CONTROL = 'public, max-age=31536000, immutable';
 
+/**
+ * Parse an HTTP `Range` header into an R2Range POJO (single range only).
+ * We must pass a plain object (not the raw `Headers`) to `bucket.get()` — the
+ * local miniflare R2 proxy cannot serialize a `Headers` instance.
+ */
+function parseRange(header: string | null): R2Range | undefined {
+	if (!header) return undefined;
+	const m = /^bytes=(\d*)-(\d*)$/.exec(header.trim());
+	if (!m) return undefined;
+	const [, startStr, endStr] = m;
+	if (startStr === '' && endStr === '') return undefined;
+	if (startStr === '') return { suffix: Number(endStr) }; // bytes=-N (last N bytes)
+	const offset = Number(startStr);
+	if (endStr === '') return { offset }; // bytes=N- (offset to end)
+	return { offset, length: Number(endStr) - offset + 1 }; // bytes=N-M
+}
+
 export const GET: RequestHandler = async ({ params, request, platform }) => {
 	const key = params.key;
 	if (!key) error(404, 'Not found');
@@ -53,11 +70,9 @@ export const GET: RequestHandler = async ({ params, request, platform }) => {
 		}
 	}
 
-	// 2) Fetch from R2 (honor Range + conditional requests via the raw headers).
-	const object = await bucket.get(key, {
-		range: request.headers,
-		onlyIf: request.headers
-	});
+	// 2) Fetch from R2. Pass a parsed R2Range POJO (never the raw Headers).
+	const range = parseRange(request.headers.get('range'));
+	const object = await bucket.get(key, range ? { range } : undefined);
 
 	if (object === null) error(404, 'Not found');
 
@@ -68,13 +83,14 @@ export const GET: RequestHandler = async ({ params, request, platform }) => {
 	headers.set('accept-ranges', 'bytes');
 	if (object.uploaded) headers.set('last-modified', object.uploaded.toUTCString());
 
-	// onlyIf precondition failed -> R2 returns metadata with no body (304).
-	if (!('body' in object) || !object.body) {
+	// If-None-Match -> 304 (we hold the body but discard it; revalidation is rare
+	// and R2 egress is free).
+	if (ifNoneMatch && ifNoneMatch === object.httpEtag) {
 		return new Response(null, { status: 304, headers });
 	}
 
 	// Range request -> 206 Partial Content (not edge-cached here).
-	if (hasRange && object.range) {
+	if (range && object.range) {
 		const r = object.range as { offset?: number; length?: number };
 		const offset = r.offset ?? 0;
 		const length = r.length ?? object.size - offset;
