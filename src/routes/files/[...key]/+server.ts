@@ -2,26 +2,95 @@ import { error } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 
 /**
- * Asset delivery route (STUB).
+ * Asset delivery from the R2 bucket bound as `FILES` (see wrangler.jsonc).
  *
- * All asset references in the ported markdown point at `/files/<docs-relative-key>`.
- * These will eventually be served from a Cloudflare R2 bucket, gated behind auth
- * (see the allowlist/role schema and the TODO in `hooks.server.ts`).
+ * All ported markdown references assets as `/files/<docs-relative-key>`; this
+ * streams them from R2 with:
+ *   - edge caching via the Cloudflare Cache API (full GETs only),
+ *   - strong ETag + If-None-Match -> 304,
+ *   - Range -> 206 (matters for PDFs / large files).
  *
- * TODO(r2):
- *   1. Add an R2 bucket binding to `wrangler.jsonc`, e.g.
- *        "r2_buckets": [{ "binding": "FILES", "bucket_name": "cca-files" }]
- *      and surface it on `App.Platform.env` (worker-configuration.d.ts).
- *   2. Gate access: reject unauthenticated/unauthorized requests
- *      (`event.locals.user` + allowlist role) before streaming.
- *   3. Fetch the object: `const obj = await platform.env.FILES.get(params.key)`,
- *      stream `obj.body` with proper `Content-Type` / caching / range support.
+ * Access: currently allow-all. Gating is centralized in `hooks.server.ts`
+ * (TODO(auth-gating)) — once the allowlist/role check lands there, every route
+ * including `/files/*` is gated, so no per-route auth is needed here.
  *
- * For now this returns 501 so the build/types are valid and the contract URL
- * shape exists, without 404-ing the markdown that links to `/files/...`.
+ * Cache-Control is long/immutable: an asset's key is its docs path, so content
+ * at a given key is stable. If an asset is re-uploaded under the same key, purge
+ * the cache (or version the path).
  */
-export const GET: RequestHandler = async ({ params }) => {
-	// eslint-disable-next-line @typescript-eslint/no-unused-vars
+const CACHE_CONTROL = 'public, max-age=31536000, immutable';
+
+export const GET: RequestHandler = async ({ params, request, platform }) => {
 	const key = params.key;
-	error(501, 'Asset delivery (R2) is not implemented yet.');
+	if (!key) error(404, 'Not found');
+
+	const bucket = platform?.env?.FILES;
+	if (!bucket) error(500, 'R2 binding (FILES) is unavailable');
+
+	// `caches.default` is a Cloudflare extension not present on the DOM CacheStorage type.
+	const cache = (platform?.caches as { default?: Cache } | undefined)?.default;
+	const hasRange = request.headers.has('range');
+	const ifNoneMatch = request.headers.get('if-none-match');
+
+	// Normalized cache key: drop query + conditional/range headers so every full
+	// GET for a key shares one cache entry.
+	const cacheUrl = new URL(request.url);
+	cacheUrl.search = '';
+	const cacheKey = new Request(cacheUrl.toString(), { method: 'GET' });
+
+	// 1) Edge cache (full GETs only).
+	if (cache && !hasRange) {
+		const hit = await cache.match(cacheKey);
+		if (hit) {
+			if (ifNoneMatch && hit.headers.get('etag') === ifNoneMatch) {
+				const h = new Headers();
+				const etag = hit.headers.get('etag');
+				if (etag) h.set('etag', etag);
+				h.set('cache-control', CACHE_CONTROL);
+				return new Response(null, { status: 304, headers: h });
+			}
+			return hit;
+		}
+	}
+
+	// 2) Fetch from R2 (honor Range + conditional requests via the raw headers).
+	const object = await bucket.get(key, {
+		range: request.headers,
+		onlyIf: request.headers
+	});
+
+	if (object === null) error(404, 'Not found');
+
+	const headers = new Headers();
+	object.writeHttpMetadata(headers);
+	headers.set('etag', object.httpEtag);
+	headers.set('cache-control', CACHE_CONTROL);
+	headers.set('accept-ranges', 'bytes');
+	if (object.uploaded) headers.set('last-modified', object.uploaded.toUTCString());
+
+	// onlyIf precondition failed -> R2 returns metadata with no body (304).
+	if (!('body' in object) || !object.body) {
+		return new Response(null, { status: 304, headers });
+	}
+
+	// Range request -> 206 Partial Content (not edge-cached here).
+	if (hasRange && object.range) {
+		const r = object.range as { offset?: number; length?: number };
+		const offset = r.offset ?? 0;
+		const length = r.length ?? object.size - offset;
+		const end = offset + length - 1;
+		headers.set('content-range', `bytes ${offset}-${end}/${object.size}`);
+		headers.set('content-length', String(length));
+		return new Response(object.body, { status: 206, headers });
+	}
+
+	headers.set('content-length', String(object.size));
+	const response = new Response(object.body, { status: 200, headers });
+
+	// 3) Populate the edge cache without blocking the response.
+	if (cache && !hasRange) {
+		platform?.ctx?.waitUntil(cache.put(cacheKey, response.clone()));
+	}
+
+	return response;
 };
