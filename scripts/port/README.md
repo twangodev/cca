@@ -17,14 +17,14 @@ uses possessive quantifiers).
 
 ## Files
 
-| File | What it does |
-|------|--------------|
-| `port_lib.py` | Shared transform: `.md`-only relocation + asset-link rewrite. Imported by the others. |
-| `port_content.py` | Ports the current `docs/` tree into `src/content/cca/`. |
-| `build_r2_manifest.py` | Walks `docs/` for non-`.md` assets, writes `r2_manifest.json`. |
-| `upload_r2.py` | Uploads manifest assets to R2 (S3 API via boto3). Not run here. |
-| `replay_history.py` | Recreates the authoring git history in a target repo. |
-| `r2_manifest.json` | Generated manifest (committed). |
+| File                   | What it does                                                                          |
+| ---------------------- | ------------------------------------------------------------------------------------- |
+| `port_lib.py`          | Shared transform: `.md`-only relocation + asset-link rewrite. Imported by the others. |
+| `port_content.py`      | Ports the current `docs/` tree into `src/content/cca/`.                               |
+| `build_r2_manifest.py` | Walks `docs/` for non-`.md` assets, writes `r2_manifest.json`.                        |
+| `upload_r2.py`         | Uploads manifest assets to R2 (S3 API via boto3). Not run here.                       |
+| `replay_history.py`    | Recreates the authoring git history in a target repo.                                 |
+| `r2_manifest.json`     | Generated manifest (committed).                                                       |
 
 ## The transform (contract)
 

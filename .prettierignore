@@ -13,3 +13,10 @@ bun.lockb
 # (e.g. de-indents admonition bodies), which corrupts the source the render
 # pipeline depends on. Never format content markdown.
 /src/content/
+
+# Generated files (regenerated unformatted, so don't lint them)
+/scripts/port/r2_manifest.json
+/src/lib/server/db/auth.schema.ts
+
+# Local tooling state
+/.claude/
