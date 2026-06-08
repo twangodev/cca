@@ -18,7 +18,7 @@ ENV_FILE="${1:-.env}"
 [ -f "$ENV_FILE" ] || { echo "error: $ENV_FILE not found" >&2; exit 1; }
 
 # ORIGIN is NOT a secret — it's a plaintext var in wrangler.jsonc.
-KEYS=(DATABASE_URL BETTER_AUTH_SECRET)
+KEYS=(DATABASE_URL BETTER_AUTH_SECRET GOOGLE_CLIENT_ID GOOGLE_CLIENT_SECRET)
 
 for key in "${KEYS[@]}"; do
 	line="$(grep -E "^${key}=" "$ENV_FILE" | head -1 || true)"

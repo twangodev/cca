@@ -1,4 +1,14 @@
-import type { User, Session } from 'better-auth';
+import type { UserWithRole } from 'better-auth/plugins/admin';
+import type { Session } from 'better-auth';
+
+// The admin-plugin columns are nullable in the DB, so getSession returns them as
+// `T | null | undefined`. Widen UserWithRole's narrower types to match.
+type AppUser = Omit<UserWithRole, 'role' | 'banned' | 'banReason' | 'banExpires'> & {
+	role?: string | null;
+	banned?: boolean | null;
+	banReason?: string | null;
+	banExpires?: Date | null;
+};
 
 // See https://svelte.dev/docs/kit/types#app.d.ts
 // for information about these interfaces
@@ -12,7 +22,7 @@ declare global {
 		}
 
 		interface Locals {
-			user?: User;
+			user?: AppUser;
 			session?: Session;
 		}
 

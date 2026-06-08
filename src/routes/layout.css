@@ -69,6 +69,15 @@
 	--color-chart-3: oklch(0.398 0.07 227.392);
 	--color-chart-4: oklch(0.828 0.189 84.429);
 	--color-chart-5: oklch(0.769 0.188 70.08);
+
+	/* Bloom palette — exposed as Tailwind color utilities (bg-bloom-ink, etc.)
+	   for the WebGL/CSS auth background. Values resolve from the --bloom-* tokens
+	   defined per theme below. */
+	--color-bloom-highlight: var(--bloom-highlight);
+	--color-bloom-peak: var(--bloom-peak);
+	--color-bloom-mid: var(--bloom-mid);
+	--color-bloom-deep: var(--bloom-deep);
+	--color-bloom-ink: var(--bloom-ink);
 }
 
 /* Aliases: keep cca's existing token names working against the twango.dev palette */
@@ -76,6 +85,23 @@
 	--color-fg: var(--color-text);
 	--color-fg-muted: var(--color-muted);
 	--color-accent-soft: #e6eef7;
+
+	/*
+	 * Bloom palette (light) — overridden in :root.dark. The WebGL shader and the
+	 * CSS fallback both consume these. "highlight" is the focal point (brightest
+	 * in dark, deepest warm on paper in light); "ink" is the baseline the bloom
+	 * fades into. --bloom-tonemap=1 applies Reinhard compression (right for the
+	 * additive glow-on-black look); =0 skips it so cream baselines aren't crushed.
+	 * Values match ogis-web so the look stays consistent across sites.
+	 */
+	--noise-opacity: 0.12;
+	--bloom-highlight: #f0855e;
+	--bloom-peak: #f7ad8a;
+	--bloom-mid: #fbd0bb;
+	--bloom-deep: #fde7d8;
+	--bloom-ink: #fdf8f1;
+	--bloom-tonemap: 0;
+	--bloom-shadow-floor: 0.88;
 }
 
 :root.dark {
@@ -92,6 +118,15 @@
 	--color-chart-3: oklch(0.769 0.188 70.08);
 	--color-chart-4: oklch(0.627 0.265 303.9);
 	--color-chart-5: oklch(0.645 0.246 16.439);
+
+	/* Bloom palette (dark) — additive ember glow on near-black ink. */
+	--bloom-highlight: #ffa07a;
+	--bloom-peak: #ff5722;
+	--bloom-mid: #c2410c;
+	--bloom-deep: #5a1f0a;
+	--bloom-ink: #030302;
+	--bloom-tonemap: 1;
+	--bloom-shadow-floor: 0.38;
 }
 
 html,

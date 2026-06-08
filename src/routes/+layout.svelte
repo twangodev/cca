@@ -4,6 +4,7 @@
 	import favicon from '$lib/assets/favicon.svg';
 	import type { Snippet } from 'svelte';
 	import { afterNavigate } from '$app/navigation';
+	import { page } from '$app/state';
 	import Sidebar from '$lib/components/doc/Sidebar.svelte';
 	import Toc from '$lib/components/doc/Toc.svelte';
 	import SEO from '$lib/components/SEO.svelte';
@@ -17,6 +18,12 @@
 
 	let mobileNavOpen = $state(false);
 
+	// Auth/admin routes render bare (no docs sidebar/topbar/toc chrome).
+	const bareLayout = $derived.by(() => {
+		const p: string = page.url.pathname.replace(/\/+$/, '') || '/';
+		return p === '/login' || p === '/request-access' || p.startsWith('/admin');
+	});
+
 	// Close the mobile drawer after any navigation completes.
 	afterNavigate(() => {
 		mobileNavOpen = false;
@@ -26,7 +33,10 @@
 <svelte:head><link rel="icon" href={favicon} /></svelte:head>
 <SEO />
 
-<div class="shell">
+{#if bareLayout}
+	{@render children()}
+{:else}
+	<div class="shell">
 	<header class="topbar">
 		<button
 			class="menu-toggle"
@@ -74,7 +84,8 @@
 	<aside class="toc-rail">
 		<Toc />
 	</aside>
-</div>
+	</div>
+{/if}
 
 <style>
 	.shell {
