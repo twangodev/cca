@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { NavNode } from '$lib/content/types';
 	import { site } from '$lib/config';
+	import { ThemeToggle } from '$lib/components/ui';
 	import NavTree from './NavTree.svelte';
 
 	interface Props {
@@ -15,6 +16,9 @@
 	<nav class="sidebar-nav" aria-label="Documentation">
 		<NavTree nodes={nav} />
 	</nav>
+	<div class="sidebar-footer">
+		<ThemeToggle />
+	</div>
 </div>
 
 <style>
@@ -35,5 +39,9 @@
 	}
 	.sidebar-nav {
 		flex: 1;
+	}
+	.sidebar-footer {
+		border-top: 1px solid var(--color-border, #e5e7eb);
+		padding-top: 0.75rem;
 	}
 </style>

@@ -3,11 +3,13 @@
 	import 'katex/dist/katex.min.css';
 	import favicon from '$lib/assets/favicon.svg';
 	import type { Snippet } from 'svelte';
+	import { ModeWatcher } from 'mode-watcher';
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import Sidebar from '$lib/components/doc/Sidebar.svelte';
 	import Toc from '$lib/components/doc/Toc.svelte';
 	import SEO from '$lib/components/SEO.svelte';
+	import { ThemeToggle } from '$lib/components/ui';
 
 	interface Props {
 		data: { nav: import('$lib/content/types').NavNode[] };
@@ -32,58 +34,62 @@
 
 <svelte:head><link rel="icon" href={favicon} /></svelte:head>
 <SEO />
+<ModeWatcher defaultMode="dark" />
 
 {#if bareLayout}
 	{@render children()}
 {:else}
 	<div class="shell">
-	<header class="topbar">
-		<button
-			class="menu-toggle"
-			type="button"
-			aria-label="Toggle navigation"
-			aria-expanded={mobileNavOpen}
-			onclick={() => (mobileNavOpen = !mobileNavOpen)}
-		>
-			<svg
-				width="20"
-				height="20"
-				viewBox="0 0 24 24"
-				fill="none"
-				stroke="currentColor"
-				stroke-width="2"
-				stroke-linecap="round"
+		<header class="topbar">
+			<button
+				class="menu-toggle"
+				type="button"
+				aria-label="Toggle navigation"
+				aria-expanded={mobileNavOpen}
+				onclick={() => (mobileNavOpen = !mobileNavOpen)}
 			>
-				<line x1="3" y1="6" x2="21" y2="6" />
-				<line x1="3" y1="12" x2="21" y2="12" />
-				<line x1="3" y1="18" x2="21" y2="18" />
-			</svg>
-		</button>
-		<a class="topbar-title" href="/">CCA Guide</a>
-	</header>
+				<svg
+					width="20"
+					height="20"
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+				>
+					<line x1="3" y1="6" x2="21" y2="6" />
+					<line x1="3" y1="12" x2="21" y2="12" />
+					<line x1="3" y1="18" x2="21" y2="18" />
+				</svg>
+			</button>
+			<a class="topbar-title" href="/">CCA Guide</a>
+			<div class="topbar-actions">
+				<ThemeToggle class="size-8" />
+			</div>
+		</header>
 
-	<aside class="sidebar" class:open={mobileNavOpen}>
-		<Sidebar nav={data.nav} />
-	</aside>
+		<aside class="sidebar" class:open={mobileNavOpen}>
+			<Sidebar nav={data.nav} />
+		</aside>
 
-	{#if mobileNavOpen}
-		<button
-			class="scrim"
-			type="button"
-			aria-label="Close navigation"
-			onclick={() => (mobileNavOpen = false)}
-		></button>
-	{/if}
+		{#if mobileNavOpen}
+			<button
+				class="scrim"
+				type="button"
+				aria-label="Close navigation"
+				onclick={() => (mobileNavOpen = false)}
+			></button>
+		{/if}
 
-	<main class="content">
-		<div class="content-inner">
-			{@render children()}
-		</div>
-	</main>
+		<main class="content">
+			<div class="content-inner">
+				{@render children()}
+			</div>
+		</main>
 
-	<aside class="toc-rail">
-		<Toc />
-	</aside>
+		<aside class="toc-rail">
+			<Toc />
+		</aside>
 	</div>
 {/if}
 
@@ -97,6 +103,14 @@
 		margin: 0 auto;
 	}
 	.topbar {
+		display: none;
+	}
+	.topbar-actions {
+		margin-left: auto;
+	}
+	/* Base: hidden on desktop. The max-width:768px media query below (later in
+	   source order) flips this to inline-flex so the hamburger shows on mobile. */
+	.menu-toggle {
 		display: none;
 	}
 	.sidebar {
@@ -139,6 +153,11 @@
 	@media (max-width: 768px) {
 		.shell {
 			grid-template-columns: minmax(0, 1fr);
+			/* `auto 1fr` pins the topbar to its content height and lets the content
+			   row absorb any leftover viewport space. Without explicit rows, the
+			   grid's default align-content (stretch) inflates the topbar row on
+			   pages shorter than the viewport. */
+			grid-template-rows: auto 1fr;
 			grid-template-areas: 'topbar' 'content';
 		}
 		.topbar {
@@ -146,7 +165,7 @@
 			display: flex;
 			align-items: center;
 			gap: 0.75rem;
-			padding: 0.75rem 1rem;
+			padding: 0.5rem 1rem;
 			border-bottom: 1px solid var(--color-border, #e5e7eb);
 			position: sticky;
 			top: 0;
@@ -194,9 +213,5 @@
 		.content {
 			padding: 1.5rem 1.25rem 3rem;
 		}
-	}
-
-	.menu-toggle {
-		display: none;
 	}
 </style>
