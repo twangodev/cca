@@ -9,4 +9,4 @@
 
 ## Response
 
-See [outline](./outline.md).
+See [outline](/Bible-12/Doctrine-Dogma-Society/outline/).
