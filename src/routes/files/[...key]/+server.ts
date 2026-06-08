@@ -1,5 +1,11 @@
-import { error } from '@sveltejs/kit';
+import { error, redirect } from '@sveltejs/kit';
+import { dev } from '$app/environment';
 import type { RequestHandler } from './$types';
+
+// Deployed origin assets are streamed from. In dev, the local R2 binding is
+// empty, so we bounce asset requests here (the browser follows with the prod
+// session). Hardcoded (not ORIGIN) so it can't accidentally point at localhost.
+const PROD_ORIGIN = 'https://cca.twango.dev';
 
 /**
  * Asset delivery from the R2 bucket bound as `FILES` (see wrangler.jsonc).
@@ -40,6 +46,15 @@ function parseRange(header: string | null): R2Range | undefined {
 export const GET: RequestHandler = async ({ params, request, platform }) => {
 	const key = params.key;
 	if (!key) error(404, 'Not found');
+
+	// Dev-only: `vite dev` binds an EMPTY local R2. Redirect to the deployed
+	// (gated) /files endpoint — the browser follows it with the prod session
+	// (dev access == prod admin), so assets resolve. Statically `dev === false`
+	// in the built Worker, so DCE removes this branch entirely.
+	if (dev) {
+		const encoded = key.split('/').map(encodeURIComponent).join('/');
+		redirect(307, `${PROD_ORIGIN}/files/${encoded}`);
+	}
 
 	const bucket = platform?.env?.FILES;
 	if (!bucket) error(500, 'R2 binding (FILES) is unavailable');
