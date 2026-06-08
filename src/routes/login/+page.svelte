@@ -1,9 +1,10 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { dev } from '$app/environment';
 	import { authClient } from '$lib/auth-client';
-	import AuthBackground from '$lib/components/AuthBackground.svelte';
-	import GoogleLogo from '$lib/components/GoogleLogo.svelte';
-	import { Button, Alert } from '$lib/components/ui';
+	import AuthShell from '$lib/components/AuthShell.svelte';
+	import GoogleButton from '$lib/components/GoogleButton.svelte';
+	import { Alert, Button, Heading, Link, Text } from '$lib/components/ui';
 
 	let loading = $state(false);
 
@@ -26,36 +27,35 @@
 
 <svelte:head><title>Sign in · CCA Guide</title></svelte:head>
 
-<AuthBackground class="pointer-events-none fixed inset-0 -z-10" />
+<AuthShell class="w-full max-w-sm">
+	<Heading level={3} as="h1">CCA Guide</Heading>
+	<Text size="sm" class="mt-1 text-muted-foreground">Sign in to continue.</Text>
 
-<div class="relative z-10 flex min-h-screen items-center justify-center px-4 py-12">
-	<div
-		class="w-full max-w-sm rounded-2xl border border-border bg-background/80 p-8 shadow-xl backdrop-blur-md"
-	>
-		<h1 class="text-2xl font-semibold tracking-tight text-foreground">CCA Guide</h1>
-		<p class="mt-1 text-sm text-muted-foreground">Sign in to continue.</p>
+	{#if hasError}
+		<Alert variant="destructive" class="mt-4">
+			That Google account isn't on the invite list.
+			<Link href="/request-access" underline>Request access</Link>.
+		</Alert>
+	{/if}
 
-		{#if hasError}
-			<Alert variant="destructive" class="mt-4">
-				That Google account isn't on the invite list.
-				<a href="/request-access" class="font-medium underline">Request access</a>.
-			</Alert>
-		{/if}
-
-		<Button
-			variant="outline"
-			size="lg"
-			onclick={signInWithGoogle}
-			disabled={loading}
-			class="mt-6 w-full gap-3 border-border bg-white py-2.5 font-semibold text-[#1a1916] shadow-sm hover:border-border hover:bg-[#f6f7f9] disabled:cursor-not-allowed disabled:opacity-60"
-		>
-			<GoogleLogo class="h-5 w-5" />
-			{loading ? 'Redirecting…' : 'Continue with Google'}
-		</Button>
-
-		<p class="mt-6 text-center text-xs text-muted-foreground">
-			Access is invite-only.
-			<a href="/request-access" class="underline">Request access</a>
-		</p>
+	<div class="mt-6">
+		<GoogleButton {loading} onclick={signInWithGoogle} />
 	</div>
-</div>
+
+	{#if dev}
+		<Button
+			href="/dev/guest?redirectTo={encodeURIComponent(redirectTo)}"
+			variant="ghost"
+			size="sm"
+			class="mt-3 w-full border border-dashed border-subtle"
+			data-sveltekit-reload
+		>
+			Continue as guest (dev only)
+		</Button>
+	{/if}
+
+	<Text size="xs" class="mt-6 text-center text-muted-foreground">
+		Access is invite-only.
+		<Link href="/request-access" underline>Request access</Link>
+	</Text>
+</AuthShell>
