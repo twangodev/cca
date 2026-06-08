@@ -5,7 +5,7 @@
 	"compatibility_flags": ["nodejs_als"],
 	"main": ".svelte-kit/cloudflare/_worker.js",
 	"vars": {
-		"ORIGIN": "https://cca.twango.dev"
+		"ORIGIN": "https://cca.twango.workers.dev"
 	},
 	"assets": {
 		"binding": "ASSETS",
