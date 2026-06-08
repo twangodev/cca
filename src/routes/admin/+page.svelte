@@ -1,125 +1,157 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
+	import type { SubmitFunction } from '@sveltejs/kit';
 	import type { PageData, ActionData } from './$types';
+	import {
+		Alert,
+		Button,
+		Container,
+		FormField,
+		Heading,
+		Input,
+		Select,
+		Table,
+		TableHeader,
+		TableBody,
+		TableRow,
+		TableHead,
+		TableCell,
+		Text,
+		type SelectItemData
+	} from '$lib/components/ui';
 
 	let { data, form }: { data: PageData; form: ActionData } = $props();
+
+	let inviteEmail = $state('');
+	let inviteRole = $state('member');
+
+	const roleItems: SelectItemData[] = [
+		{ value: 'member', label: 'member' },
+		{ value: 'admin', label: 'admin' }
+	];
+
+	// Clear the controlled fields after a successful add (use:enhance resets the
+	// native form, but our bits-ui-bound fields need an explicit reset).
+	const addInviteEnhance: SubmitFunction = () => {
+		return async ({ result, update }) => {
+			await update();
+			if (result.type === 'success') {
+				inviteEmail = '';
+				inviteRole = 'member';
+			}
+		};
+	};
 </script>
 
 <svelte:head><title>Admin · CCA Guide</title></svelte:head>
 
-<div class="text-foreground mx-auto max-w-3xl space-y-10 px-4 py-10">
+<Container size="lg" class="space-y-10 py-10">
 	<header>
-		<h1 class="text-2xl font-semibold tracking-tight">Admin</h1>
-		<p class="text-muted-foreground mt-1 text-sm">Manage the invite list and member roles.</p>
+		<Heading level={3} as="h1">Admin</Heading>
+		<Text size="sm" class="mt-1 text-muted-foreground"
+			>Manage the invite list and member roles.</Text
+		>
 	</header>
 
 	{#if form && 'message' in form && form.message}
-		<p
-			class="rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-sm text-red-600"
-			role="alert"
-		>
-			{form.message}
-		</p>
+		<Alert variant="destructive">{form.message}</Alert>
 	{/if}
 
 	<section class="space-y-3">
-		<h2 class="text-lg font-medium">Invite someone</h2>
-		<form method="POST" action="?/addInvite" use:enhance class="flex flex-wrap items-end gap-3">
-			<label class="min-w-48 flex-1">
-				<span class="mb-1 block text-sm font-medium">Email</span>
-				<input
+		<Heading level={5} as="h2">Invite someone</Heading>
+		<form
+			method="POST"
+			action="?/addInvite"
+			use:enhance={addInviteEnhance}
+			class="flex flex-wrap items-end gap-3"
+		>
+			<FormField label="Email" class="min-w-48 flex-1">
+				<Input
 					name="email"
 					type="email"
 					required
 					placeholder="someone@example.com"
-					class="border-border bg-background focus:border-accent w-full rounded-lg border px-3 py-2 text-sm outline-none"
+					bind:value={inviteEmail}
 				/>
-			</label>
-			<label>
-				<span class="mb-1 block text-sm font-medium">Role</span>
-				<select name="role" class="border-border bg-background rounded-lg border px-3 py-2 text-sm">
-					<option value="member">member</option>
-					<option value="admin">admin</option>
-				</select>
-			</label>
-			<button
-				type="submit"
-				class="bg-accent rounded-lg px-4 py-2 text-sm font-semibold text-white">Add</button
-			>
+			</FormField>
+			<FormField label="Role" class="w-40">
+				<Select name="role" items={roleItems} bind:value={inviteRole} />
+			</FormField>
+			<Button type="submit">Add</Button>
 		</form>
 	</section>
 
 	<section class="space-y-3">
-		<h2 class="text-lg font-medium">Invite list ({data.invites.length})</h2>
-		<div class="border-border overflow-hidden rounded-lg border">
-			<table class="w-full text-sm">
-				<thead class="bg-surface text-muted-foreground text-left">
-					<tr>
-						<th class="px-3 py-2 font-medium">Email</th>
-						<th class="px-3 py-2 font-medium">Role</th>
-						<th class="px-3 py-2"></th>
-					</tr>
-				</thead>
-				<tbody>
-					{#each data.invites as invite (invite.email)}
-						<tr class="border-border border-t">
-							<td class="px-3 py-2">{invite.email}</td>
-							<td class="px-3 py-2">{invite.role}</td>
-							<td class="px-3 py-2 text-right">
-								<form method="POST" action="?/removeInvite" use:enhance>
-									<input type="hidden" name="email" value={invite.email} />
-									<button type="submit" class="text-red-600 hover:underline">Remove</button>
-								</form>
-							</td>
-						</tr>
-					{:else}
-						<tr
-							><td colspan="3" class="text-muted-foreground px-3 py-4 text-center">No invites yet.</td
-							></tr
-						>
-					{/each}
-				</tbody>
-			</table>
-		</div>
+		<Heading level={5} as="h2">Invite list ({data.invites.length})</Heading>
+		<Table>
+			<TableHeader>
+				<TableRow>
+					<TableHead>Email</TableHead>
+					<TableHead>Role</TableHead>
+					<TableHead />
+				</TableRow>
+			</TableHeader>
+			<TableBody>
+				{#each data.invites as invite (invite.email)}
+					<TableRow>
+						<TableCell>{invite.email}</TableCell>
+						<TableCell>{invite.role}</TableCell>
+						<TableCell class="text-right">
+							<form method="POST" action="?/removeInvite" use:enhance>
+								<input type="hidden" name="email" value={invite.email} />
+								<Button variant="link" size="inline" type="submit" class="text-red-600">
+									Remove
+								</Button>
+							</form>
+						</TableCell>
+					</TableRow>
+				{:else}
+					<TableRow>
+						<TableCell colspan={3} class="py-4 text-center text-muted-foreground">
+							No invites yet.
+						</TableCell>
+					</TableRow>
+				{/each}
+			</TableBody>
+		</Table>
 	</section>
 
 	<section class="space-y-3">
-		<h2 class="text-lg font-medium">Members ({data.users.length})</h2>
-		<div class="border-border overflow-hidden rounded-lg border">
-			<table class="w-full text-sm">
-				<thead class="bg-surface text-muted-foreground text-left">
-					<tr>
-						<th class="px-3 py-2 font-medium">Name</th>
-						<th class="px-3 py-2 font-medium">Email</th>
-						<th class="px-3 py-2 font-medium">Role</th>
-						<th class="px-3 py-2"></th>
-					</tr>
-				</thead>
-				<tbody>
-					{#each data.users as u (u.id)}
-						{@const isAdmin = !!u.role?.includes('admin')}
-						<tr class="border-border border-t">
-							<td class="px-3 py-2">{u.name}</td>
-							<td class="px-3 py-2">{u.email}</td>
-							<td class="px-3 py-2">{u.role ?? 'member'}</td>
-							<td class="px-3 py-2 text-right">
-								<form method="POST" action="?/setUserRole" use:enhance>
-									<input type="hidden" name="userId" value={u.id} />
-									<input type="hidden" name="role" value={isAdmin ? 'member' : 'admin'} />
-									<button type="submit" class="text-accent hover:underline">
-										{isAdmin ? 'Demote to member' : 'Promote to admin'}
-									</button>
-								</form>
-							</td>
-						</tr>
-					{:else}
-						<tr
-							><td colspan="4" class="text-muted-foreground px-3 py-4 text-center">No members yet.</td
-							></tr
-						>
-					{/each}
-				</tbody>
-			</table>
-		</div>
+		<Heading level={5} as="h2">Members ({data.users.length})</Heading>
+		<Table>
+			<TableHeader>
+				<TableRow>
+					<TableHead>Name</TableHead>
+					<TableHead>Email</TableHead>
+					<TableHead>Role</TableHead>
+					<TableHead />
+				</TableRow>
+			</TableHeader>
+			<TableBody>
+				{#each data.users as u (u.id)}
+					{@const isAdmin = !!u.role?.includes('admin')}
+					<TableRow>
+						<TableCell>{u.name}</TableCell>
+						<TableCell>{u.email}</TableCell>
+						<TableCell>{u.role ?? 'member'}</TableCell>
+						<TableCell class="text-right">
+							<form method="POST" action="?/setUserRole" use:enhance>
+								<input type="hidden" name="userId" value={u.id} />
+								<input type="hidden" name="role" value={isAdmin ? 'member' : 'admin'} />
+								<Button variant="link" size="inline" type="submit">
+									{isAdmin ? 'Demote to member' : 'Promote to admin'}
+								</Button>
+							</form>
+						</TableCell>
+					</TableRow>
+				{:else}
+					<TableRow>
+						<TableCell colspan={4} class="py-4 text-center text-muted-foreground">
+							No members yet.
+						</TableCell>
+					</TableRow>
+				{/each}
+			</TableBody>
+		</Table>
 	</section>
-</div>
+</Container>
