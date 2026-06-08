@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+@plugin 'tailwindcss-animate';
 
 /* ---------------------------------------------------------------------------
    Fonts — same set as twango.dev (Overused Grotesk, JetBrains Mono, Virgil)
@@ -138,6 +139,30 @@ body {
 	-moz-osx-font-smoothing: grayscale;
 }
 
+/* ---------------------------------------------------------------------------
+   Scrollbars — thin, theme-aware, unobtrusive (site-wide)
+--------------------------------------------------------------------------- */
+* {
+	scrollbar-width: thin;
+	scrollbar-color: var(--color-subtle) transparent;
+}
+*::-webkit-scrollbar {
+	width: 0.625rem;
+	height: 0.625rem;
+}
+*::-webkit-scrollbar-track {
+	background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+	border: 3px solid transparent;
+	border-radius: 9999px;
+	background-color: var(--color-subtle);
+	background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+	background-color: var(--color-muted);
+}
+
 code,
 kbd,
 samp,
@@ -164,6 +189,13 @@ pre {
 	--tw-prose-pre-bg: var(--color-surface);
 	--tw-prose-th-borders: var(--color-border);
 	--tw-prose-td-borders: var(--color-border);
+}
+
+/* Match twango.dev's heading weight: semibold + tight tracking (Tailwind
+   Typography defaults to 700–800, which reads too heavy with Overused Grotesk). */
+.prose :where(h1, h2, h3, h4, h5, h6) {
+	font-weight: 600;
+	letter-spacing: -0.025em;
 }
 
 .prose :where(h2, h3, h4) {
