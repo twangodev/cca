@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { NavNode } from '$lib/content/types';
 	import { site } from '$lib/config';
-	import { ThemeToggle } from '$lib/components/ui';
+	import { LogoutButton, ThemeToggle } from '$lib/components/ui';
 	import NavTree from './NavTree.svelte';
 
 	interface Props {
@@ -18,6 +18,7 @@
 	</nav>
 	<div class="sidebar-footer">
 		<ThemeToggle />
+		<LogoutButton />
 	</div>
 </div>
 
@@ -43,5 +44,8 @@
 	.sidebar-footer {
 		border-top: 1px solid var(--color-border, #e5e7eb);
 		padding-top: 0.75rem;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
 	}
 </style>

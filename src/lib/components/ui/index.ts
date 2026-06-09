@@ -14,6 +14,7 @@ export { default as DetailList } from './DetailList.svelte';
 export { default as DetailItem } from './DetailItem.svelte';
 export { default as Checkbox } from './Checkbox.svelte';
 export { default as ThemeToggle } from './ThemeToggle.svelte';
+export { default as LogoutButton } from './LogoutButton.svelte';
 
 // Overlays (bits-ui)
 export { default as DialogRoot } from './Dialog.svelte';
