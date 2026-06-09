@@ -7,6 +7,7 @@
 	import { AdminButton, LogoutButton, ThemeToggle } from '$lib/components/ui';
 	import { closeFilePreview, filePreviewState } from './file-preview.svelte';
 	import FilePreview from './FilePreview.svelte';
+	import DocPager from './DocPager.svelte';
 	import ResizablePreviewRail from './ResizablePreviewRail.svelte';
 	import Sidebar from './Sidebar.svelte';
 	import Toc from './Toc.svelte';
@@ -79,6 +80,7 @@
 	<main class="min-w-0 px-10 pt-8 pb-16 max-[768px]:px-5 max-[768px]:pt-6 max-[768px]:pb-12">
 		<div class="mx-auto max-w-3xl">
 			{@render children()}
+			<DocPager {nav} />
 		</div>
 	</main>
 
