@@ -3,20 +3,30 @@ import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { sveltekitCookies } from 'better-auth/svelte-kit';
 import { admin as adminPlugin } from 'better-auth/plugins/admin';
 import { APIError } from 'better-auth/api';
-import { env } from '$env/dynamic/private';
 import { getRequestEvent } from '$app/server';
 import { eq } from 'drizzle-orm';
 import { db } from '$lib/server/db';
 import { allowlist } from '$lib/server/db/schema';
+import { privateEnv, requiredPrivateEnv } from '$lib/server/env';
+
+const authSecret = requiredPrivateEnv(
+	'BETTER_AUTH_SECRET',
+	'build-only-better-auth-secret-at-least-32-characters'
+);
+const googleClientId = requiredPrivateEnv('GOOGLE_CLIENT_ID', 'build-only-google-client-id');
+const googleClientSecret = requiredPrivateEnv(
+	'GOOGLE_CLIENT_SECRET',
+	'build-only-google-client-secret'
+);
 
 export const auth = betterAuth({
-	baseURL: env.ORIGIN,
-	secret: env.BETTER_AUTH_SECRET,
+	baseURL: privateEnv('ORIGIN', 'http://localhost:4173'),
+	secret: authSecret,
 	database: drizzleAdapter(db, { provider: 'pg' }),
 	socialProviders: {
 		google: {
-			clientId: env.GOOGLE_CLIENT_ID!,
-			clientSecret: env.GOOGLE_CLIENT_SECRET!
+			clientId: googleClientId,
+			clientSecret: googleClientSecret
 		}
 	},
 	databaseHooks: {
