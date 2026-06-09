@@ -1,7 +1,13 @@
 <script lang="ts">
 	import type { Attachment } from 'svelte/attachments';
 	import type { Snippet } from 'svelte';
-	import { copyButtons, headingAnchors, kotlinPlayground, extractToc } from './enhancements';
+	import {
+		copyButtons,
+		filePreviews,
+		headingAnchors,
+		kotlinPlayground,
+		extractToc
+	} from './enhancements';
 	import { setToc, clearToc } from './toc.svelte';
 
 	interface Props {
@@ -24,6 +30,7 @@
 
 		const cleanups = [
 			headingAnchors(null)(node),
+			filePreviews(null)(node),
 			copyButtons(null)(node),
 			kotlinPlayground(null)(node)
 		];

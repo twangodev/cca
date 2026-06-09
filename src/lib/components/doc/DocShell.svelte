@@ -5,6 +5,8 @@
 	import type { NavNode } from '$lib/content/types';
 	import { cn } from '$lib/utils';
 	import { AdminButton, LogoutButton, ThemeToggle } from '$lib/components/ui';
+	import { closeFilePreview, filePreviewState } from './file-preview.svelte';
+	import FilePreview from './FilePreview.svelte';
 	import Sidebar from './Sidebar.svelte';
 	import Toc from './Toc.svelte';
 
@@ -17,14 +19,21 @@
 	const { nav, isAdmin = false, children }: Props = $props();
 
 	let mobileNavOpen = $state(false);
+	const hasPreview = $derived(filePreviewState.item !== null);
 
 	afterNavigate(() => {
 		mobileNavOpen = false;
+		closeFilePreview();
 	});
 </script>
 
 <div
-	class="mx-auto grid min-h-screen max-w-[90rem] grid-cols-[16rem_minmax(0,1fr)_14rem] max-[1100px]:grid-cols-[16rem_minmax(0,1fr)] max-[768px]:grid-cols-[minmax(0,1fr)] max-[768px]:grid-rows-[auto_1fr]"
+	class={cn(
+		'mx-auto grid min-h-screen max-[1100px]:grid-cols-[16rem_minmax(0,1fr)] max-[768px]:grid-cols-[minmax(0,1fr)] max-[768px]:grid-rows-[auto_1fr]',
+		hasPreview
+			? 'max-w-[112rem] grid-cols-[16rem_minmax(0,1fr)_minmax(24rem,38rem)] max-[1280px]:grid-cols-[16rem_minmax(0,1fr)_24rem]'
+			: 'max-w-[90rem] grid-cols-[16rem_minmax(0,1fr)_14rem]'
+	)}
 >
 	<header
 		class="sticky top-0 z-30 hidden items-center gap-3 border-b border-border bg-bg px-4 py-2 max-[768px]:flex"
@@ -72,7 +81,28 @@
 		</div>
 	</main>
 
-	<aside class="px-4 py-8 max-[1100px]:hidden">
-		<Toc />
+	<aside
+		class={cn(
+			'max-[1100px]:hidden',
+			hasPreview ? 'sticky top-0 h-screen min-w-0 border-l border-border bg-bg p-4' : 'px-4 py-8'
+		)}
+	>
+		{#if hasPreview}
+			<FilePreview />
+		{:else}
+			<Toc />
+		{/if}
 	</aside>
+
+	{#if hasPreview}
+		<button
+			class="fixed inset-0 z-40 cursor-pointer border-0 bg-black/40 min-[1101px]:hidden"
+			type="button"
+			aria-label="Close preview"
+			onclick={closeFilePreview}
+		></button>
+		<div class="fixed inset-x-3 top-16 bottom-3 z-50 min-[1101px]:hidden">
+			<FilePreview />
+		</div>
+	{/if}
 </div>

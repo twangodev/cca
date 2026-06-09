@@ -1,4 +1,5 @@
 import type { Attachment } from 'svelte/attachments';
+import { openFilePreview, type FilePreviewKind } from './file-preview.svelte';
 
 /**
  * Client-side enhancements applied to rendered markdown content. Each is an
@@ -115,6 +116,56 @@ export function kotlinPlayground(_dep: unknown): Attachment<HTMLElement> {
 	};
 }
 
+const IMAGE_EXTENSIONS = new Set([
+	'.avif',
+	'.bmp',
+	'.gif',
+	'.ico',
+	'.jpg',
+	'.jpeg',
+	'.png',
+	'.svg',
+	'.webp'
+]);
+
+/** Opens PDFs/images from `/files/*` in the docs preview rail and keeps all
+ * other asset links out of SvelteKit's page router. */
+export function filePreviews(_dep: unknown): Attachment<HTMLElement> {
+	return (node) => {
+		const anchors = Array.from(node.querySelectorAll('a[href]')) as HTMLAnchorElement[];
+		const cleanups = anchors.map((anchor) => {
+			const url = fileUrl(anchor);
+			if (!url) return () => {};
+
+			const kind = previewKind(url.pathname);
+			if (!kind) {
+				anchor.setAttribute('data-sveltekit-reload', '');
+				return () => anchor.removeAttribute('data-sveltekit-reload');
+			}
+
+			anchor.dataset.filePreview = kind;
+			const onClick = (event: MouseEvent) => {
+				if (shouldUseBrowserNavigation(event, anchor)) return;
+
+				event.preventDefault();
+				openFilePreview({
+					href: normalizedFileHref(url),
+					kind,
+					title: anchor.textContent?.trim() || filenameFromPath(url.pathname)
+				});
+			};
+
+			anchor.addEventListener('click', onClick);
+			return () => {
+				anchor.removeEventListener('click', onClick);
+				delete anchor.dataset.filePreview;
+			};
+		});
+
+		return () => cleanups.forEach((fn) => fn());
+	};
+}
+
 let playgroundPromise: Promise<unknown> | undefined;
 function loadPlaygroundScript(): Promise<unknown> {
 	if (playgroundPromise) return playgroundPromise;
@@ -147,6 +198,50 @@ function uniqueSlug(text: string, used: Set<string>): string {
 	while (used.has(slug)) slug = `${base}-${n++}`;
 	used.add(slug);
 	return slug;
+}
+
+function fileUrl(anchor: HTMLAnchorElement): URL | undefined {
+	try {
+		const url = new URL(anchor.href, document.baseURI);
+		if (url.origin !== location.origin || !url.pathname.startsWith('/files/')) return undefined;
+		return url;
+	} catch {
+		return undefined;
+	}
+}
+
+function previewKind(pathname: string): FilePreviewKind | undefined {
+	const normalized = pathname.replace(/\/+$/, '').toLowerCase();
+	if (normalized.endsWith('.pdf')) return 'pdf';
+	const dot = normalized.lastIndexOf('.');
+	if (dot === -1) return undefined;
+	return IMAGE_EXTENSIONS.has(normalized.slice(dot)) ? 'image' : undefined;
+}
+
+function normalizedFileHref(url: URL): string {
+	return `${url.pathname.replace(/\/+$/, '')}${url.search}${url.hash}`;
+}
+
+function filenameFromPath(pathname: string): string {
+	const name = pathname.replace(/\/+$/, '').split('/').pop() || 'File';
+	try {
+		return decodeURIComponent(name);
+	} catch {
+		return name;
+	}
+}
+
+function shouldUseBrowserNavigation(event: MouseEvent, anchor: HTMLAnchorElement): boolean {
+	return (
+		event.defaultPrevented ||
+		event.button !== 0 ||
+		event.metaKey ||
+		event.ctrlKey ||
+		event.shiftKey ||
+		event.altKey ||
+		anchor.hasAttribute('download') ||
+		(anchor.target !== '' && anchor.target !== '_self')
+	);
 }
 
 /** Extract a flat table-of-contents from headings in the rendered article. */

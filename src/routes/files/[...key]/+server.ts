@@ -1,11 +1,7 @@
-import { error, redirect } from '@sveltejs/kit';
+import { error } from '@sveltejs/kit';
 import { dev } from '$app/environment';
+import { privateEnv } from '$lib/server/env';
 import type { RequestHandler } from './$types';
-
-// Deployed origin assets are streamed from. In dev, the local R2 binding is
-// empty, so we bounce asset requests here (the browser follows with the prod
-// session). Hardcoded (not ORIGIN) so it can't accidentally point at localhost.
-const PROD_ORIGIN = 'https://cca.twango.dev';
 
 /**
  * Asset delivery from the R2 bucket bound as `FILES` (see wrangler.jsonc).
@@ -43,17 +39,21 @@ function parseRange(header: string | null): R2Range | undefined {
 	return { offset, length: Number(endStr) - offset + 1 }; // bytes=N-M
 }
 
+interface DevR2Config {
+	accessKeyId: string;
+	secretAccessKey: string;
+	bucket: string;
+	endpoint: string;
+}
+
 export const GET: RequestHandler = async ({ params, request, platform }) => {
 	const key = params.key;
 	if (!key) error(404, 'Not found');
 
-	// Dev-only: `vite dev` binds an EMPTY local R2. Redirect to the deployed
-	// (gated) /files endpoint — the browser follows it with the prod session
-	// (dev access == prod admin), so assets resolve. Statically `dev === false`
-	// in the built Worker, so DCE removes this branch entirely.
+	// Dev-only: `vite dev` has no populated R2 binding. Keep requests same-origin
+	// by fetching R2 through its S3-compatible API instead of redirecting to prod.
 	if (dev) {
-		const encoded = key.split('/').map(encodeURIComponent).join('/');
-		redirect(307, `${PROD_ORIGIN}/files/${encoded}`);
+		return getDevR2Object(key, request);
 	}
 
 	const bucket = platform?.env?.FILES;
@@ -125,3 +125,157 @@ export const GET: RequestHandler = async ({ params, request, platform }) => {
 
 	return response;
 };
+
+async function getDevR2Object(key: string, request: Request): Promise<Response> {
+	const config = devR2Config();
+	const url = devR2Url(config, key);
+	const requestHeaders = await signedDevR2Headers(config, url, request);
+	const upstream = await fetch(url, {
+		headers: requestHeaders,
+		signal: request.signal
+	});
+
+	if (upstream.status === 404) error(404, 'Not found');
+	if (upstream.status >= 400) {
+		error(upstream.status, `Dev R2 fetch failed: ${upstream.status} ${upstream.statusText}`);
+	}
+
+	const headers = new Headers();
+	copyHeader(upstream.headers, headers, 'accept-ranges');
+	copyHeader(upstream.headers, headers, 'content-disposition');
+	copyHeader(upstream.headers, headers, 'content-encoding');
+	copyHeader(upstream.headers, headers, 'content-length');
+	copyHeader(upstream.headers, headers, 'content-range');
+	copyHeader(upstream.headers, headers, 'content-type');
+	copyHeader(upstream.headers, headers, 'etag');
+	copyHeader(upstream.headers, headers, 'last-modified');
+	headers.set('cache-control', CACHE_CONTROL);
+
+	return new Response(upstream.status === 304 ? null : upstream.body, {
+		status: upstream.status,
+		statusText: upstream.statusText,
+		headers
+	});
+}
+
+function devR2Config(): DevR2Config {
+	const accountId = privateEnv('R2_ACCOUNT_ID');
+	const accessKeyId = privateEnv('R2_ACCESS_KEY_ID');
+	const secretAccessKey = privateEnv('R2_SECRET_ACCESS_KEY');
+	const bucket = privateEnv('R2_BUCKET') || 'cca';
+	const explicitEndpoint = privateEnv('R2_ENDPOINT');
+	const endpoint =
+		explicitEndpoint || (accountId ? `https://${accountId}.r2.cloudflarestorage.com` : undefined);
+
+	const missing = [
+		['R2_ACCESS_KEY_ID', accessKeyId],
+		['R2_SECRET_ACCESS_KEY', secretAccessKey],
+		['R2_BUCKET', bucket],
+		['R2_ENDPOINT or R2_ACCOUNT_ID', endpoint]
+	]
+		.filter(([, value]) => !value)
+		.map(([name]) => name);
+
+	if (missing.length > 0 || !accessKeyId || !secretAccessKey || !endpoint) {
+		error(500, `Dev R2 fetch requires ${missing.join(', ')} in .env`);
+	}
+
+	return {
+		accessKeyId,
+		secretAccessKey,
+		bucket,
+		endpoint: endpoint.replace(/\/+$/, '')
+	};
+}
+
+function devR2Url(config: DevR2Config, key: string): URL {
+	const bucket = encodeURIComponent(config.bucket);
+	const encodedKey = key.split('/').map(encodeURIComponent).join('/');
+	return new URL(`${config.endpoint}/${bucket}/${encodedKey}`);
+}
+
+async function signedDevR2Headers(
+	config: DevR2Config,
+	url: URL,
+	request: Request
+): Promise<Headers> {
+	const headers = new Headers();
+	const range = request.headers.get('range');
+	const ifNoneMatch = request.headers.get('if-none-match');
+	if (range) headers.set('range', range);
+	if (ifNoneMatch) headers.set('if-none-match', ifNoneMatch);
+
+	const now = new Date();
+	const amzDate = now.toISOString().replace(/[:-]|\.\d{3}/g, '');
+	const dateStamp = amzDate.slice(0, 8);
+	const credentialScope = `${dateStamp}/auto/s3/aws4_request`;
+
+	headers.set('x-amz-content-sha256', 'UNSIGNED-PAYLOAD');
+	headers.set('x-amz-date', amzDate);
+
+	const signedHeaders = new Headers(headers);
+	signedHeaders.set('host', url.host);
+
+	const headerEntries = Array.from(signedHeaders.entries())
+		.map(([name, value]) => [name.toLowerCase(), value.trim().replace(/\s+/g, ' ')] as const)
+		.sort(([a], [b]) => a.localeCompare(b));
+	const canonicalHeaders = headerEntries.map(([name, value]) => `${name}:${value}\n`).join('');
+	const signedHeaderNames = headerEntries.map(([name]) => name).join(';');
+	const canonicalRequest = [
+		'GET',
+		url.pathname,
+		'',
+		canonicalHeaders,
+		'',
+		signedHeaderNames,
+		'UNSIGNED-PAYLOAD'
+	].join('\n');
+	const stringToSign = [
+		'AWS4-HMAC-SHA256',
+		amzDate,
+		credentialScope,
+		await sha256Hex(canonicalRequest)
+	].join('\n');
+	const signingKey = await sigV4SigningKey(config.secretAccessKey, dateStamp);
+	const signature = toHex(await hmac(signingKey, stringToSign));
+
+	headers.set(
+		'authorization',
+		`AWS4-HMAC-SHA256 Credential=${config.accessKeyId}/${credentialScope}, SignedHeaders=${signedHeaderNames}, Signature=${signature}`
+	);
+	return headers;
+}
+
+async function sigV4SigningKey(secretAccessKey: string, dateStamp: string): Promise<ArrayBuffer> {
+	const dateKey = await hmac(`AWS4${secretAccessKey}`, dateStamp);
+	const regionKey = await hmac(dateKey, 'auto');
+	const serviceKey = await hmac(regionKey, 's3');
+	return hmac(serviceKey, 'aws4_request');
+}
+
+async function sha256Hex(value: string): Promise<string> {
+	return toHex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value)));
+}
+
+async function hmac(key: string | ArrayBuffer, value: string): Promise<ArrayBuffer> {
+	const rawKey = typeof key === 'string' ? new TextEncoder().encode(key) : key;
+	const cryptoKey = await crypto.subtle.importKey(
+		'raw',
+		rawKey,
+		{ name: 'HMAC', hash: 'SHA-256' },
+		false,
+		['sign']
+	);
+	return crypto.subtle.sign('HMAC', cryptoKey, new TextEncoder().encode(value));
+}
+
+function toHex(value: ArrayBuffer): string {
+	return Array.from(new Uint8Array(value))
+		.map((byte) => byte.toString(16).padStart(2, '0'))
+		.join('');
+}
+
+function copyHeader(source: Headers, target: Headers, name: string) {
+	const value = source.get(name);
+	if (value) target.set(name, value);
+}
