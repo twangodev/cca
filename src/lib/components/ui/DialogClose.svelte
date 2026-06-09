@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import { Dialog } from 'bits-ui';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
@@ -12,7 +13,7 @@
 </script>
 
 <Dialog.Close
-	class="cursor-pointer text-sm text-muted transition-colors hover:text-text {className}"
+	class={cn('cursor-pointer text-sm text-muted transition-colors hover:text-text', className)}
 >
 	{@render children()}
 </Dialog.Close>

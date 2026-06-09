@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
 	import { ExternalLink } from '@lucide/svelte';
@@ -26,9 +27,12 @@
 		{href}
 		target="_blank"
 		rel="noopener noreferrer"
-		class="{baseStyles} {underline ? underlineStyles : ''} {showIcon
-			? 'group/link inline-flex items-center'
-			: ''} {className}"
+		class={cn(
+			baseStyles,
+			underline ? underlineStyles : '',
+			showIcon ? 'group/link inline-flex items-center' : '',
+			className
+		)}
 	>
 		{@render children()}
 		{#if showIcon}
@@ -40,7 +44,7 @@
 		{/if}
 	</a>
 {:else}
-	<a {href} class="{baseStyles} {underline ? underlineStyles : ''} {className}">
+	<a {href} class={cn(baseStyles, underline ? underlineStyles : '', className)}>
 		{@render children()}
 	</a>
 {/if}

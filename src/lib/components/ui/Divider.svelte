@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import type { ClassValue } from 'svelte/elements';
 
 	type Width = 'sm' | 'md' | 'lg' | 'full';
@@ -27,6 +28,6 @@
 </script>
 
 <div
-	class="{widthMap[width]} {spacingMap[spacing]} h-px bg-subtle {className}"
+	class={cn(widthMap[width], spacingMap[spacing], 'h-px bg-subtle', className)}
 	role="separator"
 ></div>

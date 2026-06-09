@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
 
@@ -17,7 +18,7 @@
 	}
 </script>
 
-<button onclick={toggle} class="flex cursor-pointer items-center gap-2 text-left {className}">
+<button onclick={toggle} class={cn('flex cursor-pointer items-center gap-2 text-left', className)}>
 	<span class="font-mono text-sm tracking-wider text-muted">{checked ? '[x]' : '[ ]'}</span>
 	{#if children}
 		{@render children()}

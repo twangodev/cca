@@ -11,41 +11,18 @@
 	const { nav }: Props = $props();
 </script>
 
-<div class="sidebar-inner">
-	<a class="site-title" href="/">{site.name}</a>
-	<nav class="sidebar-nav" aria-label="Documentation">
+<div class="flex h-full flex-col gap-4 overflow-y-auto px-4 py-5">
+	<a
+		class="text-[1.05rem] font-bold tracking-[-0.01em] text-[color:var(--color-fg,#111827)] no-underline"
+		href="/">{site.name}</a
+	>
+	<nav class="flex-1" aria-label="Documentation">
 		<NavTree nodes={nav} />
 	</nav>
-	<div class="sidebar-footer">
+	<div
+		class="flex items-center justify-between border-t [border-top-color:var(--color-border,#e5e7eb)] pt-3"
+	>
 		<ThemeToggle />
 		<LogoutButton />
 	</div>
 </div>
-
-<style>
-	.sidebar-inner {
-		display: flex;
-		flex-direction: column;
-		gap: 1rem;
-		height: 100%;
-		padding: 1.25rem 1rem;
-		overflow-y: auto;
-	}
-	.site-title {
-		font-size: 1.05rem;
-		font-weight: 700;
-		letter-spacing: -0.01em;
-		color: var(--color-fg, #111827);
-		text-decoration: none;
-	}
-	.sidebar-nav {
-		flex: 1;
-	}
-	.sidebar-footer {
-		border-top: 1px solid var(--color-border, #e5e7eb);
-		padding-top: 0.75rem;
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-	}
-</style>

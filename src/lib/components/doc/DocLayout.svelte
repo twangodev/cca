@@ -35,14 +35,8 @@
 	};
 </script>
 
-<article class="doc-article">
+<article class="w-full">
 	<div class="prose max-w-none dark:prose-invert" {@attach enhance}>
 		{@render children()}
 	</div>
 </article>
-
-<style>
-	.doc-article {
-		width: 100%;
-	}
-</style>

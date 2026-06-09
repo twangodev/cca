@@ -258,7 +258,7 @@
 
 <div class={['isolate bg-bloom-ink', className]}>
 	<div
-		class="bloom-bl absolute inset-0 transition-opacity duration-700"
+		class="absolute inset-0 bg-bloom-fallback transition-opacity duration-700"
 		class:opacity-0={!showFallback || status === 'ready'}
 	></div>
 	<canvas
@@ -267,36 +267,3 @@
 		class:opacity-0={status !== 'ready'}
 	></canvas>
 </div>
-
-<style>
-	.bloom-bl {
-		background:
-			/* Focal hot spot — bright in dark mode, deepest warm on paper in light. */
-			radial-gradient(ellipse 18% 14% at 30% 72%, var(--bloom-highlight) 0%, transparent 65%),
-			/* Mid fold — secondary brightness lobe */
-			radial-gradient(
-					ellipse 40% 35% at 36% 70%,
-					var(--bloom-peak) 0%,
-					var(--bloom-peak) 30%,
-					transparent 70%
-				),
-			/* Off-screen warm anchor bleeding in from the lower-right */
-			radial-gradient(
-					ellipse 60% 50% at 108% 92%,
-					var(--bloom-peak) 0%,
-					var(--bloom-mid) 28%,
-					transparent 78%
-				),
-			/* Main bottom-left bloom — bedrock fading into ink baseline */
-			radial-gradient(
-					ellipse 95% 75% at 22% 90%,
-					var(--bloom-peak) 0%,
-					var(--bloom-mid) 22%,
-					var(--bloom-deep) 46%,
-					var(--bloom-deep) 70%,
-					var(--bloom-ink) 100%
-				);
-		position: relative;
-		isolation: isolate;
-	}
-</style>

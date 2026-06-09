@@ -3,6 +3,7 @@
 	import Self from './NavTree.svelte';
 	import { page } from '$app/state';
 	import { ChevronRight } from '@lucide/svelte';
+	import { cn } from '$lib/utils';
 
 	interface Props {
 		nodes: NavNode[];
@@ -28,101 +29,53 @@
 		if (isActive(node.route)) return true;
 		return node.children.some(containsActive);
 	}
+
+	const navItemClass = 'm-0';
+	const navRowClass = 'rounded-md px-2 py-[0.3rem] text-sm leading-[1.35] no-underline';
+	const navLinkBase = cn('block', navRowClass, 'text-muted hover:bg-surface hover:text-text');
+	const activeNavLinkClass =
+		'bg-[color:var(--color-accent-soft,#e0edff)] font-semibold text-accent';
+	const sectionLabelClass = cn('block font-semibold text-text', navRowClass);
+	const summaryClass = cn(
+		'flex cursor-pointer list-none items-center gap-1.5 font-semibold text-text hover:bg-surface [&::-webkit-details-marker]:hidden',
+		navRowClass
+	);
 </script>
 
-<ul class="nav-list" style:--depth={depth}>
+<ul class={cn('m-0 list-none p-0', depth > 0 && 'ml-3 border-l border-border pl-1')}>
 	{#each nodes as node (node.segment)}
-		<li class="nav-item">
+		<li class={navItemClass}>
 			{#if node.children.length > 0}
-				<details open={containsActive(node)}>
-					<summary class="nav-summary" class:active={isActive(node.route)}>
-						<ChevronRight class="nav-chevron" size={16} strokeWidth={2.5} aria-hidden="true" />
+				<details class="group/nav-section" open={containsActive(node)}>
+					<summary class={summaryClass}>
+						<ChevronRight
+							class="size-4 shrink-0 text-muted transition-transform group-open/nav-section:rotate-90"
+							strokeWidth={2.5}
+							aria-hidden="true"
+						/>
 						{#if node.route}
-							<a class="nav-link" href={node.route} class:active={isActive(node.route)}
-								>{node.title}</a
+							<a
+								class={cn(
+									'inline p-0 font-semibold no-underline',
+									isActive(node.route) ? 'text-accent' : 'text-text'
+								)}
+								href={node.route}>{node.title}</a
 							>
 						{:else}
-							<span class="nav-section-label">{node.title}</span>
+							<span class="inline p-0 font-semibold text-text">{node.title}</span>
 						{/if}
 					</summary>
 					<Self nodes={node.children} depth={depth + 1} />
 				</details>
 			{:else if node.route}
-				<a class="nav-link" href={node.route} class:active={isActive(node.route)}>{node.title}</a>
+				<a
+					class={cn(navLinkBase, isActive(node.route) && activeNavLinkClass)}
+					href={node.route}
+					aria-current={isActive(node.route) ? 'page' : undefined}>{node.title}</a
+				>
 			{:else}
-				<span class="nav-section-label">{node.title}</span>
+				<span class={sectionLabelClass}>{node.title}</span>
 			{/if}
 		</li>
 	{/each}
 </ul>
-
-<style>
-	.nav-list {
-		margin: 0;
-		padding: 0;
-		list-style: none;
-	}
-	.nav-item {
-		margin: 0;
-	}
-	.nav-link,
-	.nav-section-label,
-	.nav-summary {
-		display: block;
-		padding: 0.3rem 0.5rem;
-		border-radius: 0.375rem;
-		font-size: 0.875rem;
-		line-height: 1.35;
-		color: var(--color-fg-muted, #4b5563);
-		text-decoration: none;
-	}
-	.nav-link:hover {
-		background-color: var(--color-surface, #f3f4f6);
-		color: var(--color-fg, #111827);
-	}
-	.nav-link.active {
-		background-color: var(--color-accent-soft, #e0edff);
-		color: var(--color-accent, #167bff);
-		font-weight: 600;
-	}
-	.nav-section-label {
-		font-weight: 600;
-		color: var(--color-fg, #111827);
-	}
-	.nav-summary {
-		display: flex;
-		align-items: center;
-		gap: 0.375rem;
-		cursor: pointer;
-		font-weight: 600;
-		color: var(--color-fg, #111827);
-		list-style: none;
-	}
-	.nav-summary:hover {
-		background-color: var(--color-surface, #f3f4f6);
-	}
-	.nav-summary::-webkit-details-marker {
-		display: none;
-	}
-	/* Expand/collapse chevron (lucide). Rotates when the section is open. */
-	.nav-summary :global(.nav-chevron) {
-		flex-shrink: 0;
-		color: var(--color-fg-muted, #9ca3af);
-		transition: transform 150ms ease;
-	}
-	details[open] > .nav-summary :global(.nav-chevron) {
-		transform: rotate(90deg);
-	}
-	.nav-summary .nav-link,
-	.nav-summary .nav-section-label {
-		display: inline;
-		padding: 0;
-		font-weight: 600;
-	}
-	/* Indent nested levels. */
-	:global(details) .nav-list {
-		margin-left: 0.75rem;
-		border-left: 1px solid var(--color-border, #e5e7eb);
-		padding-left: 0.25rem;
-	}
-</style>

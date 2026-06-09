@@ -12,6 +12,7 @@ export { default as Link } from './Link.svelte';
 export { default as Divider } from './Divider.svelte';
 export { default as DetailList } from './DetailList.svelte';
 export { default as DetailItem } from './DetailItem.svelte';
+export { default as Section } from './Section.svelte';
 export { default as Checkbox } from './Checkbox.svelte';
 export { default as ThemeToggle } from './ThemeToggle.svelte';
 export { default as LogoutButton } from './LogoutButton.svelte';
@@ -36,6 +37,8 @@ export type { SelectItemData } from './Select.svelte';
 // Feedback
 export { default as Alert, alertVariants } from './Alert.svelte';
 export type { AlertVariant } from './Alert.svelte';
+export { default as Badge, badgeClass } from './Badge.svelte';
+export type { BadgeVariant } from './Badge.svelte';
 
 // Table
 export { default as Table } from './Table.svelte';
@@ -44,3 +47,5 @@ export { default as TableBody } from './TableBody.svelte';
 export { default as TableRow } from './TableRow.svelte';
 export { default as TableHead } from './TableHead.svelte';
 export { default as TableCell } from './TableCell.svelte';
+export { default as TableEmptyRow } from './TableEmptyRow.svelte';
+export { default as TableActionCell } from './TableActionCell.svelte';

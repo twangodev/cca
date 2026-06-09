@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import { Dialog } from 'bits-ui';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
@@ -12,6 +13,6 @@
 	let { level = 3, class: className, children }: Props = $props();
 </script>
 
-<Dialog.Title {level} class="font-sans font-semibold tracking-tight text-text {className}">
+<Dialog.Title {level} class={cn('font-sans font-semibold tracking-tight text-text', className)}>
 	{@render children()}
 </Dialog.Title>

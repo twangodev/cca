@@ -47,29 +47,10 @@
 	}
 </script>
 
-<div class="mermaid-diagram" {@attach renderMermaid(source)}>
-	<pre class="mermaid-source">{source}</pre>
+<div
+	class="group/mermaid my-6 flex justify-center data-[state=error]:block data-[state=error]:rounded-lg data-[state=error]:border data-[state=error]:border-border data-[state=error]:p-4 data-[state=error]:text-sm"
+	{@attach renderMermaid(source)}
+>
+	<pre
+		class="overflow-x-auto whitespace-pre group-data-[state=loading]/mermaid:opacity-50">{source}</pre>
 </div>
-
-<style>
-	.mermaid-diagram {
-		display: flex;
-		justify-content: center;
-		margin: 1.5rem 0;
-	}
-	/* data-state is set imperatively by the attachment, so scope with :global. */
-	.mermaid-diagram:global([data-state='loading']) .mermaid-source {
-		opacity: 0.5;
-	}
-	.mermaid-diagram:global([data-state='error']) {
-		display: block;
-		border: 1px solid var(--color-border, #e5e5e5);
-		border-radius: 0.5rem;
-		padding: 1rem;
-		font-size: 0.875rem;
-	}
-	.mermaid-source {
-		overflow-x: auto;
-		white-space: pre;
-	}
-</style>

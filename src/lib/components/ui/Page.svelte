@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
 
@@ -22,7 +23,7 @@
 	let { width = 'md', center = true, class: className, children }: Props = $props();
 </script>
 
-<div class="flex flex-col {center ? 'justify-center' : ''} pb-24 {className}">
+<div class={cn('flex flex-col', center ? 'justify-center' : '', 'pb-24', className)}>
 	<div class={widthMap[width]}>
 		{@render children()}
 	</div>

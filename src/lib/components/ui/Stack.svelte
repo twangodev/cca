@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
 
@@ -41,9 +42,13 @@
 </script>
 
 <div
-	class="flex flex-col {gapMap[gap]} {align ? alignMap[align] : ''} {justify
-		? justifyMap[justify]
-		: ''} {className}"
+	class={cn(
+		'flex flex-col',
+		gapMap[gap],
+		align ? alignMap[align] : '',
+		justify ? justifyMap[justify] : '',
+		className
+	)}
 >
 	{@render children()}
 </div>

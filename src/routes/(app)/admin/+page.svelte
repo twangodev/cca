@@ -4,18 +4,22 @@
 	import type { PageData, ActionData } from './$types';
 	import {
 		Alert,
+		Badge,
 		Button,
 		Container,
 		FormField,
 		Heading,
 		Input,
+		Section,
 		Select,
 		Table,
+		TableActionCell,
 		TableHeader,
 		TableBody,
 		TableRow,
 		TableHead,
 		TableCell,
+		TableEmptyRow,
 		Text,
 		type SelectItemData
 	} from '$lib/components/ui';
@@ -57,8 +61,7 @@
 		<Alert variant="destructive">{form.message}</Alert>
 	{/if}
 
-	<section class="space-y-3">
-		<Heading level={5} as="h2">Invite someone</Heading>
+	<Section title="Invite someone">
 		<form
 			method="POST"
 			action="?/addInvite"
@@ -79,10 +82,9 @@
 			</FormField>
 			<Button type="submit">Add</Button>
 		</form>
-	</section>
+	</Section>
 
-	<section class="space-y-3">
-		<Heading level={5} as="h2">Invite list ({data.invites.length})</Heading>
+	<Section title={`Invite list (${data.invites.length})`}>
 		<Table>
 			<TableHeader>
 				<TableRow>
@@ -95,29 +97,24 @@
 				{#each data.invites as invite (invite.email)}
 					<TableRow>
 						<TableCell>{invite.email}</TableCell>
-						<TableCell>{invite.role}</TableCell>
-						<TableCell class="text-right">
+						<TableCell><Badge>{invite.role}</Badge></TableCell>
+						<TableActionCell>
 							<form method="POST" action="?/removeInvite" use:enhance>
 								<input type="hidden" name="email" value={invite.email} />
 								<Button variant="link" size="inline" type="submit" class="text-red-600">
 									Remove
 								</Button>
 							</form>
-						</TableCell>
+						</TableActionCell>
 					</TableRow>
 				{:else}
-					<TableRow>
-						<TableCell colspan={3} class="py-4 text-center text-muted-foreground">
-							No invites yet.
-						</TableCell>
-					</TableRow>
+					<TableEmptyRow colspan={3}>No invites yet.</TableEmptyRow>
 				{/each}
 			</TableBody>
 		</Table>
-	</section>
+	</Section>
 
-	<section class="space-y-3">
-		<Heading level={5} as="h2">Members ({data.users.length})</Heading>
+	<Section title={`Members (${data.users.length})`}>
 		<Table>
 			<TableHeader>
 				<TableRow>
@@ -133,8 +130,8 @@
 					<TableRow>
 						<TableCell>{u.name}</TableCell>
 						<TableCell>{u.email}</TableCell>
-						<TableCell>{u.role ?? 'member'}</TableCell>
-						<TableCell class="text-right">
+						<TableCell><Badge>{u.role ?? 'member'}</Badge></TableCell>
+						<TableActionCell>
 							<form method="POST" action="?/setUserRole" use:enhance>
 								<input type="hidden" name="userId" value={u.id} />
 								<input type="hidden" name="role" value={isAdmin ? 'member' : 'admin'} />
@@ -142,16 +139,12 @@
 									{isAdmin ? 'Demote to member' : 'Promote to admin'}
 								</Button>
 							</form>
-						</TableCell>
+						</TableActionCell>
 					</TableRow>
 				{:else}
-					<TableRow>
-						<TableCell colspan={4} class="py-4 text-center text-muted-foreground">
-							No members yet.
-						</TableCell>
-					</TableRow>
+					<TableEmptyRow colspan={4}>No members yet.</TableEmptyRow>
 				{/each}
 			</TableBody>
 		</Table>
-	</section>
+	</Section>
 </Container>

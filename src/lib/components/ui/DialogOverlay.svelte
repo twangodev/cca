@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import { Dialog } from 'bits-ui';
 	import { fade } from 'svelte/transition';
 	import type { ClassValue } from 'svelte/elements';
@@ -16,7 +17,7 @@
 			<div
 				{...props}
 				transition:fade={{ duration: 150 }}
-				class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm {className}"
+				class={cn('fixed inset-0 z-50 bg-black/60 backdrop-blur-sm', className)}
 			></div>
 		{/if}
 	{/snippet}

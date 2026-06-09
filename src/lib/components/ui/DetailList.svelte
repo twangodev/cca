@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { cn } from '$lib/utils';
 	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
 
@@ -10,6 +11,6 @@
 	let { class: className, children }: Props = $props();
 </script>
 
-<dl class="space-y-2.5 text-[15px] {className}">
+<dl class={cn('space-y-2.5 text-[15px]', className)}>
 	{@render children()}
 </dl>

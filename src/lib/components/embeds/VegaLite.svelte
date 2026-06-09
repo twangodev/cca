@@ -60,17 +60,7 @@
 	}
 </script>
 
-<div class="vega-chart" {@attach renderChart(resolvedSpec)}></div>
-
-<style>
-	.vega-chart {
-		margin: 1.5rem 0;
-		overflow-x: auto;
-	}
-	.vega-chart:global([data-state='error']) {
-		border: 1px solid var(--color-border, #e5e5e5);
-		border-radius: 0.5rem;
-		padding: 1rem;
-		font-size: 0.875rem;
-	}
-</style>
+<div
+	class="my-6 overflow-x-auto data-[state=error]:rounded-lg data-[state=error]:border data-[state=error]:border-border data-[state=error]:p-4 data-[state=error]:text-sm"
+	{@attach renderChart(resolvedSpec)}
+></div>
