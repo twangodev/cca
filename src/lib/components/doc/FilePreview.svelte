@@ -1,34 +1,36 @@
 <script lang="ts">
-	import { Download, ExternalLink, FileText, ImageIcon, X } from '@lucide/svelte';
+	import { Download, ExternalLink, X } from '@lucide/svelte';
 	import { buttonClass } from '$lib/components/ui';
+	import { cn } from '$lib/utils';
 	import { closeFilePreview, filePreviewState } from './file-preview.svelte';
 	import PdfPreview from './PdfPreview.svelte';
 
+	interface Props {
+		variant?: 'rail' | 'drawer';
+	}
+
+	const { variant = 'rail' }: Props = $props();
+
 	const item = $derived(filePreviewState.item);
 	const title = $derived(item?.title ?? 'File preview');
+	const framed = $derived(variant === 'drawer');
+	const typeLabel = $derived(item?.kind === 'pdf' ? 'PDF' : 'Image');
 </script>
 
 {#if item}
 	<section
-		class="flex h-full min-h-0 flex-col overflow-hidden rounded-lg border border-border bg-bg shadow-sm"
+		class={cn(
+			'flex h-full min-h-0 flex-col overflow-hidden bg-bg',
+			framed && 'rounded-lg border border-border shadow-sm'
+		)}
 		aria-label="File preview"
 	>
-		<header class="flex min-h-14 items-center gap-3 border-b border-border px-3 py-2">
-			<div
-				class="flex size-8 shrink-0 items-center justify-center rounded-md bg-surface text-muted"
-				aria-hidden="true"
-			>
-				{#if item.kind === 'image'}
-					<ImageIcon class="size-4" />
-				{:else}
-					<FileText class="size-4" />
-				{/if}
-			</div>
+		<header class="flex min-h-12 items-center gap-3 border-b border-border px-4 py-2">
 			<div class="min-w-0 flex-1">
-				<p class="m-0 text-[0.65rem] font-bold tracking-[0.08em] text-muted uppercase">Preview</p>
 				<h2 class="m-0 truncate text-sm leading-tight font-semibold text-text" {title}>
 					{title}
 				</h2>
+				<p class="m-0 mt-0.5 text-xs leading-tight text-muted">{typeLabel}</p>
 			</div>
 			<div class="ml-auto flex items-center gap-1">
 				<a

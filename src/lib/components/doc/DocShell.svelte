@@ -7,6 +7,7 @@
 	import { AdminButton, LogoutButton, ThemeToggle } from '$lib/components/ui';
 	import { closeFilePreview, filePreviewState } from './file-preview.svelte';
 	import FilePreview from './FilePreview.svelte';
+	import ResizablePreviewRail from './ResizablePreviewRail.svelte';
 	import Sidebar from './Sidebar.svelte';
 	import Toc from './Toc.svelte';
 
@@ -31,7 +32,7 @@
 	class={cn(
 		'mx-auto grid min-h-screen max-[1100px]:grid-cols-[16rem_minmax(0,1fr)] max-[768px]:grid-cols-[minmax(0,1fr)] max-[768px]:grid-rows-[auto_1fr]',
 		hasPreview
-			? 'max-w-[112rem] grid-cols-[16rem_minmax(0,1fr)_minmax(24rem,38rem)] max-[1280px]:grid-cols-[16rem_minmax(0,1fr)_24rem]'
+			? 'max-w-[112rem] grid-cols-[16rem_minmax(0,1fr)_auto]'
 			: 'max-w-[90rem] grid-cols-[16rem_minmax(0,1fr)_14rem]'
 	)}
 >
@@ -81,18 +82,15 @@
 		</div>
 	</main>
 
-	<aside
-		class={cn(
-			'max-[1100px]:hidden',
-			hasPreview ? 'sticky top-0 h-screen min-w-0 border-l border-border bg-bg p-4' : 'px-4 py-8'
-		)}
-	>
-		{#if hasPreview}
+	{#if hasPreview}
+		<ResizablePreviewRail>
 			<FilePreview />
-		{:else}
+		</ResizablePreviewRail>
+	{:else}
+		<aside class="px-4 py-8 max-[1100px]:hidden">
 			<Toc />
-		{/if}
-	</aside>
+		</aside>
+	{/if}
 
 	{#if hasPreview}
 		<button
@@ -102,7 +100,7 @@
 			onclick={closeFilePreview}
 		></button>
 		<div class="fixed inset-x-3 top-16 bottom-3 z-50 min-[1101px]:hidden">
-			<FilePreview />
+			<FilePreview variant="drawer" />
 		</div>
 	{/if}
 </div>
