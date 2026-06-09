@@ -11,6 +11,6 @@
 	const { data, children }: Props = $props();
 </script>
 
-<DocShell nav={data.nav}>
+<DocShell nav={data.nav} isAdmin={data.isAdmin}>
 	{@render children()}
 </DocShell>

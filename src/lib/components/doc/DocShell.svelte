@@ -4,16 +4,17 @@
 	import type { Snippet } from 'svelte';
 	import type { NavNode } from '$lib/content/types';
 	import { cn } from '$lib/utils';
-	import { LogoutButton, ThemeToggle } from '$lib/components/ui';
+	import { AdminButton, LogoutButton, ThemeToggle } from '$lib/components/ui';
 	import Sidebar from './Sidebar.svelte';
 	import Toc from './Toc.svelte';
 
 	interface Props {
 		nav: NavNode[];
+		isAdmin?: boolean;
 		children: Snippet;
 	}
 
-	const { nav, children }: Props = $props();
+	const { nav, isAdmin = false, children }: Props = $props();
 
 	let mobileNavOpen = $state(false);
 
@@ -40,6 +41,9 @@
 		<a class="font-bold text-text no-underline" href="/">CCA Guide</a>
 		<div class="ml-auto flex items-center gap-1">
 			<ThemeToggle class="size-8" />
+			{#if isAdmin}
+				<AdminButton class="size-8" />
+			{/if}
 			<LogoutButton class="size-8" />
 		</div>
 	</header>
@@ -50,7 +54,7 @@
 			mobileNavOpen ? 'max-[768px]:translate-x-0' : 'max-[768px]:-translate-x-full'
 		)}
 	>
-		<Sidebar {nav} />
+		<Sidebar {nav} {isAdmin} />
 	</aside>
 
 	{#if mobileNavOpen}

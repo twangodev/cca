@@ -16,6 +16,7 @@ export { default as Section } from './Section.svelte';
 export { default as Checkbox } from './Checkbox.svelte';
 export { default as ThemeToggle } from './ThemeToggle.svelte';
 export { default as LogoutButton } from './LogoutButton.svelte';
+export { default as AdminButton } from './AdminButton.svelte';
 
 // Overlays (bits-ui)
 export { default as DialogRoot } from './Dialog.svelte';

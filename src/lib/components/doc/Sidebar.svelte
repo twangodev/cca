@@ -1,14 +1,15 @@
 <script lang="ts">
 	import type { NavNode } from '$lib/content/types';
 	import { site } from '$lib/config';
-	import { LogoutButton, ThemeToggle } from '$lib/components/ui';
+	import { AdminButton, LogoutButton, ThemeToggle } from '$lib/components/ui';
 	import NavTree from './NavTree.svelte';
 
 	interface Props {
 		nav: NavNode[];
+		isAdmin?: boolean;
 	}
 
-	const { nav }: Props = $props();
+	const { nav, isAdmin = false }: Props = $props();
 </script>
 
 <div class="flex h-full flex-col gap-4 overflow-y-auto px-4 py-5">
@@ -23,6 +24,11 @@
 		class="flex items-center justify-between border-t [border-top-color:var(--color-border,#e5e7eb)] pt-3"
 	>
 		<ThemeToggle />
-		<LogoutButton />
+		<div class="flex items-center gap-1">
+			{#if isAdmin}
+				<AdminButton />
+			{/if}
+			<LogoutButton />
+		</div>
 	</div>
 </div>

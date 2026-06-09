@@ -10,8 +10,9 @@ export const trailingSlash = 'always';
  * from eagerly-imported frontmatter/raw source (cheap strings), so this is safe
  * to run universally (SSR + client) without loading any page component.
  */
-export const load: LayoutLoad = () => {
+export const load: LayoutLoad = ({ data }) => {
 	return {
+		...data,
 		nav: buildNavTree()
 	};
 };
