@@ -1,4 +1,4 @@
-import { redirect, type Handle } from '@sveltejs/kit';
+import { redirect, type Handle, type RequestEvent } from '@sveltejs/kit';
 import { building, dev } from '$app/environment';
 import { eq } from 'drizzle-orm';
 import { auth } from '$lib/server/auth';
@@ -8,6 +8,15 @@ import { DEV_GUEST_COOKIE, devGuestUser } from '$lib/server/dev-guest';
 import { svelteKitHandler } from 'better-auth/svelte-kit';
 
 const PUBLIC_EXACT = new Set(['/login', '/request-access', '/favicon.ico']);
+const CRAWLER_METHODS = new Set(['GET', 'HEAD']);
+
+type SearchCrawlerCfProperties = {
+	botManagement?: {
+		verifiedBot?: boolean;
+	} | null;
+	verifiedBotCategory?: string;
+};
+
 function isPublic(p: string): boolean {
 	return (
 		PUBLIC_EXACT.has(p) ||
@@ -18,6 +27,29 @@ function isPublic(p: string): boolean {
 	);
 }
 const isAdminPath = (p: string) => p === '/admin' || p.startsWith('/admin/');
+const isLoginPath = (p: string) => p === '/login' || p.startsWith('/login/');
+const isRequestAccessPath = (p: string) =>
+	p === '/request-access' || p.startsWith('/request-access/');
+
+function isCrawlerAllowedPath(p: string): boolean {
+	return (
+		!isAdminPath(p) &&
+		!p.startsWith('/api/') &&
+		!p.startsWith('/dev/') &&
+		!isLoginPath(p) &&
+		!isRequestAccessPath(p)
+	);
+}
+
+// Trust Cloudflare's bot verification metadata, not spoofable user-agent strings.
+function isVerifiedSearchCrawler(event: RequestEvent): boolean {
+	if (!CRAWLER_METHODS.has(event.request.method)) return false;
+
+	const cf = event.platform?.cf as SearchCrawlerCfProperties | undefined;
+	return (
+		cf?.botManagement?.verifiedBot === true && cf.verifiedBotCategory === 'Search Engine Crawler'
+	);
+}
 
 export const handle: Handle = async ({ event, resolve }) => {
 	const session = await auth.api.getSession({ headers: event.request.headers });
@@ -39,7 +71,8 @@ export const handle: Handle = async ({ event, resolve }) => {
 	// matching the public/admin lists (otherwise '/login/' wouldn't match '/login'
 	// and the gate would loop-redirect the login page).
 	const path = event.url.pathname.replace(/\/+$/, '') || '/';
-	if (!isPublic(path)) {
+	const crawlerBypass = isVerifiedSearchCrawler(event) && isCrawlerAllowedPath(path);
+	if (!isPublic(path) && !crawlerBypass) {
 		const user = event.locals.user;
 		if (!user) throw redirect(302, `/login?redirectTo=${encodeURIComponent(path)}`);
 
