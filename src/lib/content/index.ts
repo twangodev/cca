@@ -1,6 +1,6 @@
 import type { Component } from 'svelte';
 import type { DocEntry, DocModule, NavNode } from './types';
-import { naturalCompare, prettifySegment, deriveTitle } from './utils';
+import { keyFromPath, naturalCompare, prettifySegment, deriveTitle, routeFromKey } from './utils';
 
 /**
  * Content source of truth.
@@ -16,8 +16,6 @@ import { naturalCompare, prettifySegment, deriveTitle } from './utils';
  * literally; `CONTENT_ROOT` only selects which prefix we strip when building
  * routes/keys.
  */
-const CONTENT_ROOT = '/src/content/cca/';
-
 // Raw source (eager, cheap strings) — used to derive titles for the nav tree
 // without compiling/rendering every page.
 const rawModules = import.meta.glob('/src/content/cca/**/*.md', {
@@ -31,27 +29,6 @@ const componentLoaders = import.meta.glob('/src/content/cca/**/*.md') as Record<
 	string,
 	() => Promise<DocModule>
 >;
-
-/**
- * Map a source path to its docs-relative key.
- * `/src/content/cca/AP-Foo/bar.md` -> `AP-Foo/bar`
- */
-function keyFromPath(path: string): string {
-	return path.slice(CONTENT_ROOT.length).replace(/\.md$/, '');
-}
-
-/**
- * Map a docs-relative key to its public route (directory-style, trailing slash,
- * casing preserved). `index` files map to their folder.
- *   `AP-Foo/bar`   -> `/AP-Foo/bar/`
- *   `AP-Foo/index` -> `/AP-Foo/`
- *   `index`        -> `/`
- */
-function routeFromKey(key: string): string {
-	if (key === 'index') return '/';
-	if (key.endsWith('/index')) return `/${key.slice(0, -'/index'.length)}/`;
-	return `/${key}/`;
-}
 
 /** Build the flat list of all doc entries, sorted naturally by key. */
 function buildEntries(): DocEntry[] {

@@ -96,3 +96,31 @@ function stripInlineMarkdown(text: string): string {
 		.replace(/[*_~`]+/g, '') // emphasis / code ticks
 		.trim();
 }
+
+/**
+ * Root prefix for content source paths. `import.meta.glob` in
+ * `src/lib/content/index.ts` and `src/lib/server/search/index.ts` must use
+ * this value as a string literal; this constant only drives prefix stripping.
+ */
+export const CONTENT_ROOT = '/src/content/cca/';
+
+/**
+ * Map a source path to its docs-relative key.
+ * `/src/content/cca/AP-Foo/bar.md` -> `AP-Foo/bar`
+ */
+export function keyFromPath(path: string): string {
+	return path.slice(CONTENT_ROOT.length).replace(/\.md$/, '');
+}
+
+/**
+ * Map a docs-relative key to its public route (directory-style, trailing slash,
+ * casing preserved). `index` files map to their folder.
+ *   `AP-Foo/bar`   -> `/AP-Foo/bar/`
+ *   `AP-Foo/index` -> `/AP-Foo/`
+ *   `index`        -> `/`
+ */
+export function routeFromKey(key: string): string {
+	if (key === 'index') return '/';
+	if (key.endsWith('/index')) return `/${key.slice(0, -'/index'.length)}/`;
+	return `/${key}/`;
+}
