@@ -5,6 +5,7 @@
 	import type { NavNode } from '$lib/content/types';
 	import { cn } from '$lib/utils';
 	import { AdminButton, LogoutButton, ThemeToggle } from '$lib/components/ui';
+	import SearchButton from '$lib/components/search/SearchButton.svelte';
 	import { closeFilePreview, filePreviewState } from './file-preview.svelte';
 	import FilePreview from './FilePreview.svelte';
 	import DocPager from './DocPager.svelte';
@@ -51,6 +52,7 @@
 		</button>
 		<a class="font-bold text-text no-underline" href="/">CCA Guide</a>
 		<div class="ml-auto flex items-center gap-1">
+			<SearchButton variant="icon" class="size-8" />
 			<ThemeToggle class="size-8" />
 			{#if isAdmin}
 				<AdminButton class="size-8" />

@@ -3,6 +3,7 @@
 	import { site } from '$lib/config';
 	import { AdminButton, LogoutButton, ThemeToggle } from '$lib/components/ui';
 	import NavTree from './NavTree.svelte';
+	import SearchButton from '$lib/components/search/SearchButton.svelte';
 
 	interface Props {
 		nav: NavNode[];
@@ -17,6 +18,7 @@
 		class="text-[1.05rem] font-bold tracking-[-0.01em] text-[color:var(--color-fg,#111827)] no-underline"
 		href="/">{site.name}</a
 	>
+	<SearchButton />
 	<nav class="flex-1" aria-label="Documentation">
 		<NavTree nodes={nav} />
 	</nav>
