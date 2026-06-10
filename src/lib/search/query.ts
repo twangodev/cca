@@ -30,6 +30,7 @@ export function queryDocs(
 	let total = 0;
 	for (const result of results) {
 		if (total >= MAX_HITS) break;
+		// SearchDoc.id === array index, guaranteed by buildSearchDocs.
 		const doc = docs[result.id];
 		let group = groups.find((g) => g.route === doc.route);
 		if (!group) {
