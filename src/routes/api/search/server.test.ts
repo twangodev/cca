@@ -33,4 +33,12 @@ describe('GET /api/search', () => {
 		) as Response;
 		expect(res.status).toBe(304);
 	});
+
+	it('serves the full body when If-None-Match is stale', async () => {
+		const res = GET(
+			event({ user: { id: 'u1' }, headers: { 'if-none-match': '"old"' } })
+		) as Response;
+		expect(res.status).toBe(200);
+		expect(await res.json()).toEqual({ docs: [] });
+	});
 });
