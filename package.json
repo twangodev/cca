@@ -11,6 +11,7 @@
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "wrangler types --check && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"test": "vitest run",
 		"lint": "prettier --check .",
 		"format": "prettier --write .",
 		"gen": "wrangler types",
@@ -40,6 +41,7 @@
 		"mdast-util-to-string": "^4.0.0",
 		"mdsvex": "^0.12.7",
 		"mermaid": "^11.15.0",
+		"minisearch": "^7.2.0",
 		"mode-watcher": "^1.1.0",
 		"pdfjs-dist": "^6.0.227",
 		"prettier": "^3.8.1",
@@ -59,6 +61,7 @@
 		"vega-embed": "^7.1.0",
 		"vega-lite": "^6.4.3",
 		"vite": "^8.0.7",
+		"vitest": "^4.1.8",
 		"wrangler": "^4.81.0"
 	}
 }

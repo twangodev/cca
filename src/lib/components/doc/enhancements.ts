@@ -1,5 +1,6 @@
 import type { Attachment } from 'svelte/attachments';
 import { openFilePreview, type FilePreviewKind } from './file-preview.svelte';
+import { uniqueSlug } from '$lib/content/slug';
 
 /**
  * Client-side enhancements applied to rendered markdown content. Each is an
@@ -183,21 +184,6 @@ function loadPlaygroundScript(): Promise<unknown> {
 		document.head.appendChild(script);
 	});
 	return playgroundPromise;
-}
-
-function uniqueSlug(text: string, used: Set<string>): string {
-	const base =
-		text
-			.toLowerCase()
-			.trim()
-			.replace(/[^\w\s-]/g, '')
-			.replace(/\s+/g, '-')
-			.replace(/-+/g, '-') || 'section';
-	let slug = base;
-	let n = 1;
-	while (used.has(slug)) slug = `${base}-${n++}`;
-	used.add(slug);
-	return slug;
 }
 
 function fileUrl(anchor: HTMLAnchorElement): URL | undefined {
