@@ -8,8 +8,8 @@ import { keyFromPath, naturalCompare, prettifySegment, deriveTitle, routeFromKey
  * Real content is produced by a sibling porter at `src/content/cca/**` (original
  * MkDocs directory structure + casing preserved). The globs below MUST point at
  * `cca` for production. During development of this pipeline the samples under
- * `src/content/_samples/**` were used to exercise rendering; flip the
- * `CONTENT_ROOT` below to `_samples` to preview them.
+ * `src/content/_samples/**` were used to exercise rendering; flip
+ * `CONTENT_ROOT` in `./utils` to `_samples` to preview them.
  *
  * NOTE: `import.meta.glob` requires a *string literal* pattern, so we cannot
  * interpolate `CONTENT_ROOT` into the glob. The two glob sets are declared
