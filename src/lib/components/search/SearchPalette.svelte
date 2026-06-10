@@ -83,7 +83,9 @@
 											<span class="text-sm text-text">{hit.doc.heading ?? hit.doc.page}</span>
 											<span class="truncate text-xs text-text/60">
 												{#each excerptSegments(hit.doc.body, hit.terms) as segment, i (i)}
-													{#if segment.match}<mark>{segment.text}</mark>{:else}{segment.text}{/if}
+													{#if segment.match}<mark class="rounded-sm bg-accent/20 text-text"
+															>{segment.text}</mark
+														>{:else}{segment.text}{/if}
 												{/each}
 											</span>
 										</Command.Item>
