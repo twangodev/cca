@@ -17,12 +17,12 @@ export function excerptSegments(
 	terms: string[],
 	width = EXCERPT_WIDTH
 ): ExcerptSegment[] {
-	const valid = terms.filter((t) => /\w/.test(t));
+	const valid = terms.filter((t) => /[\p{L}\p{N}]/u.test(t));
 	const alts = valid.map(escapeRegExp).join('|');
 
 	let start = 0;
 	if (alts) {
-		const first = new RegExp(`\\b(?:${alts})\\w*`, 'i').exec(body);
+		const first = new RegExp(`(?<![\\p{L}\\p{N}_])(?:${alts})[\\p{L}\\p{N}_]*`, 'iu').exec(body);
 		if (first && first.index > width / 2) start = first.index - Math.floor(width / 3);
 	}
 
@@ -32,9 +32,9 @@ export function excerptSegments(
 
 	if (!alts) return [{ text: window, match: false }];
 
-	const matchRe = new RegExp(`^(?:${alts})\\w*$`, 'i');
+	const matchRe = new RegExp(`^(?:${alts})[\\p{L}\\p{N}_]*$`, 'iu');
 	return window
-		.split(new RegExp(`\\b((?:${alts})\\w*)`, 'gi'))
+		.split(new RegExp(`(?<![\\p{L}\\p{N}_])((?:${alts})[\\p{L}\\p{N}_]*)`, 'giu'))
 		.filter((part) => part.length > 0)
 		.map((part) => ({ text: part, match: matchRe.test(part) }));
 }

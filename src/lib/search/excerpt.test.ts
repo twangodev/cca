@@ -26,4 +26,14 @@ describe('excerptSegments', () => {
 	it('escapes regex metacharacters in terms', () => {
 		expect(() => excerptSegments('a+b equals c', ['a+b'])).not.toThrow();
 	});
+
+	it('highlights accented terms', () => {
+		const segments = excerptSegments('A cliché appears here.', ['cliché']);
+		expect(segments.some((s) => s.match && s.text === 'cliché')).toBe(true);
+	});
+
+	it('highlights terms with a leading non-ASCII character', () => {
+		const segments = excerptSegments('Su época dorada.', ['época']);
+		expect(segments.some((s) => s.match && s.text === 'época')).toBe(true);
+	});
 });
