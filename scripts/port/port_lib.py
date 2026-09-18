@@ -8,7 +8,7 @@ transform that turns a MkDocs `docs/` markdown file into the SvelteKit
   - port_content.py   (port the current working tree)
   - replay_history.py (re-apply the same transform per historical commit)
 
-CONTRACT (see CLAUDE.md / task spec):
+CONTRACT (see AGENTS.md / task spec):
   * Only `.md` files are copied. Directory structure + casing preserved:
         docs/AP-Calculus-AB/limits.md -> src/content/cca/AP-Calculus-AB/limits.md
         docs/index.md                 -> src/content/cca/index.md
