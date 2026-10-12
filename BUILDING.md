@@ -30,6 +30,12 @@ Original academic PDFs and images are retained byte-for-byte. The three CSVs
 also have HTML table/download pages because the current engine does not publish
 standalone CSV attachments. Their original CSV files remain beside those pages.
 
+Document conversion follows the Wisconsin approach: MinerU extraction and figure
+crops, followed by review, Markdown cleanup, and links from course READMEs and
+subject hubs. Read handwriting directly when OCR mixes columns or invents text.
+The existing Wisconsin Python environment supplies MinerU; extraction tools are
+not CCA publishing dependencies. See `AGENTS.md` for routing and filing rules.
+
 Vega-Lite specifications and Kotlin examples remain as source code pending shared
 interactive-rendering support. Local PDF range requests currently return the
 complete file. External Desmos embeds remain intact.
