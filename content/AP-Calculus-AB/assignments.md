@@ -2,7 +2,7 @@
 
 ## Classwork
 
- - [CW5.2](assets/CW5.2.pdf)
+ - [[classwork/solids-of-revolution|Solids of revolution]] · [completed sheet](assets/CW5.2.pdf)
  - [CW5.3](assets/CW5.3.pdf)
 
 ## Extra Credit
@@ -42,7 +42,7 @@
 
 ## Homework
 
- - [HW-Derivatives](assets/HW-Derivatives.pdf)
+ - [[exams/derivative-practice|Derivative exam practice]] · [completed sheet](assets/HW-Derivatives.pdf)
  - [HW1.4](assets/HW1.4.pdf)
  - [HW1.5A](assets/HW1.5A.pdf)
  - [HW1.5B](assets/HW1.5B.pdf)
