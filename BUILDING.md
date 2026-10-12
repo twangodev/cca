@@ -26,7 +26,10 @@ and are disposable. Edit source content directly; no CCA preparation scripts are
 required. The former SvelteKit app and deployment workflow have been removed.
 Production authentication and deployment remain a later step.
 
-Original academic PDFs and images are retained byte-for-byte. The three CSVs
+Unconverted original PDFs and handwritten pages remain available during review.
+Reviewed documents become Markdown and linked figure crops; their original files
+remain recoverable in Git history and the legacy archive. Useful print artifacts
+and functional datasets are retained and labeled. The three CSVs
 also have HTML table/download pages because the current engine does not publish
 standalone CSV attachments. Their original CSV files remain beside those pages.
 
