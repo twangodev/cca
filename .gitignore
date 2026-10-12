@@ -1,42 +1,13 @@
-node_modules
-
-# Output
-.output
-.vercel
-.netlify
-.wrangler
-/.svelte-kit
-/build
-/.twiki/
-
-# Generated Cloudflare Worker types (run `wrangler types` to regenerate)
-worker-configuration.d.ts
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Editors
+node_modules/
+.twiki/
 .idea/
 .vscode/
-
-# Env
+.obsidian/
+.DS_Store
+Thumbs.db
 .env
 .env.*
-!.env.example
-!.env.test
-
-# wrangler dev (local Worker preview) secrets
 .dev.vars
 .dev.vars.*
-!.dev.vars.example
-
-# Vite
-vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
-
-# Python (content port scripts under scripts/port/)
 __pycache__/
 *.py[cod]
-.venv/
-scripts/port/.venv/
