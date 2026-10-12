@@ -1,6 +1,9 @@
 import unittest
+import base64
+import tempfile
+from pathlib import Path
 
-from prepare import callouts, transform
+from prepare import callouts, csv_page, transform
 
 
 class CompatibilityTests(unittest.TestCase):
@@ -31,6 +34,18 @@ class CompatibilityTests(unittest.TestCase):
         source = '$$\nx = 1 ' + '\\' * 3 + '\n$$\n'
         converted = transform(source, 'index.md', {'index.md'}, set())
         self.assertEqual(converted, '$$\nx = 1 ' + '\\' * 2 + '\n$$\n')
+
+    def test_csv_wrapper_preserves_original_bytes_and_escapes_cells(self):
+        payload = b'name,value\r\n<script>,42\r\n'
+        with tempfile.TemporaryDirectory() as directory:
+            file = Path(directory) / 'data.csv'
+            file.write_bytes(payload)
+            page = csv_page(file)
+        self.assertIn('data:text/csv;base64,' + base64.b64encode(payload).decode('ascii'), page)
+        self.assertIn('&lt;script&gt;', page)
+        self.assertIn('download="data.csv"', page)
+        converted = transform('[Data](/files/data.csv)', 'course/index.md', {'course/index.md'}, {'data.csv'})
+        self.assertEqual(converted, '[Data](../data.csv.html)')
 
 
 if __name__ == '__main__':

@@ -3,6 +3,10 @@
 from __future__ import annotations
 
 import hashlib
+import base64
+import csv
+import html
+import io
 import json
 import os
 import posixpath
@@ -96,6 +100,10 @@ def rewrite_target(target: str, note: str, notes: set[str], assets: set[str]) ->
         else:
             # Keep pre-existing unresolved links visible to Twiki's target audit.
             return target
+    # The pinned engine serves HTML attachments but excludes standalone CSVs.
+    # Use a small table/download page while retaining the original bytes.
+    if key in assets and key.lower().endswith(".csv"):
+        key += ".html"
     relative = posixpath.relpath(key, posixpath.dirname(note) or ".")
     result = quote(relative, safe="/.-_~")
     return result + ("?" + url.query if url.query else "") + ("#" + url.fragment if url.fragment else "")
@@ -148,6 +156,24 @@ def digest(file: Path) -> str:
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def csv_page(file: Path) -> str:
+    payload = file.read_bytes()
+    rows = list(csv.reader(io.StringIO(payload.decode("utf-8-sig"))))
+    filename = html.escape(file.name, quote=True)
+    body = "".join(
+        "<tr>" + "".join(f"<td>{html.escape(cell)}</td>" for cell in row) + "</tr>"
+        for row in rows
+    )
+    encoded = base64.b64encode(payload).decode("ascii")
+    return (
+        '<!doctype html><html lang="en"><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        f'<title>{filename}</title><h1>{filename}</h1>'
+        f'<p><a download="{filename}" href="data:text/csv;base64,{encoded}">Download original CSV</a></p>'
+        f'<table border="1"><tbody>{body}</tbody></table></html>\n'
+    )
+
+
 def slug(key: str) -> str:
     key = re.sub(r"\s", "-", key).replace("&", "-and-").replace("%", "-percent")
     return key.replace("?", "").replace("#", "")
@@ -167,6 +193,7 @@ def prepare() -> None:
     if not (output / ".git").exists():
         subprocess.run(["git", "init", "--quiet", str(output)], check=True)
     hashes = []
+    csv_wrappers = set()
     for entry in manifest:
         key = entry["key"]
         if key.startswith("/") or ".." in Path(key).parts or "\\" in key:
@@ -183,6 +210,13 @@ def prepare() -> None:
         if digest(destination) != original_hash:
             raise ValueError(f"Attachment checksum mismatch: {key}")
         hashes.append({"key": key, "size": entry["size"], "sha256": original_hash})
+        if key.lower().endswith(".csv"):
+            wrapper = key + ".html"
+            csv_wrappers.add(wrapper)
+            page = csv_page(original)
+            destination = output / wrapper
+            if not destination.exists() or destination.read_text() != page:
+                destination.write_text(page)
     changed = []
     interactive = []
     for key, original in sorted(notes.items()):
@@ -197,7 +231,7 @@ def prepare() -> None:
         for feature in ["vegalite", "kotlin", "mermaid"]:
             if re.search(r"```\s*" + feature + r"\b", text):
                 interactive.append({"note": key, "feature": feature})
-    expected = set(notes) | assets
+    expected = set(notes) | assets | csv_wrappers
     for file in output.rglob("*"):
         relative = file.relative_to(output)
         if file.is_file() and relative.parts[0] != ".git" and relative.as_posix() not in expected:
@@ -212,6 +246,11 @@ def prepare() -> None:
         "assetBytes": sum(entry["size"] for entry in manifest),
         "convertedNotes": changed, "interactive": interactive,
         "routes": routes, "attachments": hashes,
+        "csvWrappers": sorted(csv_wrappers),
+        "attachmentRoutes": [
+            {"old": "/files/" + key, "new": "/" + slug(key + ".html" if key.lower().endswith(".csv") else key)}
+            for key in sorted(assets)
+        ],
     }
     (ROOT / ".twiki/migration-report.json").write_text(json.dumps(report, indent=2) + "\n")
     print(f"Prepared {len(notes)} notes and {len(assets)} checksum-verified attachments; {len(changed)} compatibility conversions.")
