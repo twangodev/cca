@@ -30,6 +30,16 @@ await page.route('**/*', (route) =>
 );
 const checks = [];
 const limitations = [];
+const configuration = JSON.parse(readFileSync(path.join(root, 'twiki.config.json'), 'utf8'));
+const yearGroups = configuration.site.navigation.grouping.groups;
+const rail = page.locator('.doc-sidebar-left');
+async function visibleCoursePaths() {
+	return rail
+		.locator('a.course-option')
+		.evaluateAll((links) =>
+			links.map((link) => new URL(link.href).pathname).filter((path) => path !== '/')
+		);
+}
 async function visit(route) {
 	const response = await page.goto(origin + route);
 	assert.equal(response.status(), 200, route);
@@ -42,6 +52,32 @@ try {
 	await visit('/');
 	assert.match(await page.title(), /CCA Guide/);
 	assert.equal(await page.locator('article .callout').count(), 1);
+	assert.deepEqual(
+		await rail.locator('.group-label').allTextContents(),
+		yearGroups.map((group) => group.label)
+	);
+	const expectedPaths = yearGroups
+		.flatMap((group) => group.courses.map((course) => '/' + course))
+		.sort();
+	assert.deepEqual((await visibleCoursePaths()).sort(), expectedPaths);
+	const courseSearch = rail.getByRole('textbox', { name: 'Find a course' });
+	await courseSearch.fill('junior');
+	assert.deepEqual(
+		(await visibleCoursePaths()).sort(),
+		yearGroups
+			.find((group) => group.label === 'Junior Year')
+			.courses.map((course) => '/' + course)
+			.sort()
+	);
+	await courseSearch.fill('statistics');
+	await courseSearch.press('Tab');
+	assert.equal(await page.locator(':focus').getAttribute('href'), '/AP-Statistics');
+	await page.keyboard.press('Enter');
+	await page.waitForURL('**/AP-Statistics');
+	await rail.getByRole('button', { name: /Junior Year/ }).waitFor();
+	assert.match(await rail.locator('.course-switcher').innerText(), /Junior Year/);
+	await visit('/');
+	checks.push('all 23 courses grouped by year; filtering and keyboard selection');
 	await page
 		.getByRole('button', { name: /^Search/ })
 		.first()
@@ -101,9 +137,45 @@ try {
 	await visit('/');
 	assert(await page.locator('article h1').isVisible());
 	assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+	const navigationToggle = page.getByRole('button', { name: 'Toggle navigation' });
+	await navigationToggle.click();
+	await courseSearch.fill('freshman');
+	assert.deepEqual(
+		(await visibleCoursePaths()).sort(),
+		yearGroups
+			.find((group) => group.label === 'Freshman Year')
+			.courses.map((course) => '/' + course)
+			.sort()
+	);
+	await rail.getByRole('link', { name: 'Algebra 2 Honors', exact: true }).click();
+	await page.waitForURL('**/Algebra-2-Honors');
+	await page.waitForFunction(
+		() => document.querySelector('.course-switcher small')?.textContent === 'Freshman Year'
+	);
+	assert.equal(await navigationToggle.getAttribute('aria-expanded'), 'false');
+	await navigationToggle.click();
+	assert.match(await rail.locator('.course-switcher').innerText(), /Freshman Year/);
+	assert.equal(
+		await rail.getByRole('link', { name: 'Overview', exact: true }).getAttribute('href'),
+		'/Algebra-2-Honors'
+	);
+	const backdrop = page.getByRole('button', { name: 'Close navigation' });
+	const backdropBounds = await backdrop.boundingBox();
+	await backdrop.click({ position: { x: backdropBounds.width - 5, y: 5 } });
+	checks.push('mobile year selection and overview-only course navigation');
 	checks.push('mobile layout');
 	assert.deepEqual(errors, []);
 	console.log(JSON.stringify({ origin, checks, limitations, browserErrors: errors }, null, 2));
+} catch (error) {
+	console.error(
+		JSON.stringify({
+			url: page.url(),
+			browserErrors: errors,
+			heading: await page.locator('article h1').first().textContent(),
+			switcher: await rail.locator('.course-switcher').textContent()
+		})
+	);
+	throw error;
 } finally {
 	await browser.close();
 }

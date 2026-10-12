@@ -1,6 +1,7 @@
 # Local Twiki migration
 
-`local.ts` prepares a disposable vault and runs the pinned Twiki CLI. The root
+`local.ts` prepares a disposable vault and runs the shared Twiki checkout's CLI
+from `../twiki` (override with `CCA_TWIKI_ENGINE`). The root
 configuration points to authored notes; the wrapper overrides the engine's
 content directory with `.twiki/content/`. Public publication and the absence of
 a `DB` binding disable authentication locally.
@@ -28,6 +29,25 @@ retain casing and generally lose their trailing slash. Attachment routes lose
 `/files/`; CSV links end in `.csv.html`. These mappings are local, not production
 redirects.
 
+## School-year navigation
+
+`twiki.config.json` uses `site.navigation.grouping.mode: "patterns"` with ordered
+groups for Senior, Junior, Sophomore, Freshman, and Grades 8–6. The configuration
+lists every existing course exactly once. Algebra 2 and Geometry remain courses
+even though each has only an overview page.
+
+Each group accepts exact folder names in `courses`, a regular expression in
+`match`, or both. The first matching group wins, and `fallback` labels any future
+unassigned courses. Labels, membership, sorting, and filtering affect navigation
+without changing course paths or publication policy. Wisconsin's default
+semester grouping remains available as `mode: "semester"`; `mode: "none"`
+provides a flat list.
+
+This shared engine change is currently local and unpublished. CCA retains the
+registry dependency and production workflow; it does not vendor modified engine
+sources or patch installed/generated packages. See Twiki's
+`documentation/notes/guides/course-navigation.md` for the configuration reference.
+
 ## Remaining gaps
 
 - Four Vega-Lite charts across two Economics notes render as source code in
@@ -40,8 +60,5 @@ redirects.
   external URL remains for review.
 - Legacy theme JavaScript, CSS, and favicon files are restored for inventory
   verification but excluded from Twiki's published attachments.
-- Navigation uses the pinned release's Wisconsin-style course switcher. More
-  general navigation settings exist in the newer local Twiki checkout but are
-  unavailable in the published 0.1.1 package.
 
 Google auth, manually re-adding the allowlist, and production cutover are deferred.

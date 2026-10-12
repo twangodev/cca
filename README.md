@@ -1,17 +1,27 @@
 # CCA Guide
 
 Course notes, calculators, and reference material for California Crosspoint Academy.
-The local preview uses the same pinned `@twango/twiki@0.1.1` engine as Wisconsin.
-Authored Markdown and course organization remain in `src/content/cca/`.
+The local preview uses the shared Twiki checkout at `../twiki`, including
+configurable school-year grouping. Authored Markdown and course organization
+remain in `src/content/cca/`.
 
 ## Local Twiki preview
 
 Requires Bun 1.4+, Node 22.12+, Python 3.11+, and Git.
 
 ```sh
+bun install --cwd ../twiki --frozen-lockfile
 bun install --frozen-lockfile
 bun run dev
 ```
+
+Set `CCA_TWIKI_ENGINE` if the Twiki checkout is elsewhere. CCA's existing registry
+dependency remains pinned to `@twango/twiki@0.1.1` for the production workflow;
+the local wrapper uses the shared checkout until this feature is released.
+
+`twiki.config.json` assigns all 23 courses to Senior, Junior, Sophomore, Freshman,
+Grade 8, Grade 7, and Grade 6 groups. Edit the ordered `site.navigation.grouping`
+rules to change group labels or membership; no folder renaming is needed.
 
 Development binds to `127.0.0.1:5173` and requires no login. To test the Cloudflare
 build and search index:
