@@ -7,6 +7,7 @@ node_modules
 .wrangler
 /.svelte-kit
 /build
+/.twiki/
 
 # Generated Cloudflare Worker types (run `wrangler types` to regenerate)
 worker-configuration.d.ts

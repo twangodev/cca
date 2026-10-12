@@ -20,3 +20,4 @@ bun.lockb
 
 # Local tooling state
 /.claude/
+/.twiki/

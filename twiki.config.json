@@ -1,0 +1,20 @@
+{
+	"version": 1,
+	"contentDir": "src/content/cca",
+	"discovery": "filesystem",
+	"publication": "public",
+	"site": {
+		"name": "CCA Guide",
+		"title": "CCA Guide",
+		"url": "http://127.0.0.1:4175",
+		"description": "Courses, calculators, and reference material from California Crosspoint Academy.",
+		"author": {
+			"name": "James Ding",
+			"url": "https://twango.dev",
+			"github": "https://github.com/twangodev",
+			"email": "james@twango.dev"
+		},
+		"locale": "en_US",
+		"language": "en"
+	}
+}

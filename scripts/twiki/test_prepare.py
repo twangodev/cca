@@ -1,0 +1,37 @@
+import unittest
+
+from prepare import callouts, transform
+
+
+class CompatibilityTests(unittest.TestCase):
+    def test_nested_collapsible_callout_keeps_code_indentation(self):
+        source = '!!! note "Outer"\n    Text\n\n    ???+ tip "Inner"\n        ```python\n        print("hello")\n        ```\n\nFollowing\n'
+        converted = callouts(source)
+        self.assertIn('> [!note] Outer\n> Text', converted)
+        self.assertIn('> > [!tip]+ Inner\n> > ```python', converted)
+        self.assertTrue(converted.endswith('Following\n'))
+
+    def test_fenced_examples_are_not_converted(self):
+        source = '```markdown\n!!! note "Example"\n    [Asset](/files/a.pdf)\n```\n'
+        self.assertEqual(transform(source, 'course/index.md', {'course/index.md'}, {'a.pdf'}), source)
+
+    def test_note_and_asset_links_resolve_from_nested_notes(self):
+        source = '[Home](/)\n[Note](/course/other/)\n![Image](/files/course/a.png)\n<iframe src="/files/a.pdf#page=2"></iframe>\n'
+        converted = transform(source, 'course/index.md', {'index.md', 'course/index.md', 'course/other/index.md'}, {'course/a.png', 'a.pdf'})
+        self.assertIn('[Home](../index.md)', converted)
+        self.assertIn('[Note](other/index.md)', converted)
+        self.assertIn('![Image](a.png)', converted)
+        self.assertIn('src="../a.pdf#page=2"', converted)
+
+    def test_missing_attachment_fails_instead_of_silently_dropping_link(self):
+        with self.assertRaisesRegex(ValueError, 'missing attachment'):
+            transform('[Missing](/files/missing.pdf)', 'index.md', {'index.md'}, set())
+
+    def test_legacy_display_math_line_break_is_normalized(self):
+        source = '$$\nx = 1 ' + '\\' * 3 + '\n$$\n'
+        converted = transform(source, 'index.md', {'index.md'}, set())
+        self.assertEqual(converted, '$$\nx = 1 ' + '\\' * 2 + '\n$$\n')
+
+
+if __name__ == '__main__':
+    unittest.main()
