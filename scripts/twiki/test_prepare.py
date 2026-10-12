@@ -3,10 +3,23 @@ import base64
 import tempfile
 from pathlib import Path
 
-from prepare import callouts, csv_page, transform
+from prepare import ROOT, callouts, csv_page, transform
+import json
 
 
 class CompatibilityTests(unittest.TestCase):
+    def test_year_groups_cover_existing_course_folders_once(self):
+        config = json.loads((ROOT / 'twiki.config.json').read_text())
+        groups = config['site']['navigation']['grouping']['groups']
+        assigned = [course for group in groups for course in group['courses']]
+        folders = {file.name for file in (ROOT / 'src/content/cca').iterdir() if file.is_dir()}
+        self.assertEqual(set(assigned), folders)
+        self.assertEqual(len(assigned), len(folders))
+        mapping = {course: group['label'] for group in groups for course in group['courses']}
+        self.assertEqual(mapping['AP-Physics-1'], 'Freshman Year')
+        self.assertEqual(mapping['Biology-1'], 'Senior Year')
+        self.assertEqual(mapping['Geometry'], 'Grade 8')
+
     def test_nested_collapsible_callout_keeps_code_indentation(self):
         source = '!!! note "Outer"\n    Text\n\n    ???+ tip "Inner"\n        ```python\n        print("hello")\n        ```\n\nFollowing\n'
         converted = callouts(source)

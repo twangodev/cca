@@ -15,6 +15,62 @@
 			"email": "james@twango.dev"
 		},
 		"locale": "en_US",
-		"language": "en"
-	}
+		"language": "en",
+		"navigation": {
+			"mode": "courses",
+			"workspace": "CCA Guide",
+			"browse": "Browse courses",
+			"find": "Find a course",
+			"home": "Home",
+			"all": "All courses",
+			"grouping": {
+				"mode": "patterns",
+				"groups": [
+					{
+						"label": "Senior Year",
+						"courses": [
+							"AP-Calculus-BC",
+							"AP-English-Literature-and-Composition",
+							"AP-United-States-Government-and-Politics",
+							"Biology-1",
+							"Economics",
+							"Bible-12"
+						]
+					},
+					{
+						"label": "Junior Year",
+						"courses": [
+							"AP-Calculus-AB",
+							"AP-English-Language-and-Composition",
+							"AP-Statistics",
+							"AP-Computer-Science",
+							"US-History"
+						]
+					},
+					{
+						"label": "Sophomore Year",
+						"courses": ["World-History", "English-Honors", "Precalculus-Honors"]
+					},
+					{
+						"label": "Freshman Year",
+						"courses": ["English-1-Honors", "Algebra-2-Honors", "AP-Physics-1"]
+					},
+					{
+						"label": "Grade 8",
+						"courses": ["Geometry", "Bible-8"]
+					},
+					{
+						"label": "Grade 7",
+						"courses": ["Biology-7", "History-7"]
+					},
+					{
+						"label": "Grade 6",
+						"courses": ["General-Science-6", "History-6"]
+					}
+				],
+				"fallback": "Unassigned"
+			}
+		}
+	},
+	"$schema": "../twiki/cli/twiki.schema.json"
 }
