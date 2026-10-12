@@ -1,14 +1,19 @@
 # Righteousness Bible Project
 
-## Requirements:
+Related: [[README|Bible 8 overview]].
+
+## Assignment requirements
 
 - Explain how the word can impact how we live
 - Put at least one verse on the poster
 
-- Righteousness Definition: It is impossible for him to do or cause anything that is wrong
-- Impact: This means that God cannot do anything wrong, he is perfect. He can't do anything wrong. This impacts us because then we know there is a perfect God watching us from above.
+## Definition and reflection
 
-## Given Verses:
+In this project, **God's righteousness** means that God is morally right and just;
+he does not do wrong. My reflection is that we can trust a perfect God watching
+over us.
+
+## Given verses and personal reflections
 
 > [!quote] Deuteronomy: 32:4 NIV
 >
@@ -49,7 +54,12 @@ Impact on our Lives: This verse shows that God is perfect and since he is perfec
 > will find deliverance in the Lord<br/>
 > and will make their boast in him.<br/>
 
-Impact: This verse had a very powerful impact on our lives, it calls people to be Christians to follow their God and worship. It calls them to cast down their wooden idols and worship their one true saviour in a powerful display of meaningful words and prophecies of greatness.
+My Christian reflection: This passage calls people to turn from idols and worship
+God, their Savior. I see it as a powerful call to faith and trust.
+
+> [!note] Context clarification
+> The passage calls its hearers to turn to the Lord; “become Christians” was my
+> application of it, rather than wording in the quoted passage.
 
 > [!quote] Psalm: 111:1-3 NIV
 >
@@ -66,13 +76,10 @@ Impact: This verse had a very powerful impact on our lives, it calls people to b
 >
 > God made him who had no sin to be sin[a] for us, so that in him we might become the righteousness of God.
 
-Explanation:  I think this shows that even though we try to cover our mistakes, there is no hiding from God, and because of that we should try and do more good. Because God is always watching and only knows the truth.
+My reflection: I think that even though we try to cover our mistakes, there is no
+hiding from God. Because of that, we should try to do more good. God is always
+watching and knows the truth.
 
-Righteousness Definition: It is impossible for him to do or cause anything that is wrong
-
-
-
-
-
-
-
+> [!note] Passage and application
+> The verse itself focuses on Christ, sin, and becoming the righteousness of God
+> in him. The paragraph above is my personal application about accountability.
