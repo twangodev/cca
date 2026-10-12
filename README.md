@@ -1,42 +1,63 @@
-# sv
+# CCA Guide
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Course notes, calculators, and reference material for California Crosspoint Academy.
+The local preview uses the same pinned `@twango/twiki@0.1.1` engine as Wisconsin.
+Authored Markdown and course organization remain in `src/content/cca/`.
 
-## Creating a project
+## Local Twiki preview
 
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project
-npx sv create my-app
-```
-
-To recreate this project with the same configuration:
+Requires Bun 1.4+, Node 22.12+, Python 3.11+, and Git.
 
 ```sh
-# recreate this project
-bun x sv@0.15.4 create --template minimal --types ts --add prettier tailwindcss="plugins:typography" sveltekit-adapter="adapter:cloudflare+cfTarget:workers" better-auth="demo:password" mdsvex mcp="ide:claude-code+setup:remote" drizzle="database:postgresql+postgresql:neon" --install bun cca
+bun install --frozen-lockfile
+bun run dev
 ```
 
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+Development binds to `127.0.0.1:5173` and requires no login. To test the Cloudflare
+build and search index:
 
 ```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+bun run build
+bun run preview
+# http://127.0.0.1:4175
 ```
 
-## Building
+Preview uses local Workers only. Override its port with
+`bun run preview -- --port 4180`.
 
-To create a production version of your app:
+Before each command, `scripts/twiki/prepare.py` generates compatible notes and
+restores attachments under `.twiki/content/`. Source notes, the legacy repository,
+and R2 remain untouched. Everything under `.twiki/` is disposable.
+
+The attachment source defaults to `/home/jding/PycharmProjects/cca/docs`. On
+another machine, set `CCA_LEGACY_DOCS` to a copy of that directory. Assets must
+match their manifest sizes; restored copies are SHA-256 verified. Missing assets
+stop preparation rather than producing a partial site.
+
+## Validation
 
 ```sh
-npm run build
+bun run test:twiki
+bun run check
+bun run test
+# While bun run preview is running:
+bun run test:twiki:browser
 ```
 
-You can preview the production build with `npm run preview`.
+Twiki's complete check needs Lychee 0.24.2 on `PATH` (or the `LYCHEE` environment
+variable) and Playwright Chromium. After preparing the engine, install Chromium
+with `bun run twiki exec -- x playwright install chromium`.
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+See [migration notes](scripts/twiki/README.md) for compatibility details and
+remaining gaps. `.twiki/migration-report.json` records routes and asset hashes.
+
+## Existing production application
+
+The existing production workflow still builds and deploys the legacy SvelteKit
+application. Its code and dependencies remain available during this local-only
+migration: `bun run legacy:dev`, `bun run legacy:check`, and
+`bun run legacy:build`. Twiki has no auth database or production Cloudflare
+configuration; the local wrapper has no deploy command.
+
+Google auth, manually rebuilding the small allowlist, content reorganization,
+and production cutover follow after reviewing the local preview.

@@ -27,7 +27,8 @@
 		"legacy:check": "wrangler types --check && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"legacy:check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"twiki": "bun scripts/twiki/local.ts",
-		"test:twiki": "python3 -m unittest discover -s scripts/twiki -p \"test_*.py\""
+		"test:twiki": "python3 -m unittest discover -s scripts/twiki -p \"test_*.py\"",
+		"test:twiki:browser": "bun scripts/twiki/verify.mjs"
 	},
 	"devDependencies": {
 		"@better-auth/cli": "~1.4.21",
