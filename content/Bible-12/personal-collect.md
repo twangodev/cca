@@ -2,16 +2,16 @@
 
 ## Prompt
 
-Write a collect that voices uncertainty or doubt that you might be feeling regarding your future. And then ask God for what you believe you need to find peace in this uncertainty. Be sure to follow the structure of a collect. 
+Write a collect that voices uncertainty or doubt that you might be feeling regarding your future. And then ask God for what you believe you need to find peace in this uncertainty. Be sure to follow the structure of a collect.
 
-- Address God 
-- Describe an action/s of God 
-- Ask God for Something 
+- Address God
+- Describe an action/s of God
+- Ask God for Something
 - Thank God
 
-Then Write a second prayer – it doesn't have to follow the template of the collect. 
+Then Write a second prayer – it doesn't have to follow the template of the collect.
 
-Rich in personal meaning - this is a prayer that you can turn to whenever you feel on the edge. 
+Rich in personal meaning - this is a prayer that you can turn to whenever you feel on the edge.
 Submit with your Personal Collect
 
 ## Response
@@ -39,3 +39,5 @@ Grant me the resilience to handle the pressure and the focus to execute each tas
 Thank you for your constant presence and support.
 
 Amen.
+
+Related: [[lent-devotional|Lent devotional on suffering and humility]].

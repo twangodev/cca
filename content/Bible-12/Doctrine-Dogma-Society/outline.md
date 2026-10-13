@@ -1,5 +1,7 @@
 # Outline
 
+Research outline for [[essay|the essay]]. Quotation blocks retain the excerpts recorded in the original notes; exact wording, ellipses, and page references should be checked against the cited editions. Commentary applying these sources to marijuana is the student's argument, rather than a quotation or necessarily the source author's position.
+
 ## Introduction
 Brief introduction to the doctrines of the Church and Salvation, the dogma of the Sabbath, and the issue of marijuana.
 
@@ -109,6 +111,9 @@ Outline the legal challenges and status of marijuana, linking religious freedom 
 >
 > This establishes a precedent that while religious beliefs are protected absolutely, religious practices can be regulated.
 
+> [!note] Date and legal scope correction
+> The quoted note says 1872, but *Reynolds v. United States*, 98 U.S. 145, was decided in **1879**, during the October 1878 term; see the [original U.S. Reports decision](https://tile.loc.gov/storage-services/service/ll/usrep/usrep098/usrep098145/usrep098145.pdf). Doyle's 1980 article predates RFRA (1993), so this section is historical background and does not establish the full later legal standard.
+
 > [!quote] State vs. Religious Practices
 > "Only those interests of the highest order and those not otherwise served can overbalance legitimate claims to the free exercise of religion."
 >
@@ -127,6 +132,9 @@ Discuss the intersection of marijuana with public health and Christian ethical c
 > "Marijuana doesn’t have a high potential for abuse, and there are very legitimate medical applications. In fact, sometimes marijuana is the only thing that works." – Dr. Sanjay Gupta
 >
 > This quote highlights the recognition of marijuana's medical benefits, even by well-known medical professionals, which can alleviate symptoms in conditions where other medications might fail.
+
+> [!note] Medical claim and attribution limits
+> The statement attributed to Dr. Gupta is preserved as recorded; its exact wording and original context have not been independently established. It should not be treated as evidence that cannabis has no meaningful addiction risk. See [CDC's cannabis use disorder information](https://www.cdc.gov/cannabis/health-effects/cannabis-use-disorder.html) and the [FDA distinction between approved medicines and cannabis products](https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process).
 
 > [!quote] Biblical References and Ethical Considerations
 > "Perhaps it would be less of a volatile subject if Jesus had said, 'Thou shalt not smoke the wacky tobbacy' or if Paul had told Timothy to occasionally have a toke for his ailments."

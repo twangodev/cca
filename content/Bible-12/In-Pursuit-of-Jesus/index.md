@@ -1,6 +1,6 @@
 # In Pursuit of Jesus
 
-## Contents
+Personal responses to the docuseries hosted by Rasool Berry.
 
-- [[project|In Pursuit of Jesus Reflection Project]]
-- [[reflection-questions|In Pursuit of Jesus Reflection Questions]]
+- [[reflection-questions|Series reflection questions and answers]]
+- [[project|Singapore episode reflection project]] — food, hospitality, community, and cultural connections.

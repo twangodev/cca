@@ -4,7 +4,7 @@
 
 - Find 5 additional reputable sources on your doctrines, dogmas, or social contexts.
 - Write an MLA Bibliography Entry for each source.
-- Then write the summary sections of your annotated bibliography for each source. 
+- Then write the summary sections of your annotated bibliography for each source.
 
 ## Response
 
@@ -37,3 +37,6 @@ This source was utilized to explore the intersection of religious freedom and dr
 Vogel, Heinrich. "The Doctrine of the Church and Ministry." Wisconsin Lutheran Quarterly, vol. 73, no. 1, January 1976, pp. 9-22.
 
 In his article, Heinrich Vogel explores the nuanced definitions and functions of the Church, distinguishing between its universal and local manifestations and discussing the essential characteristics and operations of both. He delves into the theological underpinnings of the Church's mission, the role of the public ministry, and the ecclesiastical structure that supports its doctrinal and communal activities. This source is utilized to deepen the understanding of the Church's doctrinal foundations and its practical engagements with societal issues, particularly in how these elements inform the observance of the Sabbath and the Church's response to contemporary social challenges such as marijuana use.
+
+> [!note] Source applications
+> The proposed connections to marijuana are the student's research applications. Sources on salvation, Sabbath, or the church do not automatically discuss cannabis, and Doyle's article should not be read as a current legal survey. See [[essay|the essay's evidence review]] and [[outline|the research outline]] for qualifications.

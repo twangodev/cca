@@ -1,13 +1,15 @@
-# What If Jesus Was Serious
+# What If Jesus Was Serious?
 
-## Contents
+Reading responses to Skye Jethani's book. The nine folder names are retained for stable links; “Chapter” folders group the book's **parts** and their numbered readings. Prompts and original answers are separate, and review notes flag missing responses or distinguish personal application from the passage's wording.
 
-- [[Chapter-1/index|Chapter 1]]
-- [[Chapter-2/index|Chapter 2]]
-- [[Chapter-3/index|Chapter 3]]
-- [[Chapter-4/index|Chapter 4]]
-- [[Chapter-5/index|Chapter 5]]
-- [[Chapter-6/index|Chapter 6]]
-- [[Chapter-7/index|Chapter 7]]
-- [[Chapter-8/index|Chapter 8]]
-- [[Chapter-9/index|Chapter 9]]
+## Reading responses
+
+- [[Chapter-1/index|Part 1]]
+- [[Chapter-2/index|Part 2]]
+- [[Chapter-3/index|Part 3]]
+- [[Chapter-4/index|Part 4]]
+- [[Chapter-5/index|Part 5]]
+- [[Chapter-6/index|Part 6]]
+- [[Chapter-7/index|Part 7]]
+- [[Chapter-8/index|Part 8]]
+- [[Chapter-9/index|Part 9]]

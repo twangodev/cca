@@ -32,7 +32,7 @@ This doctrine asserts that Jesus Christ, the Son of God, took on human flesh. Th
 
 The Trinity describes the Christian Godhead as one God in three persons: Father, Son, and Holy Spirit. This fundamental doctrine emphasizes the uniqueness of God's nature and the complexity of His being, crucial for understanding the interconnectedness of God’s actions in the world
 
-#### Additional Dogmas
+### Additional Dogmas
 
 #### Virgin Birth
 
@@ -41,3 +41,6 @@ This dogma proclaims that Jesus was born of the Virgin Mary, conceived by the Ho
 #### Atonement
 
 The Atonement refers to Christ's death on the cross as a sacrifice to reconcile humanity with God. It encompasses various theological interpretations about how atonement works, such as Christus Victor, satisfaction theory, and penal substitution.
+
+> [!note] Sabbath and Sunday
+> The biblical Sabbath is the seventh day ([Exodus 20:8–11](https://www.biblegateway.com/passage/?search=Exodus+20%3A8-11&version=NIV)). Sunday is the Lord's Day in many Christian traditions, associated with Jesus's resurrection; it should not be described as an identical observance across all denominations. For example, the [Catholic Catechism, §§2174–2175](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.index.html), explicitly distinguishes them. “Doctrine” and “dogma” are used here according to the assignment's categories in [[handout|the handout]].

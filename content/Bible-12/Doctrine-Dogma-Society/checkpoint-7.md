@@ -9,4 +9,4 @@
 
 ## Response
 
-See [outline](outline.md).
+See [[outline|the research outline]].

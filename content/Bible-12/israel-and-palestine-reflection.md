@@ -1,5 +1,7 @@
 # Israel and Palestine Reflection
 
+This is an archived classroom reflection on the assigned articles. The responses record the student's perspective at the time of the assignment.
+
 ## Prompt
 Articles:
 
@@ -22,3 +24,5 @@ Read the following two articles from Sojourners - "Christian Leaders: Condemn Vi
 4. It's vital to challenge anti-Semitism whenever it arises. Distinguishing between valid criticism of policies and prejudiced views against Jews is essential. Education, dialogue, and standing with Jewish communities are key to countering this bigotry.
 5. For Christians, being peacemakers in this context may mean promoting dialogue, reconciliation, and grassroots initiatives for peace. It involves standing against injustice and encouraging solutions respectful of all parties' rights and aspirations.
 6. "Despair is the luxury of the privileged" implies that those with privilege can afford to feel despair without immediate repercussions. Maintaining hope and solidarity involves education, standing with the affected, and actively advocating for change.
+
+Related: [[evangelical-support-israel-hopes|Evangelical support for Israel and apocalyptic hopes]].

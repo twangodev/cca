@@ -3,17 +3,17 @@
 ## Objective(s)
 
 - Research Historical & Christian perspectives on selected doctrines, dogmas, etc.
-- Identify what and how the Bible speaks about your selected doctrines, dogma, and social issue/context. 
+- Identify what and how the Bible speaks about your selected doctrines, dogma, and social issue/context.
 - Synthesize how these perspectives inform our own theological understanding of a concept and our practical application of it to a social issue & context.
 
 ## Directions
 
 - Choose TWO (2) doctrines, ONE (1) dogma, and apply your research and understanding to ONE (1) social issue or social context (all listed below).
 - Research information & perspectives.
-    - You MUST use 8-10 reputable sources (peer-reviewed articles, theological websites like CT, Sojourner's, etc. no Wikipedia/History.com, Encyclopedia Brittanica) 
+    - You MUST use 8-10 reputable sources (peer-reviewed articles, theological websites like CT, Sojourner's, etc. no Wikipedia/History.com, Encyclopedia Brittanica)
         - Included in these sources, use & incorporate at least 2-3 additional books about theology/social issues.
 - Create a project presenting your research and synthesis. Project options are listed below.
-    - All work should be original and not from Al generated resources. 
+    - All work should be original and not from Al generated resources.
 - A milestone progress assignment will be provided for each bible class as part of your participation grade.
 
 | Doctrine                                   | Dogma                                                      | Social Issue/Context    |
@@ -36,7 +36,7 @@
 
 ## Rubric
 
-| Category                                                 | Possible Points | 
+| Category                                                 | Possible Points |
 |----------------------------------------------------------|-----------------|
 | Quality of Research                                      | 40              |
 | Annotated Bibliography                                   | 10              |
@@ -65,7 +65,7 @@
     - Clarity & cohesiveness of thought
     - The analysis, connections, synthesis
     - Organization & logical presentation/Line of Reasoning
-    - Creativity 
+    - Creativity
 
 > [!note]
 > All projects include an Annotated Bibliography with the 8-10 reputable sources
@@ -93,4 +93,3 @@
 
 > [!note]
 > Other Book Ideas need to be approved by Mr. Keil
-

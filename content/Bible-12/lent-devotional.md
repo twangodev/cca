@@ -5,7 +5,7 @@
 1. Interaction with the biblical text (summary, application, etc.) theme, idea, command, etc.
 2. Personal story/illustration/anecdote
 3. Prayer could follow Collect template (address god, describe actions(s) of God, ask God for something, thank God)
-4. Reflection question or two 
+4. Reflection question or two
 5. 300-400 words
 
 > [!quote]- Job 4:1-21 NIV
@@ -60,6 +60,9 @@
 
 ## Interaction with Biblical Text
 
+> [!note] Context correction
+> Eliphaz's claim that suffering results from wrongdoing is his argument, rather than the book's final explanation of Job's suffering. In [Job 42:7–9](https://www.biblegateway.com/passage/?search=Job+42&version=KJV%3BNET%3BNIV), God rebukes Eliphaz and his friends. The original devotional application about humility is preserved below; it should not turn a sufferer's pain into evidence of guilt.
+
 In Job 4:1-21, Eliphaz the Temanite addresses Job, who is grappling with immense suffering. Eliphaz speaks of the frailty and imperfection of humanity compared to God's supreme power and righteousness. He suggests that human suffering is not random; rather, it is a consequence of one’s actions. Eliphaz emphasizes the inevitability of human limitations and the futility of relying solely on human wisdom and strength.
 
 This passage reminds us that, in our Lenten journey, we are called to acknowledge our limitations and to surrender our pride. It is a time to recognize that our human understanding is not absolute and that our strength can falter. Eliphaz’s words serve as a reminder of our need for humility and dependence on God’s wisdom and guidance.
@@ -81,3 +84,5 @@ Amen.
 ## Reflection Questions
 1. How can we offer support to others in their suffering, as Job once did, without judging the reasons for their pain?
 2. In what ways can we find strength and hope in God during times of undeserved suffering?
+
+Related: [[personal-collect|Personal collect and prayer in uncertainty]].

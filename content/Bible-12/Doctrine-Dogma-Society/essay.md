@@ -5,6 +5,18 @@ hide:
 
 # Essay
 
+## Christian doctrines and marijuana legalization
+
+Archived research essay, with the original argument and bibliography retained. The proposed applications of Vogel, Zinke, Olsen, and Lewis to marijuana are the student's synthesis; they should not imply that those writers directly addressed cannabis policy.
+
+> [!note] Review of evidence and source scope
+> - The seven-entry bibliography falls short of the handout's required 8–10 sources. Edition details, source page numbers, and exact quotations still need verification from the cited editions; unavailable material has not been reconstructed.
+> - A statistical association between religiosity and attitudes does not by itself show that doctrine causes an opinion or that an individual changed views over time. The essay's stronger causal wording should be read with that limit.
+> - Doyle's 1980 article is historical legal commentary, rather than a complete account of later law. RFRA was enacted in 1993 and sets a substantial-burden/compelling-interest/least-restrictive-means test: [enacted RFRA text](https://www.govinfo.gov/app/details/BILLS-103hr1308enr).
+> - Medicinal cannabis claims require distinctions between substances, preparations, and indications. The FDA distinguishes approved cannabinoid medicines from unapproved cannabis products: [FDA research and drug approval](https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process). Cannabis can also lead to cannabis use disorder: [CDC health effects](https://www.cdc.gov/cannabis/health-effects/cannabis-use-disorder.html).
+
+## Essay text
+
 In the contemporary Christian landscape, the interaction between established religious doctrines and current social issues offers a unique opportunity for discourse and development of ethical guidelines. The doctrines of the Church and Salvation, coupled with the traditional dogma of the Sabbath, provide a robust framework through which believers can explore and respond to modern challenges, including the debate over marijuana legalization.[^1] By integrating the doctrines of the Church and Salvation with the Sabbath dogma, Christians can formulate a principled yet compassionate stance on marijuana legalization, balancing ethical considerations with societal needs.[^2] This approach not only aligns with Christian moral imperatives but also addresses the practical realities faced by communities today [^3].
 
 The Church, both in its universal and local manifestations, plays a pivotal role in the lives of believers, shaping not only their spiritual but also ethical orientations. According to Heinrich Vogel, the Church's essence lies in the gathering of sanctified believers who engage in worship, sacraments, and Christian fellowship.[^4] This foundational aspect positions the Church to address societal issues such as marijuana legalization through a lens of faith and community values. Vogel underscores the importance of correct gospel teaching and sacramental practice as marks of the true Church, suggesting that the Church's stance on ethical issues should be grounded in doctrinal integrity and biblical truth.[^4] The dual aspect of the Church, both visible and invisible, allows it to navigate the complexities of societal issues without being confined to physical or legislative boundaries.[^4] This distinction is crucial when considering marijuana, as the Church can offer spiritual guidance that transcends legal debates, focusing instead on moral and ethical considerations that resonate with both individual believers and the wider community.[^4]
