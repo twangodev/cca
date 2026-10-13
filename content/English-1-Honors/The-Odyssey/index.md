@@ -1,3 +1,3 @@
 # The Odyssey
 
-- [Packet](packet.pdf)
+- [Packet](packet.md)

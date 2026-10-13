@@ -23,18 +23,18 @@ Instructions: Read "The Story of an Hour" by Kate Chopin and answer the question
 
 5. What point of view is this story written in? How do you know?
 
-    Third Person Omniscient. We can see Mrs. Mallards emotions, and at the end we can also see Brently Mallard's emotions "He stood amazed"
+    Third Person Omniscient. We can see Mrs. Mallard's emotions, and at the end we can also see Brently Mallard's emotions "He stood amazed"
 
 6. Write a paragraph analyzing one of the themes in the short story (choose from one of the options below). In your paragraph, your topic sentence must start with a theme statement, and your paragraph must include at least 2 quotes. Correctly cite page numbers (if not applicable, cite using the author's last name).
 
     - Option 1 – In what way does the author present the theme of "freedom" in the text? In other words, what message is the author trying to convey about "freedom"?
     - Option 2 – In what way does the author present the theme of "death" in the text? In other words, what message is the author trying to convey about "death"?
 
-    In The Story of An Hour, Kate Chopin emphasizes the importance of freedom. After Josephine gives Mrs. Mallard receives the news of her dead husband, she becomes very joyful, realizing that she is finally free. "She said it over and over under her breath: 'free, free, free!'" (Chopin), Chopin emphasizes the value of freedom, Mrs. Mallard had that taken away after her marriage, and now she finally has it back. Chopin also refers to the elixir of life as freedom, "No; she was drinking in a very elixir of life through that open window". Chopin shows that freedom should be valued as much as the elixir of life, it's something that people should not take for granted.
+    In The Story of An Hour, Kate Chopin emphasizes the importance of freedom. After Mrs. Mallard receives the news of her husband's reported death from Josephine, she becomes very joyful, realizing that she is finally free. "She said it over and over under her breath: 'free, free, free!'" (Chopin), Chopin emphasizes the value of freedom, Mrs. Mallard had that taken away after her marriage, and now she finally has it back. Chopin also refers to the elixir of life as freedom, "No; she was drinking in a very elixir of life through that open window". Chopin shows that freedom should be valued as much as the elixir of life, it's something that people should not take for granted.
 
 ## Part 2: Rhetorical Analysis (45 min)
 
-Instructions: Read the speech and answer the questions below.  http://www.readwritethink.org/files/resources/lesson-docs/QueenElizSpeech.pdf
+Instructions: Read the speech and answer the questions below.  https://www.readwritethink.org/sites/default/files/resources/lesson-docs/QueenElizSpeech.pdf
 
 1. Queen Elizabeth I is sending her men to fight the Spanish Armada. What do you know about the audience based on the information in the speech? How does she take the audience into account?
 
@@ -69,3 +69,13 @@ Instructions: Read the speech and answer the questions below.  http://www.readwr
 Instructions: Answer questions about plot, characterization, point-of-view, conflict, epithets, and Homeric/epic similes in The Odyssey. Then choose a theme-related prompt (options will be given to you) and write a paragraph answering the prompt. In your paragraph, your topic sentence must start with a theme statement, and your paragraph must include at least 2 quotes. Correctly cite page numbers.
 
 Prepare for this section by thoroughly completing your tracking chart.
+
+## Review notes
+
+> [!NOTE] Corrections and interpretive qualifications
+> - **Story question 2:** Brently’s death is a mistaken report, not an event the story confirms. Louise’s conflict between grief and the attraction of independence offers a better supported internal conflict.
+> - **Story question 4:** her husband’s unexpected return is the decisive reversal. The doctors’ explanation in the final sentence is ironic; the story’s presentation of her private response makes their diagnosis open to question.
+> - **Story question 5:** the narration concentrates on Louise’s inner life. A character’s visible surprise alone does not prove an omniscient narrator; explain the access to thoughts when choosing a point-of-view label. See [Chopin’s story](https://americanliterature.com/author/kate-chopin/short-story/the-story-of-an-hour).
+> - **Speech paragraph:** Elizabeth claims courage traditionally associated with kings; she does not claim to hold the office of king. The contrast between her body and courage supports her credibility. A promise of rewards is not evidence that every soldier was a paid professional. See the [assigned speech](https://www.readwritethink.org/sites/default/files/resources/lesson-docs/QueenElizSpeech.pdf).
+
+The original responses remain above; these notes distinguish interpretation from events stated in the texts.

@@ -32,3 +32,10 @@
 9. Based on its usage here, "Reagan and his regime condoned the attacks because the Contras were trying to overthrow their Communist government." What is the most likely synonym for the word "condoned"
 
     B. Approve
+
+## Review notes
+
+> [!NOTE] Source and chronology
+> These are answers to an article whose complete text and answer choices are absent. The selected letters remain as the original responses and cannot be verified as an answer key from this note alone. The 1979–1981 embassy hostage crisis and the later Iran–Contra affair are distinct events. Iran–Contra involved secret arms transactions with Iran and diversion of proceeds to the Nicaraguan Contras; see the [congressional investigating committees’ report](https://www.presidency.ucsb.edu/documents/excerpts-the-report-congressional-committees-investigating-the-iran-contra-affair). Avoid treating a brief description of U.S. policy toward Iraq as a complete account of the hostage crisis.
+
+Related: [[iranian-revolution-article|Iranian Revolution article responses]].

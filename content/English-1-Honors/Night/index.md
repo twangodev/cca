@@ -1,7 +1,7 @@
 # Night
 
-- [Dialectical Journal](dialectical-journal.pdf)
-- [Genocide Presentation Notes](genocide-presentation-notes.pdf)
+- [Dialectical Journal](dialectical-journal.md)
+- [Genocide Presentation Notes](genocide-presentation-notes.md)
 
 ## Contents
 

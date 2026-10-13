@@ -7,7 +7,7 @@ description: Reading notes on class awareness, ambition, and Pip's changing rela
 
 Reading notes on Charles Dickens's *Great Expectations*.
 Original notes: [Analytical notes](analytical-notes.pdf).
-Related: [[index|Great Expectations materials]].
+Related: [[index|Great Expectations materials]] and [[analytical-paragraph|the resulting analytical paragraph]].
 
 ## Why has Pip's attitude toward home changed?
 
