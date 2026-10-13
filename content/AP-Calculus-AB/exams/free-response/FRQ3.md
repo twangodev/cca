@@ -6,7 +6,9 @@ Reviewed against the single page of [[../../assets/FRQ3.pdf|the original workshe
 
 A bombardier sights a target on the ground directly ahead. The bomber flies $2$ miles above the ground at $240$ mph. How fast must the sighting instrument turn when the angle between the bomber's path and the line of sight is $30^\circ$?
 
-![[../../assets/diagrams/frq3-bomber-triangle.png|Original sighting triangle]]
+![[../../assets/diagrams/ab-exam-2-bomber-triangle.svg|Bomber sighting triangle with altitude and speed]]
+
+Generated dimensioned schematic of the original triangle, with the sighting angle $\theta$, horizontal distance $x$, 2-mile altitude, and approach speed 240 mph.
 
 **Original work:** Let $x$ be the horizontal distance to the target and $\theta$ the sighting angle.
 
@@ -26,7 +28,9 @@ The work substitutes $dx/dt=-240$ but drops that negative sign in the next fract
 
 Water runs out of a conical funnel at $1\text{ in}^3/\text{s}$. The funnel has radius $4$ inches and altitude $8$ inches. Find the rate at which the water level drops when it is $2$ inches from the top.
 
-![[../../assets/diagrams/frq3-funnel-diagrams.png|Original cone and similar-triangle diagrams]]
+![[../../assets/diagrams/ab-exam-2-funnel.svg|Conical funnel dimensions and water depth]]
+
+Generated schematic using the stated radius 4 in and altitude 8 in. A water level 2 in below the top gives $h=6$ in; similar triangles give $r/h=4/8$.
 
 **Original work:** Similar triangles give
 

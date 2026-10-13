@@ -10,7 +10,9 @@ A container is an open right circular cone, 10 cm high and 10 cm in diameter at
 its opening. The water depth $h$ changes at the constant rate
 $dh/dt=-3/10$ cm/hr. Recall $V=\frac13\pi r^2h$.
 
-![[../../assets/diagrams/frq2-cone-dimensions.jpg|Student sketch of the cone and the similar-triangle ratio]]
+![[../../assets/diagrams/ab-exam-2-cone.svg|Cone dimensions and similar triangles]]
+
+Generated dimensioned schematic: cone height 10 cm, opening diameter 10 cm, water radius $r$, and depth $h$. The water level is illustrative; $r/h=1/2$.
 
 ## (a) Volume at h = 5
 

@@ -8,7 +8,9 @@ Related: [[../../classwork/solids-of-revolution|Solids of revolution]] and [[FRQ
 
 The region is bounded by $y=x^2$ and $y=9$.
 
-![[../../assets/diagrams/frq7-area-sketch.png|Student sketch of the region between the parabola and y equals 9]]
+![[../../assets/diagrams/ab-exam-2-parabola-region.svg|Parabolic region below the line y equals 9]]
+
+Generated from $y=x^2$ and $y=9$, with intersections at $x=-3$ and $x=3$ and the original region shaded.
 
 ### (a) Area
 
@@ -27,7 +29,9 @@ $$
 
 **Question:** Find the generated volume.
 
-![[../../assets/diagrams/frq7-revolution-sketch.png|Student sketch of the solid and its central gap]]
+![[../../assets/diagrams/ab-exam-2-x-axis-revolution.svg|Meridional section of the solid about the x-axis]]
+
+Generated meridional section of the solid: $x^2\le |y|\le9$ for $-3\le x\le3$. The unshaded central gap corresponds to the inner washer radius $x^2$.
 
 **Original work:**
 
@@ -42,7 +46,9 @@ $$
 
 **Question:** A number $w>9$ makes the volume about $y=w$ equal the volume in (b). Write, without solving, an integral equation for $w$.
 
-![[../../assets/diagrams/frq7-shifted-axis-sketch.png|Student sketch of rotation about an axis above the region]]
+![[../../assets/diagrams/ab-exam-2-shifted-axis.svg|Outer and inner washer radii about y equals w]]
+
+Generated washer-radius diagram for $y=w>9$: outer radius $w-x^2$ and inner radius $w-9$. The axis position is schematic and does not assign a numerical value to $w$.
 
 **Original answer:**
 
@@ -54,7 +60,9 @@ $$
 
 Let $R$ be the first-quadrant region enclosed by $y=e^{-x^2}$, $y=1-\cos x$, and the $y$-axis.
 
-![[../../assets/diagrams/frq8-region.png|Original first-quadrant region bounded by exponential and cosine curves]]
+![[../../assets/diagrams/ab-exam-2-exponential-cosine-region.svg|Exponential and cosine curves enclosing R]]
+
+Generated from the stated functions, shading only the first-quadrant region to the first intersection $a\approx0.941944$.
 
 ### (a) Area
 

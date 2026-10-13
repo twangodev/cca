@@ -8,9 +8,11 @@ $$\frac{dy}{dx}=\frac{1+y}{x},\qquad x\ne0.$$
 
 ## (a) Sketch the slope field at the eight indicated points.
 
-**Original slope-field sketch:**
+**Regenerated slope field at the indicated points:**
 
-![[../../assets/diagrams/frq32-original-slope-field.png|Student slope field]]
+![[../../assets/diagrams/ab-exam-2-slope-field.svg|Eight slope-field segments for the given differential equation]]
+
+Generated at exactly the eight indicated points, using $m=(1+y)/x$. The two segments on $y=-1$ are horizontal, as in the original sketch.
 
 **Review of the plotted slopes:** The indicated points and their slopes are:
 

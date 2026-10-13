@@ -143,9 +143,11 @@ The student sets $u=\sin8x$ and records $(1/8)\ln(\sin8x)+C$.
 
 ### 15. Comparing areas
 
-The sketch shows the decreasing curve $1/x$, a lower rectangle and an upper trapezoid on $[1,3/2]$:
+The original sketch compares the decreasing curve $1/x$ with a lower rectangle and an upper trapezoid on $[1,3/2]$. The comparison is regenerated below:
 
-![[../../assets/diagrams/Practice-Integrals-log-area-bounds.png|Original area comparison sketch]]
+![[../../assets/diagrams/ab-exam-2-log-area-bounds.svg|Rectangle and trapezoid bounds for the logarithm integral]]
+
+Generated from $y=1/x$ on $[1,3/2]$. The two panels isolate the lower rectangle and upper secant trapezoid, with areas $1/3$ and $5/12$.
 
 The written inequality is
 

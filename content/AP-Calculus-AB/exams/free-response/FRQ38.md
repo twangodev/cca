@@ -17,7 +17,9 @@ $$
 
 The rates intersect at approximately $t=1.617$ and $t=5.076$. Initially the tank contains $5000$ gallons. The source leaves the outflow value at the single instant $t=3$ unspecified; this does not affect the accumulated integral.
 
-![[../../assets/diagrams/frq38-water-flow-graph.png|Original inflow and outflow graph]]
+![[../../assets/diagrams/ab-exam-2-water-flow.svg|Analytic inflow and piecewise outflow rates]]
+
+Generated from the stated functions. Open circles preserve the unspecified outflow value at $t=3$; the intersection labels use the prompt’s rounded times.
 
 ## (a) How much water enters on $[0,7]$, to the nearest gallon?
 

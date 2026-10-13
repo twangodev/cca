@@ -10,7 +10,9 @@ Related: [[FRQ20-21|Runner and car velocity graphs]].
 A squirrel starts at building $A$ at $t=0$ and travels along a straight wire
 connected to building $B$. For $0\le t\le18$, its velocity follows this graph:
 
-![[../../assets/diagrams/frq23-squirrel-velocity.jpg|Squirrel velocity through (0,0), (2,20), (7,20), (10,−10), (14,−10), (16,10), and (18,10)]]
+![[../../assets/diagrams/ab-exam-2-squirrel-velocity.svg|Supplied piecewise-linear squirrel velocity]]
+
+Regenerated from the seven labeled vertices in the supplied graph, with straight segments between them. No physical units were added.
 
 The worksheet does not specify physical distance/time units, so numerical
 answers below use the graph's units.

@@ -8,7 +8,9 @@ $$
 \frac{dV}{dt}=-5\pi\sqrt h,\qquad V=\pi r^2h.
 $$
 
-![[../../assets/diagrams/frq42-coffeepot.png|Cylindrical coffeepot with radius 5 inches and coffee depth h]]
+![[../../assets/diagrams/ab-exam-2-coffeepot.svg|Cylinder radius and variable coffee depth]]
+
+Generated dimensioned schematic with radius 5 in and variable coffee depth $h$; the drawn cylinder height and fill level are illustrative.
 
 ## (a) Differential equation
 
