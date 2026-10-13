@@ -1,4 +1,4 @@
-# TOTC Villanelle
+# A Tale of Two Cities Villanelle
 
 ## The Blade
 
@@ -26,3 +26,7 @@ All of its operations are history<br>
 Recalled as the machine devilry<br>
 The blade falls, and another will be gone<br>
 The ending for some who did not do wrong<br>
+
+Original poem inspired by the guillotine in *A Tale of Two Cities*. The nineteen lines and repeated refrains are preserved.
+
+Related: [[chapter-4-9-outline-questions|Book III outline]] · [[50-word-short-story|50-word short story]].
