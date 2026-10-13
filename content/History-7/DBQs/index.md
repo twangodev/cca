@@ -2,5 +2,7 @@
 
 ## Contents
 
-- [[aztec-dbq|Aztec DBQ: Sacrifice v.s Agriculture]]
+- [[aztec-dbq|Aztec DBQ: Sacrifice vs. Agriculture]]
 - [[mansa-musa-hajj-dbq|Mansa Musa Hajj DBQ]]
+
+[[../README|History 7]]

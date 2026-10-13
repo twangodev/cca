@@ -1,18 +1,27 @@
 # History 7 Current Events
 
-## Countries
+Original student summaries from the 2018–2019 school year, with article citations and separate review notes. The 2016 drone article remains dated as written.
 
-- [Current Event 1](Countries/1.pdf)
-- [Current Event 2](Countries/2.pdf)
-- [Current Event 3](Countries/3.pdf)
-- [Current Event 4](Countries/4.pdf)
-- [Current Event 5](Countries/5.pdf)
-- [Current Event 6](Countries/6.pdf)
-- [Current Event 7](Countries/7.pdf)
-- [Current Event 8](Countries/8.pdf)
-- [Current Event 9](Countries/9.pdf)
+## International assignments
 
-## States
+- [[Countries/1|1. North Korea and Seychelles]]
+- [[Countries/2|2. North Korea and Spain]]
+- [[Countries/3|3. North Korea and Switzerland]]
+- [[Countries/4|4. Indonesia and North Korea]]
+- [[Countries/5|5. North Korea and Indonesia]]
+- [[Countries/6|6. UAE, Japan, Hong Kong and Turkey]]
+- [[Countries/7|7. Japan, Turkey and Hong Kong]]
+- [[Countries/8|8. Turkey, Japan and Hong Kong: aviation and lunar exploration]]
+- [[Countries/9|9. Turkey, Japan and Hong Kong: shooting, passports and drones]]
 
-- [Current Event 1](States/1.pdf)
-- [Current Event 2](States/2.pdf)
+## U.S. state assignments
+
+- [[States/1|1. Arizona and Pennsylvania: school safety, armed teachers and solar power]]
+- [[States/2|2. Pennsylvania and Arizona: resort accidents and charter schools]]
+
+[[../README|History 7]]
+
+## Contents
+
+- [[Countries/index|Countries]]
+- [[States/index|States]]
