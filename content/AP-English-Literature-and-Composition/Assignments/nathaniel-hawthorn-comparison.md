@@ -1,4 +1,4 @@
-# Nathaniel Hawthorn Comparison
+# Nathaniel Hawthorne Comparison
 
 Compare and contrast the following elements of Nathaniel Hawthorne's "The Minister's Black Veil" and "Young Goodman Brown":
 
@@ -26,3 +26,8 @@ Compare and contrast the following elements of Nathaniel Hawthorne's "The Minist
 - Hawthorne leaves key questions unanswered in both stories, creating a sense of ambiguity and prompting readers to reflect on the themes and symbols presented. The unresolved nature of the stories highlights the complexity of the themes and the lack of easy answers when confronting the dark side of human nature.
 
 By delving into these aspects, Hawthorne's "The Minister's Black Veil" and "Young Goodman Brown" provide a rich commentary on human nature, morality, and the complexities of living in a society bound by strict moral codes.
+
+## Review note
+
+> [!correction]
+> The “inherent goodness” description in the original theme paragraph is historically inaccurate: Puritan Calvinism emphasized fallen human nature, not innate goodness. Compare [chapter VI of the Westminster Confession](https://fpcna.org/beliefs/wcf/). A more defensible claim is that the stories expose the gap between public piety and concealed sin. The forest’s “revelation” of true selves remains uncertain because Brown’s experience may be a dream.

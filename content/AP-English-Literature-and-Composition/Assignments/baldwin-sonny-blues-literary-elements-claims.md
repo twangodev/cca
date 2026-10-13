@@ -1,4 +1,4 @@
-# Baldwin Sonny Blues Literary Elements Claims
+# James Baldwin — “Sonny’s Blues”: Literary Claims
 
 ## Prompt
 Write 3 claims that address the significance of choices made by Baldwin regarding characterization, setting and plot structure, point of view and theme.

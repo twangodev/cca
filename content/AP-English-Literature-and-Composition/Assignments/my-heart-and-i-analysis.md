@@ -4,7 +4,7 @@
 
 Read Browning's poem. Summarize each stanza in one sentence.
 
-What is the speaker's situation in this poem? How does her repeated reference to "my heart and I," as thought her heart were separate from her, reveal her attitude toward her experiences? Consider how the poem's tone and mood reflect the speaker's perspective?
+What is the speaker's situation in this poem? How does her repeated reference to "my heart and I," as though her heart were separate from her, reveal her attitude toward her experiences? Consider how the poem's tone and mood reflect the speaker's perspective?
 
 ## Response
 

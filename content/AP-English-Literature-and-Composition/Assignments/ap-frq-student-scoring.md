@@ -1,5 +1,8 @@
 # 2022 AP FRQ Student Scoring
 
+> [!note] Classroom scores and the official rubric
+> These are the student’s scoring judgments, not confirmed College Board scores. The order is **thesis (0–1), evidence/commentary (0–4), sophistication (0–1)**. Each row uses whole points, so the original **1–2.5–0** for 3B is informal, not an official score. A conclusion paragraph is not itself required for the sophistication point; complexity must be developed within the argument. See the [2022 scoring guidelines](https://apcentral.collegeboard.org/media/pdf/ap22-sg-english-literature.pdf).
+
 ## 1A
 
 1-3-0
@@ -55,4 +58,4 @@ Sophistication: No sophistication
 
 Thesis: Non-existent, no defensible claim, very broad
 Evidence: Has 1 evidence and defensible claim responds a little to the prompt
-Sophistication: No sophistication 
+Sophistication: No sophistication

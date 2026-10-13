@@ -14,7 +14,7 @@ Read the poem at its most literal level to form a basic understanding of it. Thi
 Identify and characterize the speaker of the poem, relationship of idea that signal speaker's attitude toward the subject.
 
 ### Style Details
-How does the style contribute to the poem's meaning. Connect style to meaning by providing evidence for your interpretation of the poem.
+How does the style contribute to the poem’s meaning? Connect style to meaning by providing evidence for your interpretation of the poem.
 
 ## Stanzas and Line Breaks
 - Think of stanzas as paragraphs - they function to do three things
@@ -31,12 +31,18 @@ How does the style contribute to the poem's meaning. Connect style to meaning by
 Pattern of rhyme for the entire poem
 
 ### Free Verse
-Poem that does not rhyme
+
+Poetry without a regular metrical plan or fixed rhyme scheme. A poem without rhyme is not automatically free verse: **blank verse** is unrhymed iambic pentameter. [Free verse](https://www.poetryfoundation.org/education/glossary/free-verse); [blank verse](https://www.poetryfoundation.org/categories/blank-verse).
+
+> [!note] Definition correction
+> The original notes defined free verse only as a poem that does not rhyme. Meter also matters.
 
 ### End Rhyme
 Rhyme occurs at the end of the line
 
 ### Internal Rhyme
+
+Rhyme within a line, rather than only at line endings.
 
 ## Diction
 
@@ -44,5 +50,10 @@ Rhyme occurs at the end of the line
 A word's explicit meaning
 
 ### Connotation
-Refers to the associated a word caries
+The associations a word carries
 
+## Related Notes
+
+- [[figurative-language]]
+- [[syntax]]
+- [[shifts]]

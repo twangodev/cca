@@ -3,9 +3,9 @@
 ## Prompt
 
 - You will write your own "new year" poem. 
-- It must follow the form and structure of Cliffton's poem (1 stanza, 15 lines, no capitalization or punctuation - so essentially one continuous thought)
+- It must follow the form and structure of Clifton's poem (1 stanza, 15 lines, no capitalization or punctuation - so essentially one continuous thought)
 - You must use at least 4 poetic elements (consecutive similes = 1, Line 3 & 5)
-- You can be more explicit than Cliffton or you can keep them more ambiguous. Keep in mind – what are your thoughts/feelings as you enter 2024?
+- You can be more explicit than Clifton or you can keep them more ambiguous. Keep in mind – what are your thoughts/feelings as you enter 2024?
 - Please list your additional 3 poetic elements (not simile) beneath your poem 
 
 ## Response

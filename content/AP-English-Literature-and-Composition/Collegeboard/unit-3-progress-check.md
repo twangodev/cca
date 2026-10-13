@@ -6,8 +6,7 @@ The following excerpt is from Jamaica Kincaid’s novel Lucy, published in 1990.
 
 In your response you should do the following:
 
-Respond to the prompt with a thesis that presents a defensible interpretation.
-
+- Respond to the prompt with a thesis that presents a defensible interpretation.
 - Select and use evidence to support your interpretation.
 - Explain how the evidence supports your interpretation.
 - Use appropriate grammar and punctuation in communicating your argument.
@@ -23,7 +22,7 @@ Respond to the prompt with a thesis that presents a defensible interpretation.
 
 Write a thesis statement that you would use for an essay that analyzes how Kincaid uses literary elements and techniques to develop the conflict that arises from the complex interaction of Lucy and Mariah’s different values. Beneath your thesis statement, write a paragraph in support of your thesis that uses at least one piece of evidence from the text.
 
-## Response
+## Original Response
 
 In Jamaica Kincaid's "Lucy," through the use of imagery, contrast, and introspection, Kincaid crafts a vivid picture that juxtaposes Lucy's resilience against Mariah's idealistic naiveté, unraveling the intricate dance of conflict born from their clashing cultural vistas and personal philosophies.
 

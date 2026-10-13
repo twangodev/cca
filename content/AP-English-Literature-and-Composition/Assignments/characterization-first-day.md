@@ -20,8 +20,8 @@
 
 5. How do the characters change throughout the story?
 
-      The girl seems to mature throughout the story. Originally, she seems to just follow her mom around, kind of like in an blind, aimless sense. Towards the end, she accepts that she’s on her own.
+      The girl seems to mature throughout the story. Originally, she seems to just follow her mom around, kind of like in a blind, aimless sense. Towards the end, she accepts that she’s on her own.
 
-6. Do you see some characters differently form the way they see themselves?
+6. Do you see some characters differently from the way they see themselves?
 
       I think so. The girl views her mom as someone she’s ashamed as, which I wouldn’t totally agree with judging from the given context. Her mom seems to strive to ensure that her daughter is educated, even if there are many challenges in the way. Not all parents would be willing to go through so many hoops to ensure that their kids get good and high quality education.

@@ -2,6 +2,9 @@
 
 ## Quotes
 
+> [!note] Quotation record
+> The original journal did not supply the requested edition or page numbers. Quotation wording and chapter placement remain unverified; reflections below are the student’s readings, not statements endorsed by the narrator or author.
+
 Record at least 5 quotes from your assigned reading. Include page numbers in the next column.
 
 Respond, using a variety of reflection types. Use the codes above to label your responses and try to include a variety of different reflections.
@@ -12,13 +15,13 @@ Respond, using a variety of reflection types. Use the codes above to label your 
 - Reflect: Apply the quote to a broader theme or universal conflict. What does it tell you about the human condition?
 - Your World: Make a connection between the text and your life or experiences.
 
-| Quote                                                                                                                  | Response                                                                                                                                                                                                                                                                                                 |
-|------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| "Winter was every kid's favorite season in Kabul, at least those whose fathers could afford to buy a good iron stove." | Reflect: This quote speaks to the disparities in living conditions and childhood experiences based on economic status. It highlights the reality that joy and comfort in one's environment are often dictated by financial means, a universal theme across cultures and times.                           |
-| "Kites were the one paper-thin slice of intersection between those spheres."                                           | Evaluate: This statement reflects on the emotional distance between the protagonist and his father. It's poignant to see that their connection hinges on something as fragile as kite flying, suggesting deeper issues in their relationship.                                                            |
-| "Afghans cherish custom but abhor rules. And so it was with kite fighting."                                            | Your World: This draws a parallel to how traditions are upheld in my community. Despite the existence of rules, there's often a deeper respect for unwritten customs that guide behavior more powerfully than any formal regulation.                                                                     | 
-| "If you asked, I would,"                                                                                               | Question: Why does Hassan exhibit such unwavering loyalty to Amir, despite the latter's often hurtful behavior? This dynamic raises questions about the nature of friendship and loyalty.                                                                                                                |
-| "I was going to win. There was no other viable option."                                                                | Evaluate: Amir's determination to win the kite tournament to gain his father's approval is an example of how parental expectations can profoundly impact a child's psyche and self-esteem. This reflects the universal theme of seeking parental approval and the lengths children will go to obtain it. |
+| Quote | Response |
+| --- | --- |
+| "Winter was every kid's favorite season in Kabul, at least those whose fathers could afford to buy a good iron stove." | Reflect: This quote speaks to the disparities in living conditions and childhood experiences based on economic status. It highlights the reality that joy and comfort in one's environment are often dictated by financial means, a universal theme across cultures and times. |
+| "Kites were the one paper-thin slice of intersection between those spheres." | Evaluate: This statement reflects on the emotional distance between the protagonist and his father. It's poignant to see that their connection hinges on something as fragile as kite flying, suggesting deeper issues in their relationship. |
+| "Afghans cherish custom but abhor rules. And so it was with kite fighting." | Your World: This draws a parallel to how traditions are upheld in my community. Despite the existence of rules, there's often a deeper respect for unwritten customs that guide behavior more powerfully than any formal regulation. |
+| "If you asked, I would," | Question: Why does Hassan exhibit such unwavering loyalty to Amir, despite the latter's often hurtful behavior? This dynamic raises questions about the nature of friendship and loyalty. |
+| "I was going to win. There was no other viable option." | Evaluate: Amir's determination to win the kite tournament to gain his father's approval is an example of how parental expectations can profoundly impact a child's psyche and self-esteem. This reflects the universal theme of seeking parental approval and the lengths children will go to obtain it. |
 
 ## Literary Argument
 
@@ -43,7 +46,7 @@ In Khaled Hosseini's "The Kite Runner," Amir's tumultuous past in Afghanistan pr
 > Highlights the fragility of Amir's relationship with his father and its impact on his actions.
 
 > [!quote]
-> "Afghans cherish custom but abhor rules. And so it was with kite fighting." 
+> "Afghans cherish custom but abhor rules. And so it was with kite fighting."
 >
 > Reflects the societal context shaping Amir's identity.
 
@@ -51,4 +54,3 @@ In Khaled Hosseini's "The Kite Runner," Amir's tumultuous past in Afghanistan pr
 > "I was going to win. There was no other viable option."
 >
 > Shows Amir's deep-seated need for approval and how his past shapes his present.
-

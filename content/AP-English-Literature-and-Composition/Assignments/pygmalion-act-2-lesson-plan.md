@@ -25,7 +25,7 @@ Why is proper English pronunciation crucial for societal acceptance?
 
 ### Objectives
 1. To transform Eliza's rough and unrefined accent into one befitting high society.
-2. To demonstrate the power and opportunity that comes with speaking the English correctly and properly.
+2. To demonstrate the power and opportunity that comes with speaking English correctly and properly.
     1. Use examples from history and current times to show times when individuals have raised their social status by communicating in a more refined manner.
     2. Once Eliza can speak properly, take her to places where she can use her refined English to her advantage. By doing so, she may be able to witness the reactions of others when she speaks with her new accent.
 
@@ -33,7 +33,7 @@ Why is proper English pronunciation crucial for societal acceptance?
 - Begin with a no-nonsense lecture on the importance of speaking proper English in London's elite circles.
     - In London's elite circles, speech is more than just communication; it's a badge of one's upbringing and education. A single mispronounced word can close doors, while the proper accent can open pathways to unimaginable opportunities.
 - Use a phonograph to play examples of various accents, emphasizing the superiority of the received pronunciation.
-    - The phonograph will showcase the diverse tapestry of English accents, each telling its own story. The received pronunciation stands out, not just for its clarity but for the prestige it commands. Listening and contrasting will help Eliza discern the nuances. Additionally, This is where Higgins is able to show off his own mastery of the English language, providing a model for Eliza to emulate.
+    - The phonograph will showcase the diverse tapestry of English accents, each telling its own story. The received pronunciation stands out, not just for its clarity but for the prestige it commands. Listening and contrasting will help Eliza discern the nuances. Additionally, this is where Higgins is able to show off his own mastery of the English language, providing a model for Eliza to emulate.
 - Introduce the technicalities of phonetics, emphasizing the precision and importance of each sound.
 
 ### Guided Practice
@@ -49,3 +49,6 @@ Why is proper English pronunciation crucial for societal acceptance?
 
 ### Higgins's Tone & Language Choices
 "Eliza, your current way of speaking won't get you anywhere in life. If you want to be someone, you need to sound like someone. The importance of speaking the King's English in high society cannot be overstated. It's not just about the words, but how you say them. So let's not waste any more time and get straight to work. And remember, I won't tolerate laziness or half-hearted attempts."
+
+> [!note] Creative assignment
+> This is an imagined lesson plan in Higgins’s voice, not a recovered document from Shaw’s play. Claims that one accent is “superior” represent the character’s social prejudices rather than a linguistic fact; the student’s creative response is preserved.

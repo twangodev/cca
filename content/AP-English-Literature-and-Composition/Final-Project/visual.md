@@ -1,6 +1,9 @@
 # Visual
 
-![Visual](visual.jpg)
+> [!note] Creative adaptation
+> The dialogue below was written for this portrait; it is not quoted from Shelley, Shaw, or Twain. The “Politician” is the portrait's adaptation of Twain's political satire; the related proposal's engine-building “Inventor” is not in [*Cannibalism in the Cars*](https://www.gutenberg.org/files/3189/3189-h/3189-h.htm). The Victorian laboratory is an artistic setting choice, not the historical setting of *Frankenstein*.
+
+![Hand-drawn portrait with the Inventor, Henry Higgins, Victor Frankenstein, Kathy H., and the student amid old and new technology](visual.jpg)
 
 ## Notes
 
@@ -11,7 +14,7 @@
 - Victor in Victorian lab
 - Emphasizes balancing innovation with ethics
 - All the new AI and technology seem pretty relevant to Victor Frankenstein
-- Quote: "Hopefully they learned from my story"
+- Original portrait dialogue: "Hopefully they learned from my story"
 
 ### Henry Higgins:
 
@@ -20,14 +23,14 @@
 - I actually had a friend who studied Computer Science and Linguistics and Henry Higgins reminds me of him
 - Importance of linguistics in AI and communication
 - Higgins in English study
-- Quote: "Machines cannot teach the soul of a language"
+- Original portrait dialogue: "Machines cannot teach the soul of a language"
 
 ### The Politician:
 
 - From Mark Twain's Cannibalism in the Cars
 - Critiques bureaucracy
 - Importance of efficient solutions and breaking norms
-- Quote: "We can't become slaves to our own inventions; they should serve us—not the other way around"
+- Original portrait dialogue: "We can't become slaves to our own inventions; they should serve us—not the other way around"
 
 ### Kathy H.:
 

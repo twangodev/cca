@@ -3,7 +3,7 @@
 ## Analysis
 
 - Noticing variation in short and longer sentences
-- Different lengths might be used for a change in pace or emphasize a specific idea
+- Different lengths might be used for a change in pace or to emphasize a specific idea
 
 ### Cumulative Sentence
 Independent clause that is followed by subordinate clauses or phrases that add detail, often convey detailed descriptions or qualifications
@@ -12,5 +12,4 @@ Independent clause that is followed by subordinate clauses or phrases that add d
 Begins with subordinate clauses or phrases that build toward the main clause
 
 ### Inverted Sentence
-Sentence where the verb appears before the subject
-
+A sentence that reverses the expected word order, for example by placing the verb before the subject.

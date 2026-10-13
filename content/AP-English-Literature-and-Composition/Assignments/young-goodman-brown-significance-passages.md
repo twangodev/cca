@@ -1,5 +1,8 @@
 # Young Goodman Brown Significance Passages
 
+> [!note] Archived responses and gaps
+> The original responses are preserved below. Passages 2, 4, and 7 have no written response in this archive. In passage 1, the supplied quotation's “not would kill her” is a transcription error for “no; ’twould kill her.” Hawthorne leaves the forest experience uncertain; the interpretations below describe what Brown believes he has seen, rather than established facts about every towns-person. [Read the story](https://www.gutenberg.org/files/512/512-h/512-h.htm#goodman).
+
 Explain the significance of the following passages in a well-developed, concise paragraph
 
 1. "Poor little Faith!" thought he, for his heart smote him. "What a wretch am I to leave her on such an errand! She talks of dreams, too, Methought as she spoke there was trouble in her face, as if a dream had warned her what work is to be done tonight. But no, not would kill her to think it. Well, she's a blessed angel on earth; and after this one night I'll cling to her skirts and follow her to heaven."

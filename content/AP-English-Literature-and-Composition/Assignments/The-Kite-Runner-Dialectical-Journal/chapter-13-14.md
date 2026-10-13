@@ -2,6 +2,9 @@
 
 ## Quotes
 
+> [!note] Quotation record
+> The original journal did not supply the requested edition or page numbers. Quotation wording and chapter placement remain unverified; reflections below are the student’s readings, not statements endorsed by the narrator or author.
+
 Record at least 5 quotes from your assigned reading. Include page numbers in the next column.
 
 Respond, using a variety of reflection types. Use the codes above to label your responses and try to include a variety of different reflections.
@@ -12,17 +15,17 @@ Respond, using a variety of reflection types. Use the codes above to label your 
 - Reflect: Apply the quote to a broader theme or universal conflict. What does it tell you about the human condition?
 - Your World: Make a connection between the text and your life or experiences.
 
-| Quote                                                                     | Response                                                                                                                                                                                                                                                                                          |
-|---------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| "I envied her. Her secret was out. Spoken. Dealt with."                   | Reflect: This quote speaks to the human longing for confession and the freedom it brings. It mirrors the universal desire to be unburdened by our past, highlighting the cathartic power of sharing our deepest secrets.                                                                          | 
-| "It's the happiest day of my life"                                        | Your World: This quote, reflecting Baba's feelings about Amir's marriage, connects to the joy parents feel during their children's significant life events. It reminds me of the pride and happiness my parents showed at my graduation, a universal sentiment of parental love and pride.        | 
-| "A bear had come that he couldn't best."                                  | Evaluate: This metaphorical reference to Baba's cancer battle illustrates the inevitable human struggle against mortality. It judges the resilience and fighting spirit that characterizes human life, even in the face of insurmountable odds.                                                   | 
-| "Teaching may not pay much but it's what I want to do. It's what I love." | Question: Why does society often undervalue professions that are foundational to its development, like teaching? This quote raises concerns about societal values and priorities, questioning the recognition and support for educators.                                                          | 
-| "I actually said that to him, that I wished he were dead."                | Understand: This quote, reflecting Soraya's guilt and regret over her harsh words to her father, underscores the complexity of family relationships. It helped me understand the depth of regret that can come from anger, and the importance of forgiveness and understanding in familial bonds. | 
+| Quote | Response |
+| --- | --- |
+| "I envied her. Her secret was out. Spoken. Dealt with." | Reflect: This quote speaks to the human longing for confession and the freedom it brings. It mirrors the universal desire to be unburdened by our past, highlighting the cathartic power of sharing our deepest secrets. |
+| "It's the happiest day of my life" | Your World: This quote, reflecting Baba's feelings about Amir's marriage, connects to the joy parents feel during their children's significant life events. It reminds me of the pride and happiness my parents showed at my graduation, a universal sentiment of parental love and pride. |
+| "A bear had come that he couldn't best." | Evaluate: This metaphorical reference to Baba's cancer battle illustrates the inevitable human struggle against mortality. It judges the resilience and fighting spirit that characterizes human life, even in the face of insurmountable odds. |
+| "Teaching may not pay much but it's what I want to do. It's what I love." | Question: Why does society often undervalue professions that are foundational to its development, like teaching? This quote raises concerns about societal values and priorities, questioning the recognition and support for educators. |
+| "I actually said that to him, that I wished he were dead." | Understand: This quote, reflecting Soraya's guilt and regret over her harsh words to her father, underscores the complexity of family relationships. It helped me understand the depth of regret that can come from anger, and the importance of forgiveness and understanding in familial bonds. |
 
 ## Character Details & Motives
 
-These chapters introduce some new characters in Ami's life. Consider the details included about each character and write down what you can in the space below. Then, consider how each character contrasts or complements Amir's character, perspective, and motives.
+These chapters introduce some new characters in Amir's life. Consider the details included about each character and write down what you can in the space below. Then, consider how each character contrasts or complements Amir's character, perspective, and motives.
 
 ### Soraya
 - **Character Details:** Soraya is depicted as compassionate, intelligent, and facing her own past mistakes with grace.
@@ -43,4 +46,3 @@ These chapters introduce some new characters in Ami's life. Consider the details
 - **Character Details:** She is nurturing, musically talented, and deeply cares for her family's well-being.
 - **Motives/Aspirations:** Khala Jamila wishes for her family's happiness and social acceptance.
 - **Contrast/Complement to Amir:** Her nurturing nature and focus on family harmony complement Amir's longing for acceptance and love. Her traditional views on family and reputation contrast with Amir's more conflicted feelings about identity and belonging.
-

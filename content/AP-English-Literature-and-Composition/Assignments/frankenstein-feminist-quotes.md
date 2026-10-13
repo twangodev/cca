@@ -25,3 +25,7 @@
 >
 > Victor’s ambition to create life challenges traditional gender roles, as the act of creation and giving life has typically been associated with femininity and motherhood. His quest to usurp this role can be seen as a critique of the male-dominated scientific community's attempts to control and dominate natural processes traditionally associated with women. The pursuit of such power reflects a patriarchal desire to surpass the limits of nature, including those boundaries traditionally governed by women.
 
+> [!note] Quotation provenance
+> These excerpts and commentary are preserved from the assignment. The edition and page numbers were not recorded. The first excerpt begins mid-sentence, and the 1818 and 1831 texts differ; check the assigned edition before reusing them as exact quotations.
+
+Related: [[frankenstein-reflection|Narrator and responsibility reflection]].

@@ -6,7 +6,10 @@ Choose an object, setting, or event, and discuss different ways that it can func
 
 Examples or ideas could include but are not limited to: fog, a gun, religious icon, American Flag, a cave, an apple, or an open window.
 
-Provide the name of the text/film, author and the symbol. Then list the different interpretations that symbol holds in each text. 
+Provide the name of the text/film, author and the symbol. Then list the different interpretations that symbol holds in each text.
+
+> [!note] Evidence still needed
+> These are proposed symbolic readings. Add an author and a specific passage or scene for each, as the prompt requests. The *Lord of the Flies* entry does not identify a cave scene; do not substitute a general claim about savagery for evidence that the particular object functions as a symbol. Plato’s allegory and Homer’s epic are not novels or films, so check whether the assignment permits those choices.
 
 ## Response
 

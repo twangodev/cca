@@ -1,5 +1,9 @@
 # The Kite Runner Quiz 1
 
+> [!note] Review of original answers
+> The original answers are retained. In Section 2, question 1, the plot flaw is not a magical potion or a solution that is “too easy”: Hassan asks why the man kills his wife to make himself cry when an onion could produce tears. [Publisher’s reading guide](https://www.penguinrandomhouse.com/books/83013/the-kite-runner-by-khaled-hosseini/9781101217238/readers-guide/).
+> Section 2, question 2 presents “the way people cut each other’s throats” as an exact quotation, but no chapter/page or supporting passage is supplied here. Treat its wording as unverified until checked against the assigned edition.
+
 ## Section 1
 
 Fill in the blanks to complete the sentence about the novel. (8 points)
@@ -11,8 +15,7 @@ Fill in the blanks to complete the sentence about the novel. (8 points)
 5. When Afghanistan falls to the **Soviets**, Amir and Baba are forced to flee to **Pakistan** in a truck.
 6. Amir becomes engaged to Soraya after Baba asks her father's permission.
 
-## Section 2
-Short Answer
+## Section 2: Short Answer
 
 1. What issue does Hassan point out to Amir about his story?
 
@@ -41,7 +44,7 @@ Short Answer
 
     Baba views sin as a form of theft, believing that all sins are variations of stealing (e.g., lying is stealing someone's right to the truth). He justifies this view by emphasizing the importance of integrity and honor. This view contrasts with Amir's sin against Hassan, which involves betrayal and cowardice. Amir's guilt over his inaction during Hassan's assault and his later actions towards Hassan underscore his moral failing and the deep impact of betrayal.
 
-7. Explore the role (his actions) of Rahim Kahn in the lives of Baba and Amir.
+7. Explore the role (his actions) of Rahim Khan in the lives of Baba and Amir.
 
     Rahim Khan plays a pivotal role in the lives of Baba and Amir. He acts as a confidant and moral compass for Baba, offering support and understanding. For Amir, Rahim Khan provides encouragement for his writing and later serves as a catalyst for Amir's redemption by revealing the truth about Hassan and urging Amir to return to Afghanistan to atone for his past mistakes.
 

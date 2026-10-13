@@ -27,3 +27,8 @@ Then read "Villanelle for an Anniversary" and answer the following questions.
 - The refrain lines, "A spirit moved, John Harvard walked the yard," and "The books stood open and the gates unbarred," emphasize the enduring presence of inspiration and opportunity. Their repetitive nature in the poem underscores the timeless availability of knowledge and the spirit of intellectual exploration, mirroring the cyclical nature of renewal and discovery.
 - "The books stood open and the gates unbarred" symbolizes unrestricted access to knowledge and opportunity, inviting an open, inclusive pursuit of learning. "By grace or works" explores whether achievements are due to divine providence or personal effort, highlighting a fundamental query about the nature of success and redemption in both secular and spiritual realms.
 - The final stanza calls for a renewal of efforts where past challenges were met, urging engagement with the spirit of discovery and resilience. The refrain lines evolve to act as a motivational echo, encouraging ongoing exploration and open-mindedness, thus shifting from historical reflection to a call to action for continual intellectual and spiritual engagement.
+
+## Review note
+
+> [!correction]
+> In the first poem, the grammatical source of “vital blood” is the speaker’s dark passion—his hatred—rather than the city alone. The city provokes the sustaining passion, making the final attraction to it more complex. See [McKay’s “The White City”](https://www.poetryfoundation.org/poems/46463/the-white-city).

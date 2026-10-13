@@ -1,5 +1,11 @@
 # Written Reflection
 
+> [!note] Review of the original reflection
+> Personal observations, invented dialogue, and interpretations are preserved below. Three distinctions matter when citing this project:
+> - Twain's story does not contain the engine-building “Inventor” or workshop described here. Those are the portrait's imagined adaptation; the story's political satire operates through a stranger's narrative and parliamentary procedure. [Twain's text](https://www.gutenberg.org/files/3189/3189-h/3189-h.htm).
+> - The dialogue attributed to Victor, Higgins, and the Inventor was composed for the portrait, not taken from the literary works. The Victorian laboratory and gravel-versus-paved roads are also artistic choices; Frost describes paths similarly worn, rather than a technological contrast. [Frost's poem](https://www.poetryfoundation.org/poems/44272/the-road-not-taken).
+> - Bradbury's timed, third-person account of the automated house is not stream of consciousness: it follows routines and personifies the house rather than rendering a person's associative inner thoughts. “Automated routine,” “time-marked narration,” and “personification” fit the described effect. [Bradbury's story](https://www.btboces.org/Downloads/7_There%20Will%20Come%20Soft%20Rains%20by%20Ray%20Bradbury.pdf).
+
 ## Characterization
 
 I chose Victor Frankenstein because his story in Mary Shelley's Frankenstein resonated with me during our classroom discussions on the ethical implications of scientific advancements. I appreciated how the novel explored the responsibilities and consequences of unchecked ambition, themes that are relevant to AI or DNA modification (such as GMO) today.

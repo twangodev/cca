@@ -2,6 +2,9 @@
 
 ## Quotes
 
+> [!note] Quotation record
+> The original journal did not supply the requested edition or page numbers. Quotation wording and chapter placement remain unverified; reflections below are the student’s readings, not statements endorsed by the narrator or author.
+
 Record at least 5 quotes from your assigned reading. Include page numbers in the next column.
 
 Respond, using a variety of reflection types. Use the codes above to label your responses and try to include a variety of different reflections.
@@ -12,19 +15,21 @@ Respond, using a variety of reflection types. Use the codes above to label your 
 - Reflect: Apply the quote to a broader theme or universal conflict. What does it tell you about the human condition?
 - Your World: Make a connection between the text and your life or experiences.
 
-| Quote                                                                                                                                    | Response                                                                                                                                                                                                                                                                                                                               |
-|------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| "But at this point in time, we strongly discourage U.S. citizens from attempting to adopt Afghan children."                              | Evaluate: This quote highlights a significant challenge faced by those trying to adopt children from war-torn countries. The bureaucratic hurdles reflect a broader issue of how global crises and political red tape can hinder humanitarian efforts, even when individuals are motivated by compassion and a genuine desire to help. |
-| "Sour apples, remember? It's just like the sour apples,"                                                                                 | Reflect: This quote captures the theme of patience and the idea that waiting for the right time can lead to better outcomes. It's a poignant reminder of the importance of enduring difficult times with the hope that things will improve, mirroring the larger human struggle for happiness and fulfillment despite adversity.       |
-| "It's a dangerous business, making promises to kids."                                                                                    | Understand: This quote helped me understand the weight of promises made to vulnerable individuals, especially children, who place their trust in adults. It underscores the responsibility that comes with giving hope to someone else and the potential heartbreak when those promises are not fulfilled.                             |
-| "I was on my knees, screaming. Screaming through my clenched teeth. Screaming until I thought my throat would rip and my chest explode." | Your World: This quote reminded me of moments of profound despair and helplessness in my life. It captures the raw emotion of encountering a situation beyond one's control, where the pain is so acute that it consumes all senses. It's a universal experience of grief and loss that deeply resonates.                              |
-| "We're going to America, you and I. Did you hear me? We're going to America!"                                                            | Reflect: This quote symbolizes hope and a new beginning, reflecting the universal desire for a better life and the pursuit of dreams. It speaks to the human condition of seeking refuge and happiness, especially in the context of escaping conflict and finding safety in a new land.                                               |
+| Quote | Response |
+| --- | --- |
+| "But at this point in time, we strongly discourage U.S. citizens from attempting to adopt Afghan children." | Evaluate: This quote highlights a significant challenge faced by those trying to adopt children from war-torn countries. The bureaucratic hurdles reflect a broader issue of how global crises and political red tape can hinder humanitarian efforts, even when individuals are motivated by compassion and a genuine desire to help. |
+| "Sour apples, remember? It's just like the sour apples," | Reflect: This quote captures the theme of patience and the idea that waiting for the right time can lead to better outcomes. It's a poignant reminder of the importance of enduring difficult times with the hope that things will improve, mirroring the larger human struggle for happiness and fulfillment despite adversity. |
+| "It's a dangerous business, making promises to kids." | Understand: This quote helped me understand the weight of promises made to vulnerable individuals, especially children, who place their trust in adults. It underscores the responsibility that comes with giving hope to someone else and the potential heartbreak when those promises are not fulfilled. |
+| "I was on my knees, screaming. Screaming through my clenched teeth. Screaming until I thought my throat would rip and my chest explode." | Your World: This quote reminded me of moments of profound despair and helplessness in my life. It captures the raw emotion of encountering a situation beyond one's control, where the pain is so acute that it consumes all senses. It's a universal experience of grief and loss that deeply resonates. |
+| "We're going to America, you and I. Did you hear me? We're going to America!" | Reflect: This quote symbolizes hope and a new beginning, reflecting the universal desire for a better life and the pursuit of dreams. It speaks to the human condition of seeking refuge and happiness, especially in the context of escaping conflict and finding safety in a new land. |
 
 ## Sequencing
 
 As we approach the end of the novel, consider how various plot events and plot orders work in a sequence. What is the significance of each plot event and the order in which they occur?
 
 In the space below, consider the different plot events, listed in the order they occur. Analyze each plot event's purpose and the significance of the plot order. Significance can be derived from studying character growth, conflict, and themes.
+
+### Violence and the slingshot
 
 1. Assef threatens Hassan and Amir, but Hassan holds him off with the threat of his slingshot (Chap 5)
 
@@ -39,6 +44,8 @@ In the space below, consider the different plot events, listed in the order they
     This event is significant as it mirrors the earlier encounter with Assef but with a reversal of power. Sohrab's actions against Assef are symbolic of breaking the cycle of violence and abuse. It also serves as the catalyst for Amir's redemption, offering him a chance to make amends for his past mistakes through Sohrab, Hassan's son.
 
 
+### Writing and paternal approval
+
 1. Rahim Khan reads Amir's short story and writes "Bravo" (Chap 4)
 
     This event is crucial for Amir’s self-esteem and his pursuit of writing. Rahim Khan's encouragement provides Amir with the validation he desperately seeks from his father, setting the foundation for Amir's aspirations and his eventual career as a novelist.
@@ -51,6 +58,8 @@ In the space below, consider the different plot events, listed in the order they
 
     This event is significant for demonstrating Baba's eventual acceptance of Amir's talents and interests. It symbolizes the reconciliation and understanding between father and son, highlighting the theme of parental approval and support in shaping one’s identity.
 
+
+### Family and adoption
 
 1. Soraya discusses adoption with her parents (Chap 13)
 

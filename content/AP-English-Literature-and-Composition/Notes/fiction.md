@@ -2,14 +2,15 @@
 
 ## Characters in Longer Works of Fiction
 
-- Characters are either dynamic or static
+- Characters can be described as dynamic or static, depending on whether they undergo a significant change.
 - Character growth and character change does not equal the same thing
 - Character development is often enriched by a character's inconsistent behavior
 
 ## Stock and Foils
 
 ### Stock Characters
-Move the plot forward or illuminate major character's motivations and development
+
+Recognizable, conventional character types, such as a cruel stepmother or an eccentric detective. Their familiarity can help move the plot forward or illuminate a major character’s motivations; those functions alone do not define a stock character.
 
 ### Foil
 Contrasting character who shines a spotlight onto the protagonist through contrasting traits
@@ -24,11 +25,15 @@ Conversation between two or more characters—an essential way to reveal charact
 
 Three elements to identify when reading dialogue:
 - The content of what is being said
-- They way it is being said, including the language and the state directions for delivering the line
+- The way it is being said, including the language and the stage directions for delivering the line
 - The reaction and response from other characters
 
-### Soliloquy and Monologues
-A character, alone on state, reveals their thoughts or emotions, as if the character is thinking out loud
+### Soliloquies and Monologues
+
+A **monologue** is an extended speech by one character, which may address other characters. A **soliloquy** expresses a character’s private thoughts aloud, conventionally while alone on stage. [Poetry Foundation: soliloquy](https://www.poetryfoundation.org/education/glossary/soliloquy).
+
+> [!note] Definition correction
+> The original notes described both forms as a character alone on stage. That describes the conventional soliloquy, not every monologue.
 
 ## Long Fiction and Drama
 
@@ -68,4 +73,9 @@ Slang or colloquial language
 Words that are generally perceived through your senses because they are a part of the physical world
 
 ### Abstract
-Lass tangible and refer more to concepts or ideas
+Less tangible and refer more to concepts or ideas
+
+## Related Notes
+
+- [[characters-and-plot]]
+- [[narrative-perspective-pov]]

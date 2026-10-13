@@ -1,22 +1,25 @@
 # Handout
 
+> [!note] Original assignment
+> Dates and scoring are preserved from the classroom handout. Its performance-band headings use a 25-point scale, while individual criteria have different maximums; the handout does not explain how those bands convert to each criterion's score. No revised scoring scheme has been invented.
+
 ## Portrait of an AP Lit Student
 
-One of the most remarkable benefits of studying literature is that we constantly take the opportunity to think, evaluate, judge, and self-reflect. Sometimes literature is cathartic; sometimes we want to trade places with a character, other times we just want to escape for a little while. They become part of our lives for a few days, weeks, months, or even years. And then there are those characters who all know too well; they don't exactly look like or talk like you, but they're staring you in the face as you gaze into that reflection on the page. Literature reminds you to peer into our souls when nobody is watching.
+One of the most remarkable benefits of studying literature is that we constantly take the opportunity to think, evaluate, judge, and self-reflect. Sometimes literature is cathartic; sometimes we want to trade places with a character, other times we just want to escape for a little while. They become part of our lives for a few days, weeks, months, or even years. And then there are those characters we all know too well; they don't exactly look like or talk like you, but they're staring you in the face as you gaze into that reflection on the page. Literature reminds you to peer into our souls when nobody is watching.
 
 - Select six to seven major characters we've studied from the various novels, plays, short stories, and poems we read for this academic year.
     - At least two must be from novels, two from short stories, at least one from a play, and one from a poem.
 
 ### Visual (3-4 Minutes)
 
-- Then, create a portrait scene with yourself and those characters. You may draw, paint, or create an interesting but tasteful collage representation. These can be done digitally as well, but printed color copies must be available for me. The scene may be from a favorite work favorite part of your life or your life to become.
+- Then, create a portrait scene with yourself and those characters. You may draw, paint, or create an interesting but tasteful collage representation. These can be done digitally as well, but printed color copies must be available for me. The scene may be from a favorite work, a favorite part of your life or your life to become.
 - Do your best to stay as close as possible to the original persona and image of the characters.
 - You should include brief quotes or scenes that reflect you or your defining moment that's reflected in your portrait.
 - You will then give a brief presentation of your Portrait to the class and receive questions from your classmates. Be sure to provide an in-depth examination of the characters and yourself and the resulting interpretation.
 
 ### Proposal (1-1.5 Pages)
 
-You must submit me to me no later than Tuesday, May 7th. Your proposal should include the following
+You must submit your proposal no later than Tuesday, May 7th. Your proposal should include the following
 
 - List of characters and the novels, short stories, and poems that they come from.
 - A brief-1-2 sentence explanation about why you chose that character.
@@ -38,7 +41,7 @@ You must submit me to me no later than Tuesday, May 7th. Your proposal should in
 
 | Criteria                                       | Excellent (21-25 points)                                                                                                                                                                                                                   | Good (15-20 points)                                                                                                                                                                 | Satisfactory (10-14 points)                                                                                                                                                | Needs Improvement (1-9 points)                                                                                       |
 |------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| Visual Representation (35 points)              | The visual portrait is creatively and thoughtfully composed, showing a deep understanding of the characters and their significance. It closely adheres to the students' explanations and visually integrates quotes or scenes effectively. | The portrait is well-composed and demonstrates a good understanding of the characters, with minor deviations from the proposed explanation or less effective integration of quotes. | The portrait meets basic requirements but tacks creativity or detailed understanding of the characters. Integration of quotes or scenes is minimal or somewhat irrelevant. | The portrait is incomplete, shows little effort, or fails to effectively represent the chosen characters and scenes. |
+| Visual Representation (35 points)              | The visual portrait is creatively and thoughtfully composed, showing a deep understanding of the characters and their significance. It closely adheres to the students' explanations and visually integrates quotes or scenes effectively. | The portrait is well-composed and demonstrates a good understanding of the characters, with minor deviations from the proposed explanation or less effective integration of quotes. | The portrait meets basic requirements but lacks creativity or detailed understanding of the characters. Integration of quotes or scenes is minimal or somewhat irrelevant. | The portrait is incomplete, shows little effort, or fails to effectively represent the chosen characters and scenes. |
 | Proposal Clarity and Justification (15 points) | The proposal is clear and concise, providing insightful explanations for character choices with well-cited sources.                                                                                                                        | The proposal adequately explains character choices with appropriate citations, though explanations or citations may lack depth.                                                     | The proposal provides basic explanations for character choices but lacks depth or has minimal citation errors.                                                             | The proposal is unclear, lacks justification for character choices, or contains significant citation errors.         |
 | Written Reflection (45 points)                 | The reflection is detailed and insightful, thoroughly discussing characterization, setting, plot structure, themes, and literary techniques. Demonstrates a deep personal connection to literature.                                        | The reflection covers all required elements with good detail and understanding, showing a personal connection to the Literature.                                                    | The reflection addresses all elements but lacks depth or critical analysis, showing a basic connection to the literature.                                                  | The reflection is incomplete, superficial, or fails to connect personal experiences with literary analysis.          |
 | Presentation and Explanation (30 points)       | Presentation is engaging, clear, and well-organized. The student effectively explains their choices and responds confidently to questions.                                                                                                 | Presentation is clear and organized, with a good explanation of choices. Responses to questions are adequate but may lack depth.                                                    | Presentation is somewhat clear but poorly organized or explained. Responses to questions are tentative or superficial.                                                     | Presentation is unclear or disorganized with poor explanations and weak responses to questions.                      |
@@ -57,9 +60,11 @@ You must submit me to me no later than Tuesday, May 7th. Your proposal should in
 - Blind Date
 - Babylon Revisited
 - The Jilting of Granny Weatherall
-- Young Goodman Browne
-- The Minister's Black Veil There Will Come Soft Rains
-- Fall of the House of Usher Orientation
+- Young Goodman Brown
+- The Minister's Black Veil
+- There Will Come Soft Rains
+- The Fall of the House of Usher
+- Orientation
 - Cannibalism in the Cars
 - A Rose for Emily
 - Life After High School
@@ -99,7 +104,7 @@ You must submit me to me no later than Tuesday, May 7th. Your proposal should in
 - East of the Jordan
 - Genesis
 - Loveliest of Trees
-- Stoppying by Woods on a Snowy Evening
+- Stopping by Woods on a Snowy Evening
 - The Colonel
 - The Night When Joy Began
 - The Waking

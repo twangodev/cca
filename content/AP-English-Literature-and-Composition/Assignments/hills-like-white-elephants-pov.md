@@ -50,3 +50,8 @@
 6. The point of view used in "Hills Like White Elephants" is third-person limited objective. The narrator reports the
    events and dialogue without providing direct insight into the characters' thoughts or feelings, leaving it to the
    reader to interpret the emotional nuances.
+
+## Review note
+
+> [!correction]
+> Response 6 describes **third-person objective** (also called dramatic or external) narration. “Limited” commonly describes access to one character’s interior viewpoint; this response instead emphasizes the narrator’s withholding of thoughts. The absinthe explanation in response 3 is a possible interpretation, not an explicitly stated motive.

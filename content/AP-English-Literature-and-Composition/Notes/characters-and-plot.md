@@ -1,11 +1,13 @@
 # Character and Plot
 
+> [!note] Review clarification
+> The original heading put complex, hard-to-categorize literary characters under “Commercial Fiction Characters.” The comparison is separated below. These are classroom tendencies, not rules that every genre or character must follow.
+
 ## Commercial vs. Literary Fiction
 
-Commercial fiction is solely used to entertain or make money
+Commercial fiction generally emphasizes entertainment and a broad market audience.
 
-Literary Fiction has artistic intentions looking to yield and entertain but also understanding - broaden, deepen, and
-sharpen the reader’s awareness of life
+Literary fiction emphasizes artistic exploration and understanding as well as entertainment: it may broaden, deepen, and sharpen the reader’s awareness of life. These categories overlap; neither excludes commercial success or artistic value.
 
 ## Characters
 
@@ -31,20 +33,20 @@ Coming of age story (bildungsroman) - shows how the young character grows from i
 
 A pivotal realization about life
 
-## Commercial Fiction Characters
+## Classroom Comparison of Characterization
 
-### Main Character
+### Literary Fiction Emphasis
 
 - Less easily labeled and pigeonholed
 - Could be wholly unsympathetic or even despicable
-- Deals with characters who have both “good” and “evil” impulses; three -dimensional
+- Deals with characters who have both “good” and “evil” impulses; three-dimensional
 - Allow the reader to observe human nature in complexity & multiplicity
 - Good writers “show, not tell,” which allow the characters to be dramatized
 
-#### Consistent with Behavior
+### Commercial Fiction Conventions
 
 - Attractive and sympathetic
-- Not perfect, but fundamentally decent, honest good-hearted, and preferable good-looking
+- Not perfect, but fundamentally decent, honest good-hearted, and preferably good-looking
 - May have larger-than-life qualities or defy laws of “ordinary “ people
 - Vices must be willing to be accepted by the reader (e.g. James Bond)
 
@@ -59,7 +61,7 @@ Only have one or two predominant traits; summed up in a sentence or two
 Complex & many-sided
 
 > [!tip]
-> Most short stories will only have one or two round characters; minor characters must primarily remain flat
+> Short stories often concentrate development on a few characters. Minor characters may be flat, but this is not a requirement.
 
 ### Stock Characters
 
@@ -79,7 +81,7 @@ Undergoes some distinct change of character, personality, or outlook
 - Time and place, the when and where of a literary text
 - “Bedrock” or “harmony” of a narrative on which the characters or soloists of the story are maneuvered
 - Includes objective facts - community or nation, date and time, weather, and season
-- Setting should illuminate character, not the other way around
+- Setting and character can illuminate one another.
 - Author will often contrast character’s emotions with the setting
 - Consider how the setting takes place to the story as whole by examining details that might seem physical and objective
 
@@ -101,7 +103,7 @@ Opening section that provide background information about characters, setting an
 
 #### Rising Action
 
-After an inciting incident or even, the conflict and complications the main character experiences begin to build
+After an inciting incident or event, the conflict and complications the main character experiences begin to build
 
 #### Climax
 
@@ -113,8 +115,7 @@ Details the result (or fallout) of the climax or turning point
 
 #### Denouement (Resolution)
 
-“Untying the not” balance is restored to the world after conflict has been resolved - many authors leave this
-“unfinished” so readers can construct their own meaning at the end of the story
+“Untying the knot”: the outcome or resolution after the central conflict. A resolution need not restore balance; some authors leave conflicts open so readers must interpret the ending.
 
 ### Strategies of Structure
 

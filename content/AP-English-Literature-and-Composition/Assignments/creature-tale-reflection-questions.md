@@ -8,7 +8,7 @@
 
     How does the creation's absorption of knowledge backfire on him? How does it do the same for Frankenstein?
 
-2. How does the Creation's recounting of the events with the DeLacy's with the young girl at the creek (and subsequent man), William & Justine influence how we understand and empathize with it? Do these experiences justify his actions (William & Justine) or what he desires from Frankenstein? Explain in thorough detail
+2. How does the Creation's recounting of the events with the De Laceys with the young girl at the creek (and subsequent man), William & Justine influence how we understand and empathize with it? Do these experiences justify his actions (William & Justine) or what he desires from Frankenstein? Explain in thorough detail
 
 ## Response
 

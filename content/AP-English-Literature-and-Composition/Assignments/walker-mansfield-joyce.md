@@ -7,10 +7,10 @@
    the refusal?
 
    I think that the mother’s refusal to let Dee have the quilts is rather a permanent shift in character. As one of the
-   more climatic elements within the story, this is one of the first time the mom stands up against Dee. She is standing
-   up for her own views and perception of family heritance and legacy. Dee, pictured as the “perfect sister”, as she’s
+   more climactic elements within the story, this is one of the first time the mom stands up against Dee. She is standing
+   up for her own views and perception of family inheritance and legacy. Dee, pictured as the “perfect sister”, as she’s
    educated and confident, when compared to her sister Maggie, “the ugly duckling”, has probably never had this moment
-   before, which is what makes this moment so climatic and significant. The mom may have felt inferior to Dee, which is
+   before, which is what makes this moment so climactic and significant. The mom may have felt inferior to Dee, which is
    why she probably let Dee kind of roll over her in the past.
 
    The mom recognizes the genuine connection Maggie has with the quilts and their shared heritage - compared with Dee’s
@@ -40,7 +40,7 @@
    Maggie may be considered a developing character, as when the mom stands up for her, she may gain confidence and
    understand the meaning of the heritage associated with the quilts.
 
-   Flat characters would be the boyfriend. All he does is just show that Dee has changed, doesn’t add to much to the
+   Flat characters would be the boyfriend. All he does is just show that Dee has changed, doesn’t add too much to the
    plot and his personality is still relatively vague.
 
    The epiphany is the moment of realization when the mom realizes that she should stand up for Maggie and have the

@@ -1,5 +1,8 @@
 # Allegory and Symbolism in "Young Goodman Brown" by Nathaniel Hawthorne
 
+> [!note] Definition clarification
+> The assignment's definition of allegory is simplified: an allegory sustains a symbolic level alongside its literal story, but not every detail must be a symbol. The table records interpretations, not a fixed answer key. Brown's vision of the community may be a dream; Goody Cloyse's apparent association with the devil should be read within that uncertainty. [Hawthorne's story](https://www.gutenberg.org/files/512/512-h/512-h.htm#goodman).
+
 An **ALLEGORY** is a story in which everything is a **SYMBOL.** An Allegory has two meanings: a literal one and a symbolic one. The symbolic meaning contains moral, social, religious, or political significance, and characters are often personifications of abstract ideas, such as charity or greed.
 
 Choose FIVE significant people or items from the story, identify what larger concept he/she/it stands for, and then provide textual evidence to support your interpretation

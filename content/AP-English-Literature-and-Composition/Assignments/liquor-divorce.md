@@ -12,13 +12,13 @@ Why is the domestic metaphor of cutlery appropriate here?
 Discuss the double meaning of "spoons".
 What is the significance of the table at which they are sitting being made of granite?
 
-Who are what are "the knives they have hired"? 
+Who or what are "the knives they have hired"?
 
 ## Response
 
 ### I Tasted a Liquor Never Brewed
 I don't think there's as much of a comparison to alcoholic intoxication. Instead, I think the author somewhat uses
-alcoholic intoxication as a way to describe the beauty of nature, which can come from the intoxication of alcohol. This 
+alcoholic intoxication as a way to describe the beauty of nature, which can come from the intoxication of alcohol. This
 is supported by the author's use of "inebriate of air" and "debauchee of dew", all phrases that can be used to show
 the beauty of nature.
 
@@ -38,3 +38,8 @@ The double meaning of "spoons" could be that they are literally everyday spoons,
 The granite table could be a metaphor for the hardness of the situation they are facing. Granite is known to be a very hard, durable material, and divorce often involves hearts which are very hard and unwilling to change/conform.
 
 The knives that they have hired could refer to divorce attorneys, who often have a reputation for being "cutthroat" and ruthless. They are hired to cut the marriage apart, and by doing so they are legally cutting the hearts of the two people involved.
+
+## Review note
+
+> [!correction]
+> The Dickinson response reverses the central metaphor: the speaker’s exhilaration in nature is compared to intoxication, not beauty caused by actual alcohol. The pearl tankards suggest precious drinking vessels; the blue inns evoke sky. The snowy hats belong to seraphs, not hats covered in literal snow. These are figurative readings grounded in [Dickinson’s poem](https://www.gutenberg.org/files/12242/12242-h/12242-h.htm). The original response above remains preserved.

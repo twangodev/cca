@@ -5,7 +5,7 @@ Journey of the Magi, Genesis, and A Little East of Jordan
 ## Prompt
 
 - Read the following three poems and answer the corresponding questions for each poem.
-- Then write a complex claim – one that addresses two texts – and describes how the use of allusion contributes to the nuanced interpretation of the poems as a whole. 
+- Then write a complex claim – one that addresses two texts – and describes how the use of allusion contributes to the nuanced interpretation of the poems as a whole.
 
 ## Response
 
@@ -27,6 +27,9 @@ Journey of the Magi, Genesis, and A Little East of Jordan
     The images in the second section of the poem, which describe the arrival in a temperate valley and the subsequent events, contrast sharply with the harshness and desolation of the first part. These images, such as the "running stream and a water-mill beating the darkness," the "three trees on the low sky," and the "old white horse galloped away in the meadow," evoke a sense of peace and natural beauty. They suggest connections with the life of Christ, particularly the three trees which can be interpreted as a foreshadowing of the Crucifixion. These images hint at the redemption and transformation that the birth of Christ brings into the world, aligning with the themes of death and rebirth that permeate the poem.
 
 ### Genesis
+
+> [!note] Source to identify
+> The saved assignment does not identify the author or include the text of the poem called “Genesis.” The observations below are preserved, but the creation-order, ribs, and ark details need checking against that particular poem before treating them as verified textual evidence.
 1. Find the passages in the book of Genesis to which this poem alludes. Would you call the allusions serious or playful, or both?
 
     The poem alludes to the creation story of Adam and Eve in the Book of Genesis, specifically to the parts where Eve is created from Adam's rib (Genesis 2:21-22) and the story of Noah's Ark (though the Ark itself and the giraffes are not in the Genesis creation narrative, but in the story of Noah in Genesis chapters 6-9). The allusions can be considered both serious and playful: serious in their engagement with foundational religious narratives, but playful in their imaginative reinterpretation and casual, speculative tone, particularly the idea of reversing the creation order and including giraffes sticking their necks out of the ark.

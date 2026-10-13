@@ -51,3 +51,8 @@
 - Word choice such as "silent nights," "straight as dead men," and "pastel lights" juxtaposes the vibrancy and challenges of inner-city life against the perceived tranquility and artificiality of life outside it, effectively using vivid imagery to draw contrasts.
 - Figurative language, like comparing houses to "dead men" and describing the lights as "pastel," employs metaphor and imagery to evoke a sense of lifelessness and artificial beauty, contrasting with the implied vibrancy and authenticity of the inner city.
 - The repetition of "inner city" and "home" underscores a central theme of the poem, emphasizing the speaker's reclamation and affection for their environment, despite its external perceptions, using diction to redefine and embrace the concept of home.
+
+## Review note
+
+> [!correction]
+> “Mid-Term Break” has **seven tercets followed by a single final line**: eight stanzas, not seven of varying lengths. It has no sustained end-rhyme scheme; the closing “clear”/“year” rhyme ties the final isolation to the preceding stanza. See [Heaney’s poem](https://www.poetryfoundation.org/poems/57041/mid-term-break). In the Clifton observations, “straight as dead men” is a **simile**, not a metaphor. The single-stanza assertion should be checked against the assigned edition; this archive does not include that page.

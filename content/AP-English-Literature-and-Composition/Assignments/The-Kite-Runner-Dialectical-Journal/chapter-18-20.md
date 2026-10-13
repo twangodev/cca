@@ -2,6 +2,9 @@
 
 ## Quotes
 
+> [!note] Quotation record
+> The original journal did not supply the requested edition or page numbers. Quotation wording and chapter placement remain unverified; reflections below are the student’s readings, not statements endorsed by the narrator or author.
+
 Record at least 5 quotes from your assigned reading. Include page numbers in the next column.
 
 Respond, using a variety of reflection types. Use the codes above to label your responses and try to include a variety of different reflections.
@@ -12,17 +15,20 @@ Respond, using a variety of reflection types. Use the codes above to label your 
 - Reflect: Apply the quote to a broader theme or universal conflict. What does it tell you about the human condition?
 - Your World: Make a connection between the text and your life or experiences.
 
-| Quote                                                                                                      | Response                                                                                                                                                                                                                                                                                                    |
-|------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| "How could I have been so blind? The signs had been there for me to see all along."                        | Reflect: This quote emphasizes the theme of realization and regret that permeates the novel. It speaks to the human tendency to overlook the truth when it's inconvenient or painful, showing how we often only see what we want to until reality forces our eyes open.                                     |
-| "There is only one sin. And that is theft... When you tell a lie, you steal someone's right to the truth." | Evaluate: This judgment on the nature of sin and the impact of lying underscores the moral backbone of the story. It criticizes deceit and highlights the deep, often overlooked consequences of seemingly simple actions.                                                                                  |
-| "I can't go to Kabul... I have a wife in America, a home, a career, and a family."                         | Your World: This quote resonates with the struggle of balancing personal responsibility with the pull of unresolved past issues. It reflects the universal conflict between moving forward and making amends with the past.                                                                                 |
-| "There is a way to be good again."                                                                         | Reflect: This hopeful statement suggests the possibility of redemption, a central theme of the novel. It suggests that despite past mistakes, it's never too late to make things right, offering a universal message of hope and forgiveness.                                                               |
-| "I felt like a tourist in my own country."                                                                 | Your World: This quote captures the feeling of disconnection and alienation many experience when returning to a place that has changed or when they have changed themselves. It's a poignant reflection on identity and belonging, relevant to anyone who has ever felt out of place in a familiar setting. |
+| Quote | Response |
+| --- | --- |
+| "How could I have been so blind? The signs had been there for me to see all along." | Reflect: This quote emphasizes the theme of realization and regret that permeates the novel. It speaks to the human tendency to overlook the truth when it's inconvenient or painful, showing how we often only see what we want to until reality forces our eyes open. |
+| "There is only one sin. And that is theft... When you tell a lie, you steal someone's right to the truth." | Evaluate: This judgment on the nature of sin and the impact of lying underscores the moral backbone of the story. It criticizes deceit and highlights the deep, often overlooked consequences of seemingly simple actions. |
+| "I can't go to Kabul... I have a wife in America, a home, a career, and a family." | Your World: This quote resonates with the struggle of balancing personal responsibility with the pull of unresolved past issues. It reflects the universal conflict between moving forward and making amends with the past. |
+| "There is a way to be good again." | Reflect: This hopeful statement suggests the possibility of redemption, a central theme of the novel. It suggests that despite past mistakes, it's never too late to make things right, offering a universal message of hope and forgiveness. |
+| "I felt like a tourist in my own country." | Your World: This quote captures the feeling of disconnection and alienation many experience when returning to a place that has changed or when they have changed themselves. It's a poignant reflection on identity and belonging, relevant to anyone who has ever felt out of place in a familiar setting. |
+
+> [!warning] Incomplete response and possible transcription error
+> The final unreliable-narrator question has no answer in the saved work. The quotation below says “Amir and me,” even though Amir narrates this journal; verify the character name against the novel rather than silently correcting a quotation.
 
 ## Narrator's Reliability
 
-Consider the following quotes form various points in the novel. Knowing Baba's great secret, how do they have a different meaning to Amir as an adult? How does Amir's narration influence the significance of each quote?
+Consider the following quotes from various points in the novel. Knowing Baba's great secret, how do they have a different meaning to Amir as an adult? How does Amir's narration influence the significance of each quote?
 
 - "But in none of his stories did Baba ever refer to Ali as his friend. The curious thing was, I never thought of Amir and me as friends either."
 

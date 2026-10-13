@@ -2,18 +2,16 @@
 
 ## Section 1: Matching
 
-Matching the following quotes to the character who said each. (8 points)
+Match the following quotes to the character who said each. (8 points)
 
-<ol type="a">
-    <li>"That's the Afghanistan I know. You? You've always been a tourist here, you just didn't know it."</li>
-    <li>"Blood is a powerful thing, bachem, and when you adopt, you don't know whose blood you're bringing into your house."</li>
-    <li>"You're gutless. It's how you were made. And that's not such a bad thing because your saving grace is that you've never lied to yourself about that. Not about that. Nothing wrong with cowardice as long as it comes with prudence."</li>
-    <li>"Teaching may not pay much, but it's what I want to do! It's what I love, and it's a whole lot better than collecting welfare, by the way."</li>
-    <li>"And I dream that someday you will return to Kabul to revisit the land of our childhood. If you do, you will find an old faithful friend waiting for you."</li>
-    <li>"Public justice is the greatest kind of show, my brother. Drama. Suspense. And, best of all, education en masse."</li>
-    <li>"I'm a dying man and I will not be insulted! It has never been about money with me, and you know that."</li>
-    <li>"Not tonight. There is no pain tonight."</li>
-</ol>
+- **A.** "That's the Afghanistan I know. You? You've always been a tourist here, you just didn't know it."
+- **B.** "Blood is a powerful thing, bachem, and when you adopt, you don't know whose blood you're bringing into your house."
+- **C.** "You're gutless. It's how you were made. And that's not such a bad thing because your saving grace is that you've never lied to yourself about that. Not about that. Nothing wrong with cowardice as long as it comes with prudence."
+- **D.** "Teaching may not pay much, but it's what I want to do! It's what I love, and it's a whole lot better than collecting welfare, by the way."
+- **E.** "And I dream that someday you will return to Kabul to revisit the land of our childhood. If you do, you will find an old faithful friend waiting for you."
+- **F.** "Public justice is the greatest kind of show, my brother. Drama. Suspense. And, best of all, education en masse."
+- **G.** "I'm a dying man and I will not be insulted! It has never been about money with me, and you know that."
+- **H.** "Not tonight. There is no pain tonight."
 
 1. Amir: C
 2. Assef: F
@@ -24,7 +22,7 @@ Matching the following quotes to the character who said each. (8 points)
 7. Rahim Khan: G
 8. Soraya: D
 
-## Section Two
+## Section 2
 
 ### Prompt
 
@@ -57,7 +55,7 @@ Hassan's victimization and unwavering loyalty highlight the themes of betrayal a
 
 Baba's complex character and his expectations shape Amir's internal conflict and his pursuit of approval and redemption. Baba's moral code and hidden secrets add depth to the narrative and influence Amir's development and actions throughout the book.
 
-## Section Three
+## Section 3
 
 ### Prompt
 

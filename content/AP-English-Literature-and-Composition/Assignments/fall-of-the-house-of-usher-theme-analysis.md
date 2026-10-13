@@ -15,7 +15,7 @@ Complete this work on the attached handout.
 1. In the absence of contact with the real world, the human imagination can produce a distorted perception of reality.
 2. When isolated from the real world, a person can be infected by another person's fears and false perceptions of reality.
 3. If artists (many critics believe that Roderick Usher represents a typical creative artist) completely turn away from the external world and become drawn into the internal world of their imaginations, they ultimately destroy their capacity to create and may eventually destroy themselves.
-4. The landscape and the minds of the characters are mirror images reflecting the theme of nothingness-the house and family are lifeless, barren. 
+4. The landscape and the minds of the characters are mirror images reflecting the theme of nothingness-the house and family are lifeless, barren.
 5. The Ushers betray their individuality: as a result, they love, merge (hence this is called the "incest theme") and become one being, and eventually drag each other to death.
 6. The apocalypse, the ending of the world and the collapse of all constructions at the moment of final judgment, befalls the Ushers (hence this is called the "apocalyptic theme.)
 
@@ -23,6 +23,9 @@ Complete this work on the attached handout.
 
 1. Explain how the theme can be seen as a valid interpretation of the meaning of the story. A Valid Critical Analysis is one that applies to the entire text. Show how the theme is valid by giving 3 examples: one from the beginning, one from the middle, and one from the end of the short story (see handout).
 2. Find a key passage which illustrates the theme. A key passage is defined as shorter section, about 8-30 lines, of a longer work of fiction which sharply illuminates theme or character, captures an important element of the whole story, and is more richly composed than other sections. "Richness" can be seen in philosophical content, detail, or word choice. Find ONE key passage to support the theme (see handout).
+
+> [!note] Interpretation and textual evidence
+> The response below argues for psychological distortion. In the supplied adaptation, however, the narrator **reports** the house collapsing and Madeline returning from the vault. Reading those events as hallucinations is an interpretation to defend, rather than an established fact of the plot. The printed pages 22, 27, and 33 belong to the adaptation, not necessarily other editions.
 
 ## Response
 
@@ -33,13 +36,13 @@ In the absence of contact with the real world, the human imagination can produce
 
 ### Finding Evidence: Examples From Story
 
-View [PDF](../assets/the-fall-of-the-house-of-usher.pdf)
+Read [[../assets/the-fall-of-the-house-of-usher|the classroom text in Markdown]] or use the [[../assets/the-fall-of-the-house-of-usher.pdf|printable PDF]].
 
-| Page Number | Specific Textual Examples | What happens                                                                                                                                                                                                                                                                                          | 
-|-------------|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 22          | Beginning Example         | At the beginning of the story, the narrator arrives at the House of Usher and immediately feels an overwhelming sense of dread that seems disproportionate to the actual scene. The house’s appearance and atmosphere inexplicably affect his mood, indicating the start of his distorted perception. |
-| 27          | Middle Example            | The narrator becomes increasingly enmeshed in Usher's gloomy and distorted world, engaging in activities that seem disconnected from reality. Their avoidance of speaking about Madeline and the dream-like state induced by Roderick's music contribute to a shared hallucinatory experience.        |
-| 33          | End Example               | In the climax, as the house physically splits and collapses,  which may or may not be real. This apocalyptic event reflects the ultimate distortion of reality where the house's fall is mirrored in the mind's complete break from reality.                                                          |
+| Page Number | Specific Textual Examples | What happens |
+| --- | --- | --- |
+| 22 | Beginning Example | At the beginning of the story, the narrator arrives at the House of Usher and immediately feels an overwhelming sense of dread that seems disproportionate to the actual scene. The house’s appearance and atmosphere inexplicably affect his mood, indicating the start of his distorted perception. |
+| 27 | Middle Example | The narrator becomes increasingly enmeshed in Usher's gloomy and distorted world, engaging in activities that seem disconnected from reality. Their avoidance of speaking about Madeline and the dream-like state induced by Roderick's music contribute to a shared hallucinatory experience. |
+| 33 | End Example | In the climax, as the house physically splits and collapses,  which may or may not be real. This apocalyptic event reflects the ultimate distortion of reality where the house's fall is mirrored in the mind's complete break from reality. |
 
 ### Finding Evidence: Key Passage
 

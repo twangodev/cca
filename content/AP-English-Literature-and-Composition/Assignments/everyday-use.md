@@ -1,7 +1,7 @@
 # Everyday Use
 
 ## Prompt
-Shakespeare's Juliet wonders, perhaps naively, "What's in a name?" In many works of literature, the answer is "much." Characters' names denote or simply suggest personal qualities. They may also reflect larger thematic considerations. Reflect on the characters in Alice Walker's "Everday Use." Write one paragraph (8-10 sentences) where you analyze the ways in which characters' names illustrate the meaning of the story as a whole.
+Shakespeare's Juliet wonders, perhaps naively, "What's in a name?" In many works of literature, the answer is "much." Characters' names denote or simply suggest personal qualities. They may also reflect larger thematic considerations. Reflect on the characters in Alice Walker's "Everyday Use." Write one paragraph (8-10 sentences) where you analyze the ways in which characters' names illustrate the meaning of the story as a whole.
 
 ## Response
 

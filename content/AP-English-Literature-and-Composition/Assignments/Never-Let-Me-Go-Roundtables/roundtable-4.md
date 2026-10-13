@@ -2,13 +2,16 @@
 
 ## Prompt
 
-Directions while Reading
+### Directions while Reading
 
 1. Find five connected textual details that could be used to make a claim about the themes of your reading.
-2. Explain how each detail reflects this them with commentary fit for an essay
+2. Explain how each detail reflects this theme with commentary fit for an essay
 
-Directions while Discussing
+### Directions while Discussing
 You will attempt to encourage your peers to recognize the themes of your reading, connecting the material to the thematic course of your class. When you hear a detail from the reading, speak up!
+
+> [!note] Evidence to add
+> These five responses identify themes and summarize relevant events; they do not yet provide the five specific textual details requested by the prompt. Kathy’s narration remembers her past, while her work as a carer concerns supporting donors. The novel ends before her own donations, so references to her eventual “completion” describe her expected future, not a scene narrated in the book.
 
 ## Response
 

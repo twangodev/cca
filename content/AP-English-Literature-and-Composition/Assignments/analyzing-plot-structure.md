@@ -16,7 +16,7 @@ Then write a paragraph (5-7 sentences) where you answer the following questions.
 
 #### Exposition
 
-The film introduces three timelines. There is the land timeline, where shows soldiers stranded on the beach of Dunkirk,
+The film introduces three timelines. There is the land timeline, which shows soldiers stranded on the beach of Dunkirk,
 waiting for evacuation. The "sea" timeline is about a civilian boat heading towards Dunkirk to assist in the evacuation.
 The "air" timeline is about a British pilot providing air cover. The different timelines set up the various arenas of
 conflict and create the backdrop for the drama.
@@ -24,7 +24,7 @@ conflict and create the backdrop for the drama.
 #### Rising Action
 
 Each timeline has its own set of challenges - I guess you can technically say there are three mini plot structures -
-which all build towards on overarching structure. On the land timeline, soldiers struggle with enemy attacks and waiting
+which all build towards one overarching structure. On the land timeline, soldiers struggle with enemy attacks and waiting
 for rescue. On the sea, the civilian boat faces the dangerous journey and rescues a shell-shocked soldier. In the air,
 the pilot engages in multiple dogfights.
 
@@ -36,7 +36,7 @@ critical moment.
 
 #### Falling Action
 
-Rescues are made. However there sacrifices/consequences. The pilot is running out of fuel, the civilian boat manages to
+Rescues are made. However, there are sacrifices and consequences. The pilot is running out of fuel, the civilian boat manages to
 take on several soldiers, and some soldiers are finally evacuated.
 
 #### Resolution
@@ -46,7 +46,7 @@ lands his plane but is captured; and the evacuated soldiers, while safe, ponder 
 
 ### Questions
 
-I’ve chosen Dunkirk, directed by Christopher Nolan, and is known for its unique 3 consecutive timelines.
+I’ve chosen Dunkirk, directed by Christopher Nolan, and is known for its unique 3 interwoven timelines.
 
 This structure disrupts a linear, chronological sequence, which keeps the audience engaged and maintains an elevated
 level of suspense. Sometimes, the transitions between timelines was jarring, going from a relatively quiet scene to the

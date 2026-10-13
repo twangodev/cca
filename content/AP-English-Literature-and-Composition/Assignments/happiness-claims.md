@@ -3,12 +3,12 @@
 ## Prompt
 In the following poem, "Happiness" by Paisley Rekdal, the speaker uses the experience of cultivating a garden to understand hardships she has weathered.
 
-Write three defensible claims about how Rekdal uses literary elements to express the speaker's complex attitude toward her experiences. Be sure to incorporate at least. one piece of evidence from the text to support your claim. Your evidence can be a bullet point.
+Write three defensible claims about how Rekdal uses literary elements to express the speaker's complex attitude toward her experiences. Be sure to incorporate at least one piece of evidence from the text to support your claim. Your evidence can be a bullet point.
 
 ## Response
 
 ### Metaphor of the Garden
-In Happiness by Paisley Rekdal, the garden serves as a metaphor for the Rekdal's own emotional environment, portraying the duality of resilience and vulnerability.
+In Happiness by Paisley Rekdal, the garden serves as a metaphor for the speaker’s emotional environment, portraying the duality of resilience and vulnerability.
 
 - "the living and the dead both snap off in my hands?" This line shows how the garden can be very fragile. The speaker is able to very easily break something, if not handled with appropriate care.
 - "I keep a beautiful garden, all abundance, indiscriminate, pulling itself from the stubborn earth." This line shows how the garden can represent her emotions of resilience, as the garden is "deeply rooted"

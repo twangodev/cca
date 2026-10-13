@@ -62,7 +62,7 @@
 
 ## Tuesday, February 27, 2024
 
-1. Is there ever a moment where you think Go dwas not providing? If so, when?
+1. Is there ever a moment where you think God was not providing? If so, when?
 
     There have definitely been times when I've felt unsupported, not necessarily looking to a higher power for provision but more so in terms of not seeing the outcomes I've hoped for in life's challenges, like academic or personal setbacks.
 
@@ -76,7 +76,7 @@
 
     I'm working on being more patient and understanding, but finding the time and staying motivated are big challenges for me.
 
-2. Do you think that peer pressure or friends of other faiths will dishearten you to behave or actin a away that is unlike what Jesus teachers you? How will you overcome them? Are you personally more likely to concede to their side or will you stand your ground?
+2. Do you think that peer pressure or friends of other faiths will dishearten you to behave or act in a way that is unlike what Jesus teaches you? How will you overcome them? Are you personally more likely to concede to their side or will you stand your ground?
 
     Peer pressure is tough, but I try to stick to my values while respecting others'. It's all about balancing my beliefs with the surrounding influences.
 
@@ -183,7 +183,7 @@
 
 ## Tuesday, March 19, 2024
 
-1. Can you pinpoint a time when you felt spiritually parched, and how did God's grace unexpectedly brought renewal?
+1. Can you pinpoint a time when you felt spiritually parched, and how did God's grace unexpectedly bring renewal?
 
     I felt spiritually parched during a family crisis, and unexpected support from friends felt like a renewal of hope and strength.
 

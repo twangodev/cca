@@ -8,7 +8,7 @@ Read "Solitude" by Lord Byron and answer the following questions.
 2. What thought is concluded in the first stanza?
 3. Did the break cause me to hesitate or accelerate?
 
-Read" Noiseless Patient Spider" by Walt Whitman and answer the following questions.
+Read "A Noiseless Patient Spider" by Walt Whitman and answer the following questions.
 
 1. Why did Whitman decide to break up the stanza into two stanzas?
 2. Look at the lines. What do you notice about their form?
@@ -31,12 +31,12 @@ Read" Noiseless Patient Spider" by Walt Whitman and answer the following questio
    literary contrast between the two stanzas, which in a sense emphasizes the speaker's argument on the perceived
    definition of solitude.
 
-### Noiseless Patient Spider
+### A Noiseless Patient Spider
 
 1. I think Whitman decided to break the stanza into two stanzas to emphasize the contrast between the two ideas. The
    first stanza is primarily focused on the spider which talks about building the web, etc., while the second stanza is
    focused on the speaker's soul, which is rather isolated and needs the "connections". This contrast creates a sort of
    parallel, where the spider is building its web, and the speaker is building his soul.
 2. There are both five lines within each stanza - which further adds to the parallel. Same "overall structure", yet
-   different content, while having the same over arching meaning. There also is a bit of repetition/parallelism, with
+   different content, while having the same overarching meaning. There also is a bit of repetition/parallelism, with
    the words "filament, filament, filament" in the first stanza and "till the..." in the second stanza.

@@ -32,3 +32,7 @@ Complete the handout for Revenge (Ch.17-24)
 > - Victor's Reaction and Ethical Dilemma: Victor's refusal, driven by his fear of creating another being capable of destruction, reflects his moral and ethical concerns. He fears the potential consequences of his actions, particularly the possibility of bringing more harm to the world.
 > - Themes of Responsibility and Consequences: This scene underscores themes of creator's responsibility and the consequences of one's actions. Victor grapples with the ramifications of his scientific pursuits and the moral implications of his decisions.
 
+## Review note
+
+> [!correction]
+> The companion request precedes Victor’s eventual refusal: he initially agrees, then destroys his unfinished female creature. The first quoted passage belongs to the creature’s earlier account of the De Laceys, so it is background evidence rather than a passage from chapters 17–24. See [chapters 16–20](https://www.gutenberg.org/files/84/84-h/84-h.htm).

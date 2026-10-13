@@ -76,4 +76,3 @@ Consider:
 
 > [!note]- Analysis
 > The Creature's command to Victor inverts their creator-creation relationship, reflecting the theme of control and the struggle for power between creator and creation. It illustrates the complex dynamics of their relationship and the way in which the roles of master and subordinate can become blurred. This inversion also ties back to the broader theme of the consequences of playing God and the creation of hatred between two beings bound by such a relationship.
-
