@@ -33,7 +33,7 @@ $$
 Assume we have some even function $f(x)$ that we want to look at on the interval $[-\pi,\pi]$. We want to find $F_{e}(x)$ such that $F_{e}(x)=f(x)$, This implies that we want
 
 $$
-F_e(x)-f(x)=a_{0}+a_{1}\cos(x)+a_{2}\cos(2x)+a_{1}\cos(3x)+\cdots
+F_e(x)=f(x)=a_{0}+a_{1}\cos(x)+a_{2}\cos(2x)+a_{3}\cos(3x)+\cdots
 $$
 
 If this is true, then we also want 
@@ -62,7 +62,7 @@ $$
     $$
     \begin{align}
     \int_{-\pi}^{\pi}f(x) &= 2\pi a_{0} + \sum_{n=1}^{\infty}a_{n}\int_{-\pi}^{\pi}\cos(nx) dx\\
-    &= 2\pi a_{0}\\\\
+    &= 2\pi a_{0}\\
     a_0 &= \frac{1}{2\pi}\int_{-\pi}^{\pi}f(x)dx
     \end{align}
     $$
@@ -108,7 +108,7 @@ $$
     \int_{-\pi}^{\pi}\cos(x)f(x)dx&=\int_{-\pi}^{\pi}a_{0}\cos{x}+a_{1}\cos^{2}{x}+a_{2}\cos{x}\cos{2x}+\cdots dx\\
     &= \int_{-\pi}^{\pi}a_{0}\cos{x}+a_{1}\cos^{2}{x} dx\\
     &= \frac{a_{1}}{2}\int_{-\pi}^{\pi}1+\cos(2x)dx\\
-    &= a_{1}\pi\\\\
+    &= a_{1}\pi\\
     a_{1}&=\frac{1}{\pi}\int_{-\pi}^{\pi}\cos(x)f(x)dx
     \end{align}
     $$
@@ -120,7 +120,7 @@ $$
     \int_{-\pi}^{\pi}\cos(2x)f(x)dx&=\int_{-\pi}^{\pi}a_{0}\cos{2x}+a_{1}\cos{x}\cos{2x}+a_{2}\cos^2{2x}+\cdots dx\\
     &= \int_{-\pi}^{\pi}a_{2}\cos^2{2x}dx\\
     &= \frac{a_{2}}{2}\int_{-\pi}^{\pi}1+\cos(4x)dx\\
-    &= a_{2}\pi\\\\
+    &= a_{2}\pi\\
     a_{2}&=\frac{1}{\pi}\int_{-\pi}^{\pi}\cos(2x)f(x)dx
     \end{align}
     $$
@@ -132,7 +132,7 @@ $$
     \int_{-\pi}^{\pi}\cos(3x)f(x)dx&=\int_{-\pi}^{\pi}a_{0}\cos{3x}+a_1\cos{x}\cos{3x}+\cdots+a_{3}\cos^2{3x}+\cdots dx\\
     &= \int_{-\pi}^{\pi}a_{3}\cos^2{3x}dx\\
     &= \frac{a_{3}}{2}\int_{-\pi}^{\pi}1+\cos(6x)dx\\
-    &= a_{3}\pi\\\\
+    &= a_{3}\pi\\
     a_{3}&=\frac{1}{\pi}\int_{-\pi}^{\pi}\cos(3x)f(x)dx
     \end{align}
     $$
@@ -141,15 +141,15 @@ $$
 
     $$
     \begin{align}
-    \int_{-\pi}^{\pi}\cos(nx)f(x)dx&=\int_{-\pi}^{\pi}\cdots + a_{n-1}\cos{x}\cos{nx}+a_{n}\cos^2{nx}+\cdots dx\\
+    \int_{-\pi}^{\pi}\cos(nx)f(x)dx&=\int_{-\pi}^{\pi}\cdots + a_{n-1}\cos{(n-1)x}\cos{nx}+a_{n}\cos^2{nx}+\cdots dx\\
     &= \int_{-\pi}^{\pi}a_{n}\cos^2{nx}dx\\
     &= \frac{a_{n}}{2}\int_{-\pi}^{\pi}1+\cos(2nx)dx\\
-    &= a_{n}\pi\\\\
+    &= a_{n}\pi\\
     a_{n}&=\frac{1}{\pi}\int_{-\pi}^{\pi}\cos(nx)f(x)dx
     \end{align}
     $$
 
-8. Now let $f(x)=e^{-x^{2}}$, the interval $[-\pi,\pi]$. Use a calculator to determine the coefficients $a_{0}$, $a_{1}$, $a_{2}$ , $a_{3}$, $a_{4}$ and $a_{5}$ Graph $e^{-x^{x}}$ on the interval $[-\pi,\pi]$ and compare it to the graph of your series, $F_{e}(x)=a_{0}+a_{1}cos(x)+a_{2}cos(2x)+\cdot\cdot\cdot+a_{5}cos(5x)$ on the same interval.
+8. Now let $f(x)=e^{-x^{2}}$, the interval $[-\pi,\pi]$. Use a calculator to determine the coefficients $a_{0}$, $a_{1}$, $a_{2}$ , $a_{3}$, $a_{4}$ and $a_{5}$ Graph $e^{-x^{2}}$ on the interval $[-\pi,\pi]$ and compare it to the graph of your series, $F_{e}(x)=a_{0}+a_{1}cos(x)+a_{2}cos(2x)+\cdot\cdot\cdot+a_{5}cos(5x)$ on the same interval.
 
 $$
 \begin{aligned}
@@ -158,7 +158,7 @@ a_1 &= \frac{1}{\pi}\int_{-\pi}^{\pi}e^{-x^{2}}\cos(x)dx &\approx 0.43939\\
 a_2 &= \frac{1}{\pi}\int_{-\pi}^{\pi}e^{-x^{2}}\cos(2x)dx &\approx 0.20754\\
 a_3 &= \frac{1}{\pi}\int_{-\pi}^{\pi}e^{-x^{2}}\cos(3x)dx &\approx 0.05946\\
 a_4 &= \frac{1}{\pi}\int_{-\pi}^{\pi}e^{-x^{2}}\cos(4x)dx &\approx 0.01032\\
-a_5 &= \frac{1}{\pi}\int_{-\pi}^{\pi}e^{-x^{2}}\cos(5x)dx &\approx 0.00109\\\\
+a_5 &= \frac{1}{\pi}\int_{-\pi}^{\pi}e^{-x^{2}}\cos(5x)dx &\approx 0.00109\\
 \end{aligned}
 $$
 
@@ -169,3 +169,6 @@ $$
 <iframe src="https://www.desmos.com/calculator/ixkivqtoux?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
 
 On the next take-home quiz, you will be thinking about odd function Fourier series, and then generalizing to all functions!
+
+> [!correction]
+> The original setup incorrectly equated $F_e-f$ with the cosine series and repeated $a_1$ on its third harmonic; these are corrected above. For orthogonality, use **positive** integer harmonic numbers (or the constant term separately): if arbitrary signed integers are allowed, $m=-n$ is not a distinct cosine mode. For $n=0$, the squared-cosine integral is $2\pi$, not $\pi$. An infinite Fourier series is not automatically equal to every function at every point; smooth examples here converge to the periodic function at continuity points, with midpoint values at jumps. [MIT: Fourier series](https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/mites_1803_s24_topic22.pdf).

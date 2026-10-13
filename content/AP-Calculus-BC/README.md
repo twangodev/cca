@@ -14,3 +14,5 @@ Senior Year · California Crosspoint Academy
 - [[Quiz/index|Quiz]]
 - [[Review/index|Review]]
 - [[Take-Home-Quizzes/index|Take Home Quizzes]]
+
+The four earliest take-home quizzes include reviewed handwritten solutions; the original PDFs remain linked for comparison. Substantive mathematical corrections are labeled throughout the archive.

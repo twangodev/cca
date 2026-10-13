@@ -21,7 +21,7 @@ $$\int_{-\pi}^{\pi}f(x)=\int_{-\pi}^{\pi}b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x
     F_{0}(x) &= b_0 + b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x)+\cdots\\
     F_{0}(-x) &= b_0 + b_{1}\sin(-x)+b_{2}\sin(-2x)+b_{3}\sin(-3x)+\cdots\\
     &= b_0 - b_{1}\sin(x)-b_{2}\sin(2x)-b_{3}\sin(3x)-\cdots\\
-    &= b_0 - F_{0}(x)\\\\
+    &= 2b_0 - F_{0}(x)\\
     \therefore b_0 &= 0 \text{ given that } F_{0}(x) = -F_{0}(-x) \quad \blacksquare
     \end{align}
     $$
@@ -32,7 +32,7 @@ $$\int_{-\pi}^{\pi}f(x)=\int_{-\pi}^{\pi}b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x
     \begin{align}
     &\cos(mx+nx)-\cos(mx-nx)\\
     &= -2\sin\left(\frac{(mx+nx)+(mx-nx)}{2}\right)\sin\left(\frac{(mx+nx)-(mx-nx)}{2}\right)\\
-    &= -2\sin(mx)\sin(nx)\\\\
+    &= -2\sin(mx)\sin(nx)\\
     \end{align}
     $$
 
@@ -54,9 +54,9 @@ $$\int_{-\pi}^{\pi}f(x)=\int_{-\pi}^{\pi}b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x
     $$
     \begin{align}
     &\int_{-\pi}^{\pi}\sin(nx)\sin(mx)dx\\
-    &= \frac{1}{2}\int_{-\pi}^{\pi}[\cos((m-n)x) + \cos((m+n)x)]dx\\
-    &= \frac{1}{2}\left[\frac{\sin((m-n)x)}{m-n} + \frac{\sin((m+n)x)}{m+n}\right]_{-\pi}^{\pi}\\
-    &= \frac{1}{2}\left[\frac{\sin(0)}{m-n} + \frac{\sin(0)}{m+n} - \frac{\sin(0)}{m-n} - \frac{\sin(0)}{m+n}\right]\\
+    &= \frac{1}{2}\int_{-\pi}^{\pi}[\cos((m-n)x) - \cos((m+n)x)]dx\\
+    &= \frac{1}{2}\left[\frac{\sin((m-n)x)}{m-n} - \frac{\sin((m+n)x)}{m+n}\right]_{-\pi}^{\pi}\\
+    &= \frac{1}{2}\left[\frac{\sin(0)}{m-n} - \frac{\sin(0)}{m+n} - \frac{\sin(0)}{m-n} + \frac{\sin(0)}{m+n}\right]\\
     &= 0
     \end{align}
     $$
@@ -67,7 +67,7 @@ $$\int_{-\pi}^{\pi}f(x)=\int_{-\pi}^{\pi}b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x
     \begin{align}
     \int_{-\pi}^{\pi}\sin(x)f(x)dx &= \int_{-\pi}^{\pi}b_{1}\sin^2(x) + b_{2}\sin(x)\sin(2x) + \cdots dx\\
     &= b_{1}\int_{-\pi}^{\pi}\sin^2(x)dx\\
-    &= b_{1}\pi\\\\
+    &= b_{1}\pi\\
     \therefore b_{1} &= \frac{1}{\pi}\int_{-\pi}^{\pi}\sin(x)f(x)dx \quad \blacksquare
     \end{align}
     $$
@@ -78,7 +78,7 @@ $$\int_{-\pi}^{\pi}f(x)=\int_{-\pi}^{\pi}b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x
     \begin{align}
     \int_{-\pi}^{\pi}\sin(2x)f(x)dx &= \int_{-\pi}^{\pi}b_{1}\sin(x)\sin(2x) + b_{2}\sin^2(2x) + \cdots dx\\
     &= b_{2}\int_{-\pi}^{\pi}\sin^2(2x)dx\\
-    &= b_{2}\pi\\\\
+    &= b_{2}\pi\\
     \therefore b_{2} &= \frac{1}{\pi}\int_{-\pi}^{\pi}\sin(2x)f(x)dx \quad \blacksquare
     \end{align}
     $$
@@ -87,7 +87,7 @@ $$\int_{-\pi}^{\pi}f(x)=\int_{-\pi}^{\pi}b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x
     \begin{align}
     \int_{-\pi}^{\pi}\sin(3x)f(x)dx &= \int_{-\pi}^{\pi} \cdots + b_{2}\sin(2x)\sin(3x) + b_{3}\sin^2(3x) + \cdots dx\\
     &= b_{3}\int_{-\pi}^{\pi}\sin^2(3x)dx\\
-    &= b_{3}\pi\\\\
+    &= b_{3}\pi\\
     \therefore b_{3} &= \frac{1}{\pi}\int_{-\pi}^{\pi}\sin(3x)f(x)dx \quad \blacksquare
     \end{align}
     $$
@@ -96,7 +96,7 @@ $$\int_{-\pi}^{\pi}f(x)=\int_{-\pi}^{\pi}b_{1}\sin(x)+b_{2}\sin(2x)+b_{3}\sin(3x
     \begin{align}
     \int_{-\pi}^{\pi}\sin(kx)f(x)dx &= \int_{-\pi}^{\pi} \cdots + b_{k-1}\sin((k-1)x)\sin(kx) + b_{k}\sin^2(kx) + \cdots dx\\
     &= b_{k}\int_{-\pi}^{\pi}\sin^2(kx)dx\\
-    &= b_{k}\pi\\\\
+    &= b_{k}\pi\\
     \therefore b_{k} &= \frac{1}{\pi}\int_{-\pi}^{\pi}\sin(kx)f(x)dx \quad \blacksquare
     \end{align}
     $$
@@ -122,7 +122,7 @@ $$
 \sin(3x) &= 3\cos^2(x)\sin(x) - \sin^3(x)\\
 &= 3(1-\sin^2(x))\sin(x) - \sin^3(x)\\
 &= 3\sin(x) - 3\sin^3(x) - \sin^3(x)\\
-&= 3\sin(x) - 4\sin^3(x)\\\\
+&= 3\sin(x) - 4\sin^3(x)\\
 \therefore \sin^3(x) &= \frac{3}{4}\sin(x) - \frac{1}{4}\sin(3x)\\
 \end{align}
 $$
@@ -180,7 +180,7 @@ Now we are going to consider the Fourier series for a general function.
     $$
     \begin{align}
     \int_{-\pi}^{\pi}f(x) &= 2\pi a_{0} + \int_{-\pi}^{\pi}a_{1}\cos(x)+b_{1}\sin(x)+\cdots dx\\
-    &= 2\pi a_{0}\\\\
+    &= 2\pi a_{0}\\
     \therefore a_0 &= \frac{1}{2\pi}\int_{-\pi}^{\pi}f(x)dx \quad \blacksquare
     \end{align}
     $$
@@ -191,7 +191,7 @@ Now we are going to consider the Fourier series for a general function.
     \begin{align}
     \int_{-\pi}^{\pi}f(x)\cos(x) &= \int_{-\pi}^{\pi}a_{0}\cos(x)+a_{1}\cos^2(x)+b_{1}\sin(x)\cos(x)+\cdots dx\\
     &= a_{1}\int_{-\pi}^{\pi}\cos^2(x)dx\\
-    &= a_{1}\pi\\\\
+    &= a_{1}\pi\\
     \therefore a_{1} &= \frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(x)dx \quad \blacksquare
     \end{align}
     $$
@@ -202,19 +202,19 @@ Now we are going to consider the Fourier series for a general function.
     \begin{align}
     \int_{-\pi}^{\pi}f(x)\cos(nx) &= \int_{-\pi}^{\pi}\cdots+a_{1}\cos(x)\cos(nx)+b_{1}\sin(x)\cos(nx)+\cdots dx\\
     &= a_{n}\int_{-\pi}^{\pi}\cos^2(nx)dx\\
-    &= a_{n}\pi\\\\
+    &= a_{n}\pi\\
     \therefore a_{n} &= \frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(nx)dx \quad \blacksquare
     \end{align}
     $$
 
-5. Now do similar things as the previous question but multiplying by $\sin(mx)$ to find the pattern for $b_{n}$.
+5. Now do similar things as the previous question but multiplying by $\sin(mx)$ to find the pattern for $b_{m}$.
 
     $$
     \begin{align}
     \int_{-\pi}^{\pi}f(x)\sin(mx) &= \int_{-\pi}^{\pi}\cdots+a_{1}\cos(x)\sin(mx)+b_{1}\sin(x)\sin(mx)+\cdots dx\\
-    &= b_{n}\int_{-\pi}^{\pi}\sin^2(mx)dx\\
-    &= b_{n}\pi\\\\
-    \therefore b_{n} &= \frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(mx)dx \quad \blacksquare
+    &= b_{m}\int_{-\pi}^{\pi}\sin^2(mx)dx\\
+    &= b_{m}\pi\\
+    \therefore b_{m} &= \frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(mx)dx \quad \blacksquare
     \end{align}
     $$
 
@@ -239,3 +239,6 @@ Now we are going to consider the Fourier series for a general function.
 7. Graph $f(x)$ and your 5th order Fourier approximation and compare on the interval $[-\pi,\pi]$
 
     <iframe src="https://www.desmos.com/calculator/ggmgipgd2b?embed" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+
+> [!correction]
+> Odd part question 1 originally simplified to $b_0-F_0(x)$; it is $2b_0-F_0(x)$, still forcing $b_0=0$. The sine-product identity in question 2 requires a minus sign between the cosines, corrected above. Use positive integer harmonics in the orthogonality calculation; $n=m=0$ gives zero for sine, and $m=-n$ needs separate treatment. General part question 5 now consistently names its coefficient $b_m$.

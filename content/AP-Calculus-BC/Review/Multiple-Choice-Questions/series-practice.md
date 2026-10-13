@@ -9,3 +9,6 @@
 
 2. Which of the following statements is true about the series $\sum_{n=1}^{\infty} \frac{(-1)^n}{\sqrt[3]{n}}$
 3. Which of the following series is conditionally convergent?
+
+> [!note]
+> The archived text ends after the prompts for questions 2 and 3. Their answer choices (and the candidate series in question 3) are absent.

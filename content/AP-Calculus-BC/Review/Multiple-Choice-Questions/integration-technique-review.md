@@ -8,8 +8,8 @@
     &= \left[ 3x^3 \ln x - \int 3x^2 \, dx \right]_1^2 - \left[ 2x^2 \ln x - \int 2x \, dx \right]_1^2 + \left[ x \ln x - x \right]_1^2 \\
     &= \left[ 3x^3 \ln x - x^3 \right]_1^2 - \left[ 2x^2 \ln x - x^2 \right]_1^2 + \left[ x \ln x - x \right]_1^2 \\
     &= \left[ 24 \ln 2 - 8 - 3 \ln 1 + 1 \right] - \left[ 8 \ln 2 - 4 - 4 \ln 1 + 1 \right] + \left[ 2 \ln 2 - 2 - \ln 1 + 1 \right] \\
-    &= 24 \ln 2 - 8 - 3 + 1 - 8 \ln 2 + 4 + 4 - 1 + 2 \ln 2 - 2 - 1 + 1 \\
-    &= 24 \ln 2 - 8 \ln 2 + 2 \ln 2 - 8 + 4 + 4 - 3 - 1 - 2 - 1 + 1 \\
+    &= 24 \ln 2 - 8 + 1 - 8 \ln 2 + 4 - 1 + 2 \ln 2 - 2 + 1 \\
+    &= 24 \ln 2 - 8 \ln 2 + 2 \ln 2 - 8 + 1 + 4 - 1 - 2 + 1 \\
     &= 18 \ln 2 - 7 \quad \blacksquare
     \end{align}
     $$
@@ -56,7 +56,7 @@
     \end{align}
     $$
 
-4. $x f(x) \, dx$
+4. $\int x f(x) \, dx$ **(the remaining prompt is absent)**
 
     $$
     \begin{align}
@@ -76,3 +76,6 @@
 14. What are all values of $p$ for which $\int_1^{\infty} \frac{1}{x^{3p + 1}} \, dx$ converges?
 15. An antiderivative of $\frac{e^x}{e^x - 1}$ is $\ln |e^x - 1|$. Which of the following statements about the integral $\int_{-2}^2 \frac{e^x}{e^x - 1} \, dx$ is true?
 16. $\int_0^4 \frac{1}{\sqrt{x}(1+\sqrt{x})} \, dx$
+
+> [!correction]
+> Question 1 originally included nonzero contributions from $\ln1$ in its expanded arithmetic. Those are zero; the final answer $18\ln2-7$ is unchanged. Questions 4–16 have incomplete or unwritten solutions, and questions 9 and 15 lack their answer choices. Do not interpret a prompt-only exercise as a worked solution.

@@ -10,4 +10,3 @@ One of the most popular rides at Math Magic Land is the Spinning Cups. During th
 > $t_e$ controls the time elapsed in seconds. You can adjust the slider to see how the cups move.
 >
 > $a_{speed}$ controls the animation speed. You can adjust the slider to see the cups move faster or slower.
-

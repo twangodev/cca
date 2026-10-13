@@ -37,7 +37,7 @@
 6. Which of the following series converge?
 
     I. $\sum_{n=1}^{\infty} \frac{8^n}{n!}$<br>
-    II. $\sum_{n=1}^{\infty} \frac{n!}{n^100}$<br>
+    II. $\sum_{n=1}^{\infty} \frac{n!}{n^{100}}$<br>
     III. $\sum_{n=1}^{\infty} \frac{n+1}{n(n+2)(n+3)}$
 
     1. I only
@@ -46,3 +46,5 @@
     4. I and III only
     5. I, II, and III
 
+> [!correction]
+> Question 4, as archived, has no correct listed choice: $\sum_{n=1}^{\infty}1/(2^n-n)$ converges by limit comparison with $\sum 2^{-n}$, since the term ratio tends to 1. The $n$th-term test cannot prove convergence, and comparison with the harmonic series has limiting ratio zero, so the stated harmonic limit-comparison claims do not apply. The original choices are retained rather than guessing the missing/corrupted choice.

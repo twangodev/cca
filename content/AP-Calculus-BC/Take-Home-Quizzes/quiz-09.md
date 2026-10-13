@@ -4,7 +4,7 @@ This take home quiz will revolve around volumes and the cylinder that it is take
 
 1. Let the function $f(t) = at$ where $a$ is a positive real number. If we revolve the area under the curve from $0 \leq t \leq x$, where x is a positive real number, around the x-axis, it will create a familiar shape. Draw a sketch of this situation on a set of axes. What is the volume of this solid, in terms of $x$?
 
-    ![cone](cone.svg){ width="240" align="left" }
+    ![[cone.svg]]
 
     $$
     \begin{align}
@@ -18,13 +18,13 @@ This take home quiz will revolve around volumes and the cylinder that it is take
 
 2. Now consider the cylinder that is created when revolving the region under the constant function $y=f(x)$ (where $f$ is the function from before) in the first quadrant around the x-axis. Draw this cylinder on the same set of axes as before. What is the ratio of the volume of the familiar shape to the cylinder? (Hint: You should recognize that you just proved a formula from geometry).
 
-    ![cylinder](cylinder.svg){ width="240" align="left" }
+    ![[cylinder.svg]]
 
     $$
     \begin{align}
-    C(x) &= \pi x \int_0^x f^2(x)dt\\
+    C(x) &= \pi \int_0^x f^2(x)dt\\
     &= \pi x \cdot (ax)^2\\
-    &= \pi a^2 x^3\\\\
+    &= \pi a^2 x^3\\
     \frac{V(x)}{C(x)} &= \frac{\frac{\pi}{3}a^2x^3}{\pi a^2 x^3}\\
     &= \frac{1}{3}
     \end{align}
@@ -37,10 +37,10 @@ This take home quiz will revolve around volumes and the cylinder that it is take
     \pi \int_0^x g(t)^2 dt &= \pi \int_0^x (at^3)^2 dt\\
     &= \pi a^2 \int_0^x t^6 dt\\
     &= \pi a^2 \left[\frac{t^7}{7}\right]_0^x\\
-    &= \frac{\pi}{7}a^2x^7\\\\
-    C_2(x) &= \pi x \int_0^x g(x)^2 dt\\
+    &= \frac{\pi}{7}a^2x^7\\
+    C_2(x) &= \pi \int_0^x g(x)^2 dt\\
     &= \pi x \cdot (ax^3)^2\\
-    &= \pi a^2 x^7\\\\
+    &= \pi a^2 x^7\\
     \frac{V(x)}{C_2(x)} &= \frac{\frac{\pi}{7}a^2x^7}{\pi a^2 x^7}\\
     &= \frac{1}{7}
     \end{align}
@@ -53,10 +53,10 @@ This take home quiz will revolve around volumes and the cylinder that it is take
     \pi \int_0^x h(t)^2 dt &= \pi \int_0^x (a\sqrt{t})^2 dt\\
     &= \pi a^2 \int_0^x t dt\\
     &= \pi a^2 \left[\frac{t^2}{2}\right]_0^x\\
-    &= \frac{\pi}{2}a^2x^2\\\\
-    C_3(x) &= \pi x \int_0^x h(x)^2 dt\\
+    &= \frac{\pi}{2}a^2x^2\\
+    C_3(x) &= \pi \int_0^x h(x)^2 dt\\
     &= \pi x \cdot (a\sqrt{x})^2\\
-    &= \pi a^2 x^2\\\\
+    &= \pi a^2 x^2\\
     \frac{V(x)}{C_3(x)} &= \frac{\frac{\pi}{2}a^2x^2}{\pi a^2 x^2}\\
     &= \frac{1}{2}
     \end{align}
@@ -69,10 +69,10 @@ This take home quiz will revolve around volumes and the cylinder that it is take
     \pi \int_0^x f(t)^2 dt &= \pi \int_0^x (at^k)^2 dt\\
     &= \pi a^2 \int_0^x t^{2k} dt\\
     &= \pi a^2 \left[\frac{t^{2k+1}}{2k+1}\right]_0^x\\
-    &= \frac{\pi}{2k+1}a^2x^{2k+1}\\\\
-    C_4(x) &= \pi x \int_0^x f(x)^2 dt\\
+    &= \frac{\pi}{2k+1}a^2x^{2k+1}\\
+    C_4(x) &= \pi \int_0^x f(x)^2 dt\\
     &= \pi x \cdot (ax^k)^2\\
-    &= \pi a^2 x^{2k+1}\\\\
+    &= \pi a^2 x^{2k+1}\\
     \frac{V(x)}{C_4(x)} &= \frac{\frac{\pi}{2k+1}a^2x^{2k+1}}{\pi a^2 x^{2k+1}}\\
     &= \frac{1}{2k+1}
     \end{align}
@@ -87,7 +87,7 @@ Let $V(x)$ be the volumes that you found before and $C(x)$ be the cylinders that
     \frac{d}{dx}\left[\frac{V(x)}{C(x)}\right] &= \frac{d}{dx}Q\\
     \frac{C(x)V'(x)-V(x)C'(x)}{C(x)^2} &= 0\\
     C(x)V'(x)-V(x)C'(x) &= 0\\
-    C(x)V'(x) &= V(x)C'(x)\\\\
+    C(x)V'(x) &= V(x)C'(x)\\
     V(x) &= \frac{C(x)V'(x)}{C'(x)} \quad \blacksquare
     \end{align}
     $$
@@ -101,80 +101,77 @@ Let $V(x)$ be the volumes that you found before and $C(x)$ be the cylinders that
     \end{align}
     $$
 
-3. Let $y=f(x)$. If $V = \frac{cv'}{c'}$, show by implicit differentiation that
+
+3. Let $y=f(x)$. If $V=CV'/C'$, show by differentiation that
 
     $$
-    \begin{align}
-    y^2= \frac{(y+2xy')(3xy^2y'+y^3)-(xy^3)(3y'+2xy'')}{(y+2xy')^2}\\\\
-    \end{align}
+    y^2=\frac{(y+2xy')(3xy^2y'+y^3)-(xy^3)(3y'+2xy'')}{(y+2xy')^2}.
     $$
 
-    $$
-    \begin{align}
-    V'(x) &= (\frac{cv'}{c'})'\\
-    &= \frac{c'[c'v' + cv''] -  cv'c''}{(c')^2}\\\\
-    C'(x) &= (\pi y^2) + 2\pi xyy'\\
-    &= \pi y(y + 2xy')\\\\
-    C''(x) &= 2\pi yy' + 2\pi yy' + 2 \pi x (y')^2 + 2\pi x yy''\\
-    &= 2\pi (2 yy' + x(y')^2 + xy'')\\\\
-    V'(x) &= \pi y^2\\
-    V''(x) &= 2\pi yy'\\\\
-    \end{align}
-    $$
+    **Reviewed working:** First cancel the common factors in $CV'/C'$:
 
     $$
-    \begin{align}
-    \small y^2 = \frac{(y+2xy')[(y+2xy')(\pi y) + (\pi xy^2)(2\pi yy') - (\pi x y^2)(\pi y^2)(2\pi) (2 yy' + x(y')^2 + xy''))(y)]}{(y+2xy')^2}
-    \end{align}
+    V=\frac{(\pi xy^2)(\pi y^2)}{\pi y(y+2xy')}
+    =\frac{\pi xy^3}{y+2xy'}.
     $$
 
-    $$
-    \begin{align}
-    y^{2}&=\frac{y^{4}+2xy^{3}y^{\prime}+6x^{2}y^{2}(y)^{2}-2x^{2}y^{3}y^{\prime\prime}}{(y+2xy^{\prime})^{2}}\\\\
-    &= (y+2xy^{\prime})(3xy^{2}y^{\prime}+y^{3})-(xy^{3})(3y+2xy^{\prime\prime}) \\
-    &=3xy^{3}y^{\prime}+y^{4}+6x^{2}y^{2}(y^{\prime})^{2}+2xy^{3}y^{\prime} -3xy3y'-2x^2y^3y''\\
-    &=y^{4}+2xy^{3}y^{\prime}+6x^{2}y^{2}(y^{\prime})^{2}-2x^{2}y^{5}y^{\prime\prime}\\
-    &\text{ Expansion is equivalent to the original equation} \quad \blacksquare
-    \end{align}
-    $$
-
-4. Now show that the above simplifies to $xyy'' - xy'^2=-yy'$
+    Differentiate this expression and use $V'=\pi y^2$:
 
     $$
-    \begin{align}
-    y^2 &= \frac{3xy^3y' + y^4 + 6x^2y^2(y')^2 + 2xy'y^3 - 2x^2y^3y''}{y^2 + 4xyy' + 4x^2(y')^2}\\
-    1 &= \frac{y^2 + 6x^2(y')^2 + 2xy'y - 2x^2y''}{y^2 + 4xyy' + 4x^2(y')^2}\\\\
-    y^2 + 4xyy' + 4x^2(y')^2 &= y^2 + 6x^2(y')^2 + 2xy'y - 2x^2y''\\
-    2yy' + 2x^2y'' &= 2x^2y''\\
-    xyy' -x(y')^2 &= -yy' \quad \blacksquare
-    \end{align}
+    \begin{aligned}
+    V'&=\pi\frac{(y+2xy')(y^3+3xy^2y')-xy^3(3y'+2xy'')}{(y+2xy')^2},\\
+    y^2&=\frac{y^4+2xy^3y'+6x^2y^2(y')^2-2x^2y^3y''}{(y+2xy')^2}.
+    \end{aligned}
     $$
 
-5. Divide both sides by $xyy'$ and then integrate. (Hint: If you're confused, use a u-sub)
+4. Show that this simplifies to $xyy''-x(y')^2=-yy'$.
+
+    Multiply by $(y+2xy')^2$ and cancel $y^4$:
 
     $$
-    \begin{align}
-    \frac{xyy''}{xyy'} - \frac{x(y')^2}{xyy'} &= -\frac{yy'}{xyy'}\\
-    \frac{y''}{y'} - \frac{y'}{y} &= -\frac{1}{x}\\
-    \int \frac{y''}{y'} - \frac{y'}{y} dx &= -\int \frac{1}{x} dx\\
-    \ln|y'| - \ln|y| + C &= -\ln|x|\\
-    \end{align}
+    \begin{aligned}
+    4xy^3y'+4x^2y^2(y')^2
+    &=2xy^3y'+6x^2y^2(y')^2-2x^2y^3y'',\\
+    2xy^3y'-2x^2y^2(y')^2+2x^2y^3y''&=0.
+    \end{aligned}
     $$
 
-6. Solve the result for $\frac{y'}{y}$ and then integrate again. You should have shown something interesting about power functions.
+    Dividing by $2xy^2$ (on $x>0$, $y>0$) gives
+
+    $$yy'-x(y')^2+xyy''=0,$$
+
+    as required.
+
+5. Divide by $xyy'$ and integrate.
+
+    Where $y'>0$,
 
     $$
-    \begin{align}
-    \ln|y'| - \ln|y| &= -\ln|x| + C\\
-    \ln\left|\frac{y'}{y}\right| &= -\ln|x| + C\\
-    \frac{y'}{y} &= e^{-\ln|x| + C}\\
-    \frac{y'}{y} &= e^C \cdot e^{-\ln|x|}\\
-    \frac{y'}{y} &= e^C \cdot \frac{1}{x}\\
-    \int \frac{y'}{y} &= \int e^C \cdot \frac{1}{x} dx\\
-    \ln|y| &= e^C \cdot \ln|x| + D\\
-    \ln|y| &= \ln|x|^{e^C} + D\\
-    y &= x^D \cdot x^{e^C}\\
-    \end{align}
+    \begin{aligned}
+    \frac{y''}{y'}-\frac{y'}y&=-\frac1x,\\
+    \ln y'-\ln y&=-\ln x+K.
+    \end{aligned}
     $$
 
-    The result gives us a power function.
+6. Solve for $y'/y$ and integrate again.
+
+    $$
+    \begin{aligned}
+    \frac{y'}y&=\frac{e^K}{x}=\frac{k}{x},\qquad k>0,\\
+    \ln y&=k\ln x+D,\\
+    y&=e^D x^k=A x^k,\qquad A>0.
+    \end{aligned}
+    $$
+
+    The result gives a power function.
+
+> [!correction]
+> The original cylinder integrals multiplied by an extra $x$ before integrating an already constant integrand over $[0,x]$. Their intended final volumes and ratios were correct; the extra factor is removed above.
+>
+> The original quotient-rule expansion in the second part loses derivative marks, factors of $y$, and powers of $\pi$, including $C''=2\pi(2yy'+x(y')^2+xy'')$ instead of $2\pi(2yy'+x(y')^2+xyy'')$. The reviewed derivation above cancels factors **before** differentiating. Its final line originally read $y=x^D x^{e^K}$; exponentiating the integration constant gives $e^D$, not $x^D$.
+>
+> Merely saying “increasing” does not justify division by $y'$ at every point. With constant ratio $Q>0$, the earlier identity $V=QC$ implies directly
+> $$\pi y^2=Q\pi(y^2+2xyy'),\qquad \frac{y'}y=\frac{1-Q}{2Qx}.$$
+> This establishes the same power-law result without dividing by $y'$. If “increasing” permits a constant function, $Q=1$ and $k=0$ are also possible; the strictly increasing case has $0<Q<1$ and $k>0$.
+
+Related: [[quiz-04|Tangent-area ratios]].

@@ -17,7 +17,7 @@ One of the topics we've discussed this school year was the concept of absolute v
 
     $$
     \begin{align}
-    \lim_{n \to \infty} \left| \frac{x_{n+1}}{x_n} \right| &= x < 1\\\\
+    \lim_{n \to \infty} \left| \frac{a_{n+1}}{a_n} \right| &= |x| < 1\\
     x = -1: \text{ Divergent} \\ 
     x = 1: \text{ Divergent} \\
     \therefore (-1, 1)
@@ -30,9 +30,9 @@ One of the topics we've discussed this school year was the concept of absolute v
 
     $$
     \begin{align}
-    \int \frac{1}{1+x} dx &= \int \sum_{n=0}^{\infty} x^n dx \\
-    &= \ln(1+x) + C \\\\
-    \ln(1+x) &= x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \frac{x^5}{5} - \frac{x^6}{6} + \frac{x^7}{7} - \cdots \\
+    \int \frac{1}{1+x} dx &= \int \sum_{n=0}^{\infty} (-1)^n x^n dx \\
+    &= \ln(1+x) + C \\
+    \ln(1+x) &= x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \frac{x^5}{5} - \frac{x^6}{6} + \frac{x^7}{7} - \frac{x^8}{8} + \cdots \\
     &= \sum_{n=1}^{\infty} (-1)^{n+1} \frac{x^n}{n}
     \end{align}
     $$
@@ -43,10 +43,10 @@ One of the topics we've discussed this school year was the concept of absolute v
     \begin{align}
     \lim_{n \to \infty} \left| \frac{\frac{x^{n+1}}{n+1}}{\frac{x^n}{n}} \right| = \lim_{n \to \infty} \left| \frac{nx^{n+1}}{x^n (n+1)} \right| &< 1 \\
     \lim_{n \to \infty} \left| \frac{xn}{n+1} \right| &< 1 \\
-    x \lim_{n \to \infty} \left| \frac{n}{n+1} \right| &< 1 \\
-    x &< 1 \\\\
+    |x| \lim_{n \to \infty} \left| \frac{n}{n+1} \right| &< 1 \\
+    |x| &< 1 \\
     x = -1: \text{ Divergent} \\
-    x = 1: \text{ Convergent} \\\\
+    x = 1: \text{ Convergent} \\
     \therefore (-1, 1]
     \end{align}
     $$
@@ -57,8 +57,8 @@ One of the topics we've discussed this school year was the concept of absolute v
 
     $$
     \begin{align}
-    \ln(x+1) &= \sum_{n=1}^{\infty} (-1)^{n+1} \frac{x^n}{n} \\\\
-    \ln(2) &= 1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \frac{1}{6} + \frac{1}{7} - \cdots \\
+    \ln(x+1) &= \sum_{n=1}^{\infty} (-1)^{n+1} \frac{x^n}{n} \\
+    \ln(2) &= 1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \frac{1}{6} + \frac{1}{7} - \frac18 + \cdots \\
     &= \sum_{n=1}^{\infty} (-1)^{n+1} \frac{1}{n} \text{ (Alternating Harmonic Series)}
     \end{align}
     $$
@@ -67,7 +67,7 @@ One of the topics we've discussed this school year was the concept of absolute v
 
     $$
     \begin{align}
-    \ln(2) &= \frac{2}{1} - \frac{1}{2} + \frac{2}{3} - \frac{1}{4} + \frac{2}{5} - \frac{1}{6} + \frac{2}{7} - \cdots \\
+    \ln(2) &= (2-1) - \frac{1}{2} + (\frac{2}{3}-\frac13) - \frac{1}{4} + (\frac{2}{5}-\frac15) - \frac{1}{6} + (\frac{2}{7}-\frac17) - \frac18 + \cdots \\
     &= \ln(2) = \left(2 - 1\right) - \frac{1}{2} + \left(\frac{2}{3} - \frac{1}{3}\right) - \frac{1}{4} + \left(\frac{2}{5} - \frac{1}{5}\right) - \frac{1}{6} + \cdots
     \end{align}
     $$
@@ -89,10 +89,10 @@ One of the topics we've discussed this school year was the concept of absolute v
 
     $$
     \begin{align}
-    \ln(2) &= \frac{1}{1} - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \frac{1}{6} + \frac{1}{7} - \cdots \\
-    \frac{\ln(2)}{2} &= \frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \frac{1}{8} + \frac{1}{10} - \frac{1}{12} + \cdots \\\\
+    \ln(2) &= \frac{1}{1} - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \frac{1}{6} + \frac{1}{7} - \frac18 + \cdots \\
+    \frac{\ln(2)}{2} &= \frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \frac{1}{8} + \frac{1}{10} - \frac{1}{12} + \cdots \\
     \ln(2) + \frac{\ln(2)}{2} &= \frac{3\ln(2)}{2} = 1 + \left(-\frac{1}{2} + \frac{1}{2}\right) + \frac{1}{3} + \left(-\frac{1}{4} - \frac{1}{4}\right) + \frac{1}{5} + \cdots \\
-    &= 1 + \frac{1}{3} - \frac{1}{2} + \frac{1}{5} - \frac{1}{4} + \frac{1}{7} + \cdots \\\\
+    &= 1 + \frac{1}{3} - \frac{1}{2} + \frac{1}{5} - \frac{1}{4} + \frac{1}{7} + \cdots \\
     &\text{ (Alternating Harmonic Series)}
     \end{align}
     $$
@@ -112,9 +112,12 @@ One of the topics we've discussed this school year was the concept of absolute v
 
     $$
     \begin{align}
-    - \frac{1}{2} - \frac{1}{4} - \frac{1}{6} - \frac{1}{8} - \cdots= \sum_{n=0}^{\infty} \frac{1}{2n}\\
+    - \frac{1}{2} - \frac{1}{4} - \frac{1}{6} - \frac{1}{8} - \cdots= -\sum_{n=1}^{\infty} \frac{1}{2n}\\
     \left(\text{Divergent via Direct Comparison with } \frac{1}{n}\right)
     \end{align}
     $$
 
     What's interesting is that since both the positive and negative terms are divergent. However, the sum of the positive and negative terms make $\ln(2)$ convergent. What makes it conditionally convergent is the fact the alternation of the positive and negative terms "cancels out" the divergence of each of the individual series. When you look at whether its absolute convergence though, you ignore the alternation, and thus the series is divergent (equivalent to a harmonic series).
+
+> [!correction]
+> The original ratio inequalities dropped $|x|$; the stated intervals remain correct. Its integration in question 2 missed $(-1)^n$, its first expanded line in question 4 omitted the subtracted odd reciprocals, and its negative-only sum began at $n=0$ with the wrong sign. Those algebra lines are corrected above. Question 6 is a **rearrangement** of the alternating harmonic series, not its original order. Conditional convergence does not mean we may add $+\infty$ and $-\infty$: the order of partial sums matters, which is why the rearrangements can have different finite sums. [OpenStax: absolute and conditional convergence](https://openstax.org/books/calculus-volume-2/pages/5-5-alternating-series).

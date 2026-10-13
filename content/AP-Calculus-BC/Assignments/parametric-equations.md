@@ -5,7 +5,7 @@
     1. Predict the position of the bug after 6 seconds, after 9 seconds; after $t$ seconds.
     2. Is there a time when the bug is equidistant from the x and y-axes? If so, where is it?
 
-2. The x and y-coordinates of points that depend on $t$ are given by the equations shown. Use your graph paper to plot points corresponding to $t=-1$, $0$, and $2$. These points should appear to be collinear. Convince yourself that this is the case and calculate the slope of this line. How is the slope of a line determined from its parametric equations?
+2. **Source gap:** the equations referenced in this question are not present in the archived note. The x and y-coordinates of points that depend on $t$ are given by the equations shown. Use your graph paper to plot points corresponding to $t=-1$, $0$, and $2$. These points should appear to be collinear. Convince yourself that this is the case and calculate the slope of this line. How is the slope of a line determined from its parametric equations?
 
 3. Find parametric equations to describe the line that goes through the points $A = (5, -3)$ and $B = (7, 1)$. Find at least two parametric equations that work. What is the difference between them?
 

@@ -97,7 +97,7 @@ $$
     a_1 &= \frac{2}{1-0} \int_{0}^{1} f(x) \cos(\beta x) dx & \approx 0.3183\\
     b_1 &= \frac{2}{1-0} \int_{0}^{1} f(x) \sin(\beta x) dx & \approx -0.3183\\
     a_2 &= \frac{2}{1-0} \int_{0}^{1} f(x) \cos(2\beta x) dx & = 0\\
-    b_2 &= \frac{2}{1-0} \int_{0}^{1} f(x) \sin(\beta x) dx & \approx -0.3183\\
+    b_2 &= \frac{2}{1-0} \int_{0}^{1} f(x) \sin(2\beta x) dx & \approx -0.3183\\
     a_3 &= \frac{2}{1-0} \int_{0}^{1} f(x) \cos(3\beta x) dx & \approx -0.1061\\
     b_3 &= \frac{2}{1-0} \int_{0}^{1} f(x) \sin(3\beta x) dx & \approx -0.1061\\
     \end{aligned}
@@ -105,3 +105,8 @@ $$
 
     <iframe src="https://www.desmos.com/calculator/9t6svg7gug?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
 
+
+> [!correction]
+> In question 4, the displayed integral for $b_2$ originally used $\sin(\beta x)$; it should use $\sin(2\beta x)$. The recorded value $-1/\pi\approx-0.3183$ is correct for the second harmonic. The Fourier series describes the period-one extension: at a jump (including mismatched interval endpoints) its limiting value is the average of the one-sided values, rather than necessarily the specified value of $f$ at the jump. [MIT: Fourier series](https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/mites_1803_s24_topic22.pdf).
+
+Related: [[quiz-10|Taylor versus Fourier approximation]].
