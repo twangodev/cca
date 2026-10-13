@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="432pt" viewBox="0 0 648 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 648 432 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 87.624 339.48 
+L 302.832 339.48 
+L 302.832 92.52 
+L 87.624 92.52 
+z
+" clip-path="url(#pf740fe708c)" style="fill: #ece7da; stroke: #263746; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 345.168 339.48 
+L 560.376 339.48 
+L 560.376 92.52 
+L 345.168 92.52 
+z
+" clip-path="url(#pf740fe708c)" style="fill: #ece7da; stroke: #263746; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 186.408 284.557412 
+Q 186.408 215.998528 186.408 149.675711 
+" clip-path="url(#pf740fe708c)" style="fill: none; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 183.008 156.475711 
+L 186.408 149.675711 
+L 189.808 156.475711 
+z
+" clip-path="url(#pf740fe708c)" style="fill: #2369a0; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 461.592 147.442588 
+Q 461.592 216.001472 461.592 282.324289 
+" clip-path="url(#pf740fe708c)" style="fill: none; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 464.992 275.524289 
+L 461.592 282.324289 
+L 458.192 275.524289 
+z
+" clip-path="url(#pf740fe708c)" style="fill: #2369a0; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 324 357.12 
+L 324 74.88 
+" clip-path="url(#pf740fe708c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #6c737a"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263746" x="324" y="40.48868" transform="rotate(-0 324 40.48868)">Transform boundary</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263746" x="193.464" y="116.805656" transform="rotate(-0 193.464 116.805656)">Left plate</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263746" x="454.536" y="116.805656" transform="rotate(-0 454.536 116.805656)">Right plate</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263746" x="324" y="384.933656" transform="rotate(-0 324 384.933656)">Plates slide past one another (plan view).</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf740fe708c">
+   <rect x="6.48" y="4.32" width="635.04" height="423.36"/>
+  </clipPath>
+ </defs>
+</svg>
