@@ -2,7 +2,7 @@
 
 **Author:** Edward P. Jones, as credited on the supplied handout. **Course:** not identified in the source.
 
-[[the-first-day-annotated.pdf|Original annotated handout (PDF)]]
+[[assets/the-first-day-annotated.pdf|Original annotated handout (PDF)]]
 
 The handout contains the story on pages 1–2; pages 3–4 are blank. The transcription below separates the printed reading from the student's highlights and handwritten comments. No illustrations appear in the source. Minor line-break, quotation-mark, and scanning artifacts have been normalized; the story's dialogue and wording are preserved. Two malformed words in the printed dialogue are identified in the transcription notes.
 

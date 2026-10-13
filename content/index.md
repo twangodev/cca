@@ -73,4 +73,4 @@ If you would like to make changes or add your content to the guide, fork the rep
 
 ## Shared reading
 
-- [[assets/the-first-day-annotated|The First Day — annotated reading]] — course attribution is not established.
+- [[shared-reading|The First Day — annotated reading]] — course attribution is not established.
