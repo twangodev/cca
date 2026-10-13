@@ -30,3 +30,7 @@ Grade 6 · California Crosspoint Academy
 - [[Notes/2.3-ocean-currents|Ocean currents]]
 - [[Notes/3.3-wind-in-the-atmosphere|Wind]]
 - [[Notes/4.6-climate|Climate]]
+
+## Notes
+
+- [[Notes/index|Notes]]

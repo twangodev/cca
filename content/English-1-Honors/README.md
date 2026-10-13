@@ -37,3 +37,11 @@ Literary analysis, themes, rhetoric, reflective writing, grammar, and vocabulary
 - [[Finals/index|Final exam materials]]
 - [[Finals/exam-format|Exam format]]
 - [[Finals/practice-test|Practice test]]
+
+## Notes
+
+- [[Animal-Farm/index|Animal Farm]]
+- [[Of-Mice-And-Men/index|Of Mice And Men]]
+- [[Persepolis/index|Persepolis]]
+- [[Short-Stories/index|Short Stories]]
+- [[Vocabulary/index|Vocabulary]]

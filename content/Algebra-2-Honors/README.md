@@ -23,3 +23,7 @@ Freshman year · California Crosspoint Academy
 
 - [[final-notes|Final-review topic map]]
 - [[cheat-sheet|Reviewed reference sheet and original print artifact]]
+
+## Contents
+
+- [[lectures/index|lectures]]

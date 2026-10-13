@@ -12,3 +12,7 @@ Sophomore year · California Crosspoint Academy
 - [[homework/linear-functions|Linear functions and models]] — reviewed work from both homework pages.
 - [[assignments|Homework, classwork, and test archive]]
 - [[copernicus-research-report|Copernicus research report]]
+
+## Contents
+
+- [[homework/index|homework]]
