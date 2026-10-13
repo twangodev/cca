@@ -27,6 +27,10 @@ $$
 \boxed{y'=-\frac{3x^2+2xy}{x^2+8y}}.
 $$
 
+> [!NOTE] Correction to the original answer
+> The handwritten final fraction drops the leading minus sign. Moving
+> $3x^2+2xy$ to the other side requires the negative numerator shown above.
+
 ### 2. Square-root relation
 
 **Question:** Differentiate $\sqrt{xy}=1+x^2y$ implicitly.
