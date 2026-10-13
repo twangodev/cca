@@ -14,7 +14,9 @@ Continues [[ws-polar-graphs-1|questions 1–3]]. **Assignment:** Graph the follo
 | $5\pi/6$ | $-\sqrt3$ |
 | $\pi$ | $-2$ |
 
-![[assets/ws-polar-graphs-2-q4-circle.jpg]]
+![[assets/precalc-5-ws-polar-graphs-2-q4-circle.svg|ws polar graphs 2 q4 circle]]
+
+Polar curve regenerated from the stated equation, with the table angles marked every $\pi/6$. Negative radii for the circle are handled by their Cartesian positions.
 
 ## 5. $r=3+2\cos\theta$
 
@@ -37,7 +39,9 @@ Continues [[ws-polar-graphs-1|questions 1–3]]. **Assignment:** Graph the follo
 | $11\pi/6$ | $3+\sqrt3$ |
 | $2\pi$ | $5$ |
 
-![[assets/ws-polar-graphs-2-q5-limacon.jpg]]
+![[assets/precalc-5-ws-polar-graphs-2-q5-limacon.svg|ws polar graphs 2 q5 limacon]]
+
+Polar curve regenerated from the stated equation, with the table angles marked every $\pi/6$. Negative radii for the circle are handled by their Cartesian positions.
 
 ## Original work
 

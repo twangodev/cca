@@ -84,7 +84,9 @@ Earlier crossed-out attempts remain in the original photo.
 
 ### 16. A cost model
 
-![[assets/linear-functions-cost-model.jpg|Handwritten graph of a line with intercept 500]]
+![[assets/precalc-5-linear-functions-cost-model.svg|linear functions cost model]]
+
+Cost line plotted from the recorded formula, with its intercept 500 and the source-scale point $(1000,1000)$.
 
 The recorded function is $C(x)=0.5x+500$:
 
@@ -114,7 +116,9 @@ verified from the photo alone.
 
 ### 28. Line fitted to a scatter plot
 
-![[assets/linear-functions-scatter-plot.jpg|Scatter plot with a hand-drawn fitted line]]
+![[assets/precalc-5-linear-functions-scatter-plot.svg|linear functions scatter plot]]
+
+Qualitative redraw of the five visible dots and sketched trend line. Dot heights and line placement are schematic, not a recovered dataset or a computed fit; the recorded estimates remain $m\approx0.5$, $b\approx1$.
 
 The sheet estimates a $y$-intercept near $1$ and a slope near $0.5$, and describes
 the comparison in part (c) as “very similar.” These are recorded estimates,

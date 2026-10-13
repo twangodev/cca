@@ -49,7 +49,9 @@ $$
 $$u-\operatorname{proj}_v u=\langle3,-5\rangle-\left\langle\frac65,\frac25\right\rangle=\left\langle\frac95,-\frac{27}5\right\rangle.$$
 
 $$\boxed{u=\left\langle\frac65,\frac25\right\rangle+\left\langle\frac95,-\frac{27}5\right\rangle}.$$
-![[assets/ws-sample-vector-problems-3-q12-projection.jpg]]
+![[assets/precalc-5-ws-sample-vector-problems-3-q12-projection.svg|ws sample vector problems 3 q12 projection]]
+
+Vectors plotted from the exact components, with $\operatorname{proj}_v u=(6/5,2/5)$ and the orthogonal residual drawn head to tail.
 
 ## Original work
 
