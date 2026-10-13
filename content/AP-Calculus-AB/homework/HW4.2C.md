@@ -10,7 +10,9 @@ The identities are visible; the supplied values establishing $1.4$ are not on th
 
 ## 50 — Piecewise-linear area
 
-![[../assets/diagrams/HW4.2C-piecewise-area.jpg|Original piecewise-linear graph]]
+![[../assets/diagrams/ab-home-6-piecewise-area.svg|piecewise area]]
+
+Regenerated from the visible graph and written areas. The rising segment ends at $(5,5)$, consistent with its $2(3+5)/2=8$ trapezoid area.
 
 $$\int_0^5f(x)\,dx=\int_0^3f(x)\,dx+\int_3^5f(x)\,dx=9+8=17.$$
 

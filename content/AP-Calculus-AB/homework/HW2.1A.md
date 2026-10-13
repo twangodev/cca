@@ -1,6 +1,6 @@
 # HW 2.1A — Derivatives from first principles
 
-Handwritten homework, reviewed against every source page. Numbering follows the original; textbook prompts not written on these pages are not reconstructed.
+Handwritten homework, reviewed against every source page. Numbering follows the original; textbook prompts not written on these pages are not reconstructed. [[../assets/HW2.1A.pdf|Original pages]].
 
 ## 3. Tangent to $f(x)=4x-x^2$ at $(1,3)$
 
@@ -23,9 +23,11 @@ Its later lines read $(h^2+2h)/h$ and $h+2$, yielding $2$.
 
 **b.** Tangent: $y-3=2(x-1)$.
 
-**c.** Original sketch:
+**c.** Regenerated curve and tangent:
 
-![[../assets/diagrams/hw2-1a-tangent-parabola-3.png]]
+![[../assets/diagrams/ab-home-6-tangent-parabola.svg|tangent parabola]]
+
+Regenerated from the stated parabola and tangent equation; the marked point is $(1,3)$.
 
 ## 6. Tangent to $f(x)=x^3-3x+1$ at $(2,3)$
 
@@ -63,9 +65,11 @@ $$
 - At $(1,1)$: $m=-1/2$, $y-1=-\frac12(x-1)$.
 - At $(4,1/2)$: $m=-1/16$, $y-\frac12=-\frac1{16}(x-4)$.
 
-**c.** The first sketch is crossed out; the revised sketch is retained:
+**c.** The first sketch is crossed out; the revised sketch is reconstructed from the written function and tangents:
 
-![[../assets/diagrams/hw2-1a-reciprocal-root-tangents-10.png]]
+![[../assets/diagrams/ab-home-6-reciprocal-root-tangents.svg|reciprocal root tangents]]
+
+Regenerated from $f(x)=1/\sqrt{x}$ and the two written tangent lines; the crossed-out first sketch is not reproduced.
 
 ## 14. Motion with $s(t)=10t-1.86t^2$
 
@@ -102,9 +106,11 @@ $$
 \lim_{h\to0}\frac{\tfrac12(h+8)^2-6(h+8)+23-7}{h}=\lim_{h\to0}(\tfrac12h+2)=2\text{ ft/s}.
 $$
 
-**c. Original secant and tangent sketch:**
+**c. Regenerated secant and tangent graph:**
 
-![[../assets/diagrams/hw2-1a-secant-and-tangent-16.png]]
+![[../assets/diagrams/ab-home-6-position-secant-tangent.svg|position secant tangent]]
+
+Regenerated from the stated position function, four interval slopes, and instantaneous slope $2$ at $t=8$.
 
 ## 22. Reading a value and slope
 

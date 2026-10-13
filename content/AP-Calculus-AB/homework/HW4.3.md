@@ -28,13 +28,17 @@ $$=\left[\frac83t^{3/2}\right]_0^4-\left[\frac25t^{5/2}\right]_0^4=\frac{64}3-\f
 
 ## 40 — Cubic area
 
-![[../assets/diagrams/HW4.3-cubic-area.jpg|Original cubic-area sketch]]
+![[../assets/diagrams/ab-home-6-cubic-area.svg|cubic area]]
+
+Regenerated from the written integrand and integration bounds; shading marks the region used in the integral.
 
 $$\int_0^1x^3\,dx=\left[\frac{x^4}4\right]_0^1=\frac14.$$
 
 ## 44 — Decaying curve
 
-![[../assets/diagrams/HW4.3-decaying-area.jpg|Original area sketch]]
+![[../assets/diagrams/ab-home-6-decaying-area.svg|decaying area]]
+
+Regenerated from the written integrand and integration bounds; shading marks the region used in the integral.
 
 Original estimate: $0.4$.
 
@@ -42,7 +46,9 @@ $$\int_1^6x^{-4}\,dx=\left[-\frac1{3x^3}\right]_1^6=\frac{215}{648}\approx0.3317
 
 ## 48 — Signed cosine area
 
-![[../assets/diagrams/HW4.3-cosine-area.jpg|Original shaded cosine graph]]
+![[../assets/diagrams/ab-home-6-cosine-area.svg|cosine area]]
+
+Regenerated from $\cos x$ on $[\pi/6,2\pi]$. Blue and red shading distinguish positive and negative signed area.
 
 $$\int_{\pi/6}^{2\pi}\cos x\,dx=[\sin x]_{\pi/6}^{2\pi}=-\frac12.$$
 
@@ -89,7 +95,9 @@ $$g''(\pi/6)=\frac{\sqrt{15}}4.$$
 
 **d.**
 
-![[../assets/diagrams/HW4.3-accumulation-sketch.jpg|Original accumulation sketch]]
+![[../assets/diagrams/ab-home-6-accumulation-schematic.svg|accumulation schematic]]
+
+Qualitative vector redraw of the student’s rising, oscillating sketch. Neither a formula nor numerical heights are inferred; the missing given graph still prevents verification.
 
 The underlying given graph is absent, so the graph-dependent conclusions cannot be independently verified.
 

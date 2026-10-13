@@ -93,23 +93,39 @@ but the following evaluation uses an $r^2$ multiplier on the inverse sine.
 > [!warning] Intermediate correction
 > The correct antiderivative is $\frac12[y\sqrt{r^2-y^2}+r^2\sin^{-1}(y/r)]$. This produces the original correct final result. The usual non-self-intersecting torus interpretation assumes $R\ge r>0$.
 
-## Original sketches and visual work
+## Regenerated diagrams and editable charts
 
-These crops preserve the source diagrams and any visual annotations that accompany the transcribed work. The printable PDF remains linked above.
+The diagrams below use the written equations and dimensions; qualitative drawings are labeled as schematics. Original visual work remains available in the linked printable PDF.
 
-![[../assets/diagrams/hw5-2d-problem-47-cone.jpg|problem 47 cone]]
+![[../assets/diagrams/ab-home-6-cone.svg|cone]]
 
-![[../assets/diagrams/hw5-2d-problem-48-frustum.jpg|problem 48 frustum]]
+Vector schematic of the solid and the radii used in the written volume formula; dimensions are symbolic and the perspective is illustrative.
 
-![[../assets/diagrams/hw5-2d-problem-56-triangle-base.jpg|problem 56 triangle base]]
+![[../assets/diagrams/ab-home-6-frustum.svg|frustum]]
 
-![[../assets/diagrams/hw5-2d-problem-54-circular-base.jpg|problem 54 circular base]]
+Vector schematic of the solid and the radii used in the written volume formula; dimensions are symbolic and the perspective is illustrative.
 
-![[../assets/diagrams/hw5-2d-problem-57-triangle-base.jpg|problem 57 triangle base]]
+![[../assets/diagrams/ab-home-6-triangle-equilateral.svg|triangle equilateral]]
 
-![[../assets/diagrams/hw5-2d-problem-58-parabolic-base.jpg|problem 58 parabolic base]]
+Regenerated base $0\le y\le1-x$, $0\le x\le1$, and the cross section specified by the written area formula.
 
-![[../assets/diagrams/hw5-2d-problem-59-parabolic-base.jpg|problem 59 parabolic base]]
+![[../assets/diagrams/ab-home-6-circle-square-sections.svg|circle square sections]]
 
-![[../assets/diagrams/hw5-2d-problem-60-circular-sections-base.jpg|problem 60 circular sections base]]
+Regenerated from the written circle equation and square side length. This separates the base and cross section rather than copying the original perspective sketch.
+
+![[../assets/diagrams/ab-home-6-triangle-square.svg|triangle square]]
+
+Regenerated base $0\le y\le1-x$, $0\le x\le1$, and the cross section specified by the written area formula.
+
+![[../assets/diagrams/ab-home-6-parabolic-square-base.svg|parabolic square base]]
+
+Regenerated from the written boundary and cross-section length. The full symmetric base follows the integral setup; the source sketches for 58 and 60 show only the right-hand boundary.
+
+![[../assets/diagrams/ab-home-6-parabolic-triangle-base.svg|parabolic triangle base]]
+
+Regenerated from the written boundary and cross-section length. The full symmetric base follows the integral setup; the source sketches for 58 and 60 show only the right-hand boundary.
+
+![[../assets/diagrams/ab-home-6-parabolic-circle-base.svg|parabolic circle base]]
+
+Regenerated from the written boundary and cross-section length. The full symmetric base follows the integral setup; the source sketches for 58 and 60 show only the right-hand boundary.
 

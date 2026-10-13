@@ -25,7 +25,9 @@ $$
 0.2=6h'\Rightarrow h'=1/30\text{ m/min}.
 $$
 
-![[../assets/diagrams/HW_8-trough-diagrams.png|Original trough cross-section sketches]]
+![[../assets/diagrams/ab-home-6-trough-similar-triangles.svg|trough similar triangles]]
+
+Regenerated from the recorded centimeter dimensions and similar-triangle construction. Water depth is schematic; the calculation converts lengths to meters.
 
 ### 44. Angle in a right triangle
 
@@ -93,7 +95,9 @@ Original entries: no absolute maximum; local maxima $(3,4),(6,3)$; local minimum
 
 ### 7 and 10. Constructed graphs
 
-![[../assets/diagrams/HW_8-extrema-sketches.png|Student's sketches for questions 7 and 10]]
+![[../assets/diagrams/ab-home-6-extrema-schematics.svg|extrema schematics]]
+
+Qualitative redraws of the student’s two constructed graphs, preserving the visible endpoint dots, turning points, and flattening. Only the source’s $x$ labels are numerical; no $y$ values or formulas are assigned.
 
 ### 41. Critical numbers of $f(\theta)=2\cos\theta+\sin^2\theta$
 
