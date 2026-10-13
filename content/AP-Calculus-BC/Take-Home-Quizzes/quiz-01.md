@@ -112,7 +112,9 @@ Intersecting each initial boundary with each updated boundary gives:
 | $n=1000s/785$ | $n=1000s/755-102/151$ | $(2669/200,17)=(13.345,17)$ |
 | $n=1000s/785$ | $n=1000s/765-106/153$ | $(8321/400,53/2)\approx(20.8025,26.5)$ |
 
-![[assets/feasible-quadrilateral.jpg]]
+![[assets/calculus-bc-free-throw-region.svg|Exact free-throw feasible region and six integer solutions]]
+
+The graph is generated from the four stated inequalities. Solid boundaries are included; dashed boundaries are excluded. The region is very narrow in actual $(s,n)$ coordinates, unlike the exaggerated handwritten sketch. The right panel uses the vertical offset $n-1000s/775$ to show the same region more clearly; vertex and point labels still give the original $(s,n)$ totals.
 
 Intuitively, the solutions are whole-number points $(s,n)$ in this quadrilateral, respecting the strict and nonstrict boundaries. The source bounds are $s\in[14,41]$ and $n\in(17,53)$.
 
@@ -147,21 +149,21 @@ The original written list is $(18,25),(21,27),(25,32),(28,36),(31,40),(38,49)$, 
 
 The source uses $s=\operatorname{round}(x)$ and $n=\operatorname{round}(y)$ to highlight integer pairs satisfying the inequalities. “Intersections match iterative solutions.” The four boundaries form the quadrilateral above and diverge as $s$ gets larger.
 
-![[assets/desmos-integer-solutions.jpg]]
+![[assets/calculus-bc-free-throw-solutions.svg|Initial and updated free-throw totals]]
+
+Exact integer solutions replace the Desmos interface screenshot. Each segment joins an initial pair $(s,n)$ to its final pair $(s+1,n+2)$, including the corrected first answer described above.
 
 Related: [[quiz-02|Derivative perspectives]].
 
-## Original boundary sketches
+## Reading the boundaries
 
-![[assets/initial-percentage-inequalities.jpg]]
+The initial-percentage conditions are the editable inequalities above: $n\leq1000s/775$ and $n>1000s/785$. The updated conditions are $n\leq1000s/755-102/151$ and $n>1000s/765-106/153$. The combined figure preserves the information in the separate handwritten boundary sketches:
 
-![[assets/updated-percentage-inequalities.jpg]]
+| Intersection shown in the original sketches | Boundary pair | Allowed side |
+|---|---|---|
+| Lower-left included-boundary intersection $(19.7625,25.5)$ | The two $\leq$ boundaries | Below both lines |
+| Upper-right vertex $(41.075,53)$ | Initial $\leq$ and updated $>$ boundaries | Below the solid line and above the dashed line |
+| Lower vertex $(13.345,17)$ | Updated $\leq$ and initial $>$ boundaries | Below the solid line and above the dashed line |
+| Right-side intersection $(20.8025,26.5)$ | The two $>$ boundaries | Above both dashed lines |
 
-![[assets/lower-left-boundary-sketch.jpg]]
-
-![[assets/upper-right-boundary-sketch.jpg]]
-
-![[assets/lower-boundary-intersection.jpg]]
-
-![[assets/right-boundary-intersection.jpg]]
-
+The separate inequality crops repeat the equations already transcribed, and the small intersection sketches are consolidated into the exact region plot. The original handwritten versions remain in the linked PDF.

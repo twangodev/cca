@@ -27,7 +27,9 @@ $$f'(x)=-1/x^2,\qquad y-\frac1a=-\frac1{a^2}(x-a).$$
 
 Setting $x=0$ gives $B=(0,2/a)$; setting $y=0$ gives $C=(2a,0)$.
 
-![[assets/reciprocal-tangent.jpg]]
+![[assets/calculus-bc-reciprocal-geometry.svg|Reciprocal tangent, intercept triangle, rectangle, and distance triangle]]
+
+Generated from $y=1/x$ and its tangent equation. The left panel uses normalized coordinates $X=x/a$, $Y=ay$, making the same geometry apply to every $a>0$. Green shows triangle $BOC$ and blue shows the rectangle; the small length triangle on the right has hypotenuse $AC$. Original labels and distances are retained in the equations below.
 
 The two distance calculations in the source are
 
@@ -43,7 +45,7 @@ $$[BOC]=\frac12(2a)(2/a)=2,$$
 
 while the rectangle from $O$ to $A$ has area $a(1/a)=1$. The rectangle-to-triangle ratio is **$1:2$**, independent of the point of tangency.
 
-![[assets/reciprocal-rectangle.jpg]]
+The rectangle and both original reciprocal distance triangles are consolidated in the vector figure above.
 
 ### 5a–b. Tangent to $1/x^2$
 
@@ -58,6 +60,10 @@ The distance calculations are
 $$AC=\sqrt{\frac1{a^4}+\frac{a^2}4},\qquad BC=3\sqrt{\frac1{a^4}+\frac{a^2}4}.$$
 
 Thus $AC:BC=1:3$, and $BA$ is twice $AC$.
+
+![[assets/calculus-bc-inverse-square-geometry.svg|Inverse-square tangent, intercept triangle, rectangle, and length triangle]]
+
+Generated from $y=1/x^2$ and its tangent, using $X=x/a$ and $Y=a^2y$. The original small and large distance triangles are represented by the labeled length triangle and the intercept triangle in this combined figure.
 
 ### 5c–d. Areas for the inverse square
 
@@ -85,6 +91,10 @@ $$AC=\sqrt{\frac1{a^{2n}}+\frac{a^2}{n^2}},\qquad BC=(n+1)\sqrt{\frac1{a^{2n}}+\
 
 Thus **$AC:BC=1:(n+1)$**. The source says “$BC$ is $n+1$ times larger than $AC$,” meaning $BC=(n+1)AC$.
 
+![[assets/calculus-bc-inverse-power-triangles.svg|Symbolic inverse-power small and whole intercept triangles]]
+
+Symbolic schematics preserve the original general-case labels; their displayed shapes are not a choice of $a$ or $n$. The small triangle has legs $a/n$ and $1/a^n$, and the whole triangle has legs $a(n+1)/n$ and $(n+1)/a^n$. Thus every whole-triangle length is $(n+1)$ times the corresponding small-triangle length.
+
 ### 6c–d. General areas
 
 $$[BOC]=\frac12\frac{a(n+1)}n\frac{n+1}{a^n}=\frac{(n+1)^2}{2na^{n-1}},$$
@@ -94,17 +104,3 @@ $$[\text{rectangle}]=a\cdot\frac1{a^n}=a^{1-n}.$$
 The rectangle-to-triangle ratio is **$2n:(n+1)^2$**, independent of $a$. With tangency coordinate $x$, write the area functions as $(n+1)^2/(2nx^{n-1})$ and $x^{1-n}$ (the original descriptions use $A(x)$ but leave $a$ on the right).
 
 Related: [[quiz-09|Volume ratios]].
-
-## Original distance and area diagrams
-
-![[assets/reciprocal-tangent-small-triangle.jpg]]
-
-![[assets/reciprocal-tangent-large-triangle.jpg]]
-
-![[assets/inverse-square-small-triangle.jpg]]
-
-![[assets/inverse-square-large-triangle.jpg]]
-
-![[assets/reciprocal-intercept-triangle.jpg]]
-
-![[assets/inverse-power-small-triangle.jpg]]

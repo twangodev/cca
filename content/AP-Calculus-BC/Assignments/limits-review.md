@@ -76,7 +76,9 @@ The source contains answers without the exercise's graph or prompts.
 
 ### 24. Sketch
 
-![[assets/chapter-review-24-graph.jpg]]
+![[assets/calculus-bc-limits-24.svg|Reconstructed limit sketch with holes and a vertical asymptote]]
+
+Qualitative reconstruction of the student sketch: the open points at $(0,1)$ and $(0,-2)$, filled point at $(0,-1)$, and dashed line $x=2$ are preserved. No formula for the curved branches is supplied, so their shapes are schematic.
 
 ### 25. Continuity
 
@@ -144,7 +146,9 @@ Given $2x-1\leq f(x)\leq x^2$ for $x\in(0,3)$, both bounds approach 1 as $x\to1$
 
 Part c:
 
-![[assets/chapter-review-45-graph.jpg]]
+![[assets/calculus-bc-limits-45.svg|Reconstructed piecewise qualitative limit sketch]]
+
+Qualitative reconstruction of the original sketch, preserving its open point at the origin, filled point above the origin, and right-hand branch touching the horizontal axis. The source does not label the filled point's height or specify a function; the drawn curves and unlabeled ticks are schematic.
 
 The corresponding textbook prompts were not in the source.
 

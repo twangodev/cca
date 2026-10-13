@@ -27,9 +27,11 @@ Reviewed handwritten work follows. [[../assets/take-home-quiz-2.pdf|Original PDF
 
 ### 1–2. Horizontal and vertical steps
 
-![[assets/horizontal-step-secant.jpg]]
+![[assets/calculus-bc-horizontal-secant.svg|Horizontal-step secant with rise from f(x) to f(x+h)]]
 
-![[assets/vertical-step-secant.jpg]]
+![[assets/calculus-bc-vertical-secant.svg|Vertical-step secant with rise h and horizontal displacement k]]
+
+These vector diagrams preserve the student's labels and secant construction. The curve is illustrative: the prompt explicitly says its equation does not matter. The points and secant lie on the same drawn curve, rather than representing measured coordinates or a newly assigned function.
 
 > [!correction]
 > The original prompt for question 2 labels the second horizontal coordinate $x+h$. It should be $x+k$: $h$ is now a vertical distance and $k$ is horizontal.
