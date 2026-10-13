@@ -26,31 +26,79 @@ The small fourth-root notation in 23 and 30 is consistent with the clearly writt
 
 Related: [[HW5.2A.md|disks]], [[HW5.2B.md|washers]], [[HW5.2D.md|cross-sectional volumes]].
 
-## Original sketches and visual work
+## Generated disk and washer sections
 
-These crops preserve the source diagrams and any visual annotations that accompany the transcribed work. The printable PDF remains linked above.
+These diagrams use the radii explicitly written in the integrals. Each is a **meridian section** through the rotation axis: the horizontal coordinate is the integration variable, and $\rho$ is signed radial distance from that axis. Blue boundaries show the outer radius $R$; dashed orange boundaries show the inner radius $r$. Rotating the shaded section about $\rho=0$ gives the disk or washer solid. This coordinate choice shows shifted-axis cases without guessing missing textbook coordinates. The student's perspective sketches remain in the linked PDF.
 
-![[../assets/diagrams/hw5-2c-problem-19-cone.jpg|problem 19 cone]]
+### Problem 19
 
-![[../assets/diagrams/hw5-2c-problem-23-washers.jpg|problem 23 washers]]
+$R=x$, $r=0$, $0\le x\le1$.
 
-![[../assets/diagrams/hw5-2c-problem-26-shifted-disks.jpg|problem 26 shifted disks]]
+![[../assets/diagrams/ab_home_2-hw52c-problem19.svg|Generated meridian section for problem 19]]
 
-![[../assets/diagrams/hw5-2c-problem-30-shifted-washers.jpg|problem 30 shifted washers]]
+### Problem 20
 
-![[../assets/diagrams/hw5-2c-problem-20-y-axis-washers.jpg|problem 20 y axis washers]]
+$R=1$, $r=y$, $0\le y\le1$.
 
-![[../assets/diagrams/hw5-2c-problem-24-y-axis-disks.jpg|problem 24 y axis disks]]
+![[../assets/diagrams/ab_home_2-hw52c-problem20.svg|Generated meridian section for problem 20]]
 
-![[../assets/diagrams/hw5-2c-problem-27-washers.jpg|problem 27 washers]]
+### Problem 21
 
-![[../assets/diagrams/hw5-2c-problem-21-cone.jpg|problem 21 cone]]
+$R=1-y$, $r=0$, $0\le y\le1$.
 
-![[../assets/diagrams/hw5-2c-problem-25-washers.jpg|problem 25 washers]]
+![[../assets/diagrams/ab_home_2-hw52c-problem21.svg|Generated meridian section for problem 21]]
 
-![[../assets/diagrams/hw5-2c-problem-28-y-axis-washers.jpg|problem 28 y axis washers]]
+### Problem 22
 
-![[../assets/diagrams/hw5-2c-problem-22-shifted-washers.jpg|problem 22 shifted washers]]
+$R=1$, $r=1-x$, $0\le x\le1$.
 
-![[../assets/diagrams/hw5-2c-problem-29-shifted-washers.jpg|problem 29 shifted washers]]
+![[../assets/diagrams/ab_home_2-hw52c-problem22.svg|Generated meridian section for problem 22]]
+
+### Problem 23
+
+$R=1$, $r=x^{1/4}$, $0\le x\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem23.svg|Generated meridian section for problem 23]]
+
+### Problem 24
+
+$R=y^2$, $r=0$, $0\le y\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem24.svg|Generated meridian section for problem 24]]
+
+### Problem 25
+
+$R=1$, $r=1-y^4$, $0\le y\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem25.svg|Generated meridian section for problem 25]]
+
+### Problem 26
+
+$R=1-x^{1/4}$, $r=0$, $0\le x\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem26.svg|Generated meridian section for problem 26]]
+
+### Problem 27
+
+$R=x^{1/4}$, $r=x$, $0\le x\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem27.svg|Generated meridian section for problem 27]]
+
+### Problem 28
+
+$R=y$, $r=y^4$, $0\le y\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem28.svg|Generated meridian section for problem 28]]
+
+### Problem 29
+
+$R=1-y^4$, $r=1-y$, $0\le y\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem29.svg|Generated meridian section for problem 29]]
+
+### Problem 30
+
+$R=1-x$, $r=1-x^{1/4}$, $0\le x\le1$.
+
+![[../assets/diagrams/ab_home_2-hw52c-problem30.svg|Generated meridian section for problem 30]]
 

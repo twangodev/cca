@@ -62,7 +62,9 @@ $$\Delta y=f(1.5)-f(1)=1.5^3-1=\boxed{2.375},$$
 
 $$dy=3x^2dx=3(1)^2(0.5)=\boxed{1.5}.$$
 
-![[../assets/diagrams/hw2-9-22-change-vs-differential.jpg|Curve and tangent illustrating delta y and dy]]
+![[../assets/diagrams/ab_home_2-hw29-change-differential.svg|Cubic function and its tangent illustrating actual change and differential]]
+
+Generated from $f(x)=x^3$ and its tangent $L(x)=1+3(x-1)$. At $x=1.5$, the plotted vertical changes are $\Delta y=2.375$ and $dy=1.5$.
 
 ## 23. Approximate $1.999^4$
 

@@ -27,13 +27,17 @@ $$M_6=2(5.95+8.5+7.8+6.7+5+2.8),\qquad \text{boxed original: }79.5.$$
 
 ## 4 — Sine area sketches
 
-![[../assets/diagrams/HW4.1A-sine-upper.jpg|Problem 4a upper rectangles]]
+![[../assets/diagrams/ab_home_2-hw41a-sine-upper.svg|Sine upper rectangles using four equal subdivisions]]
+
+Generated from $y=\sin x$ on $[0,\pi/2]$, with width $\pi/8$ and right-endpoint heights.
 
 **a.** The written right-endpoint estimate is
 
 $$\frac\pi8\left(\sin\frac\pi8+\frac{\sqrt2}{2}+\sin\frac{3\pi}8+1\right)\approx1.183.$$
 
-![[../assets/diagrams/HW4.1A-sine-lower.jpg|Problem 4b lower rectangles]]
+![[../assets/diagrams/ab_home_2-hw41a-sine-lower.svg|Sine lower rectangles using four equal subdivisions]]
+
+Generated from $y=\sin x$ on the same partition, with left-endpoint heights; the first rectangle has height zero. This depicts the lower sum in the arithmetic correction below.
 
 **b.** The page writes a three-term sine sum with width $\pi/8$ and boxes $0.9907$. The last angle is written unclearly (it resembles $5\pi/8$); either $3\pi/8$ or $5\pi/8$ has the same sine.
 
@@ -42,13 +46,17 @@ $$\frac\pi8\left(\sin\frac\pi8+\frac{\sqrt2}{2}+\sin\frac{3\pi}8+1\right)\approx
 
 ## 8 — Upper and lower parabola sums
 
-![[../assets/diagrams/HW4.1A-parabola-three.jpg|Three subdivisions]]
+![[../assets/diagrams/ab_home_2-hw41a-parabola-3.svg|Upper and lower rectangles for three subdivisions]]
+
+Reconstructed using the written heights $2,1.1,1,1.1,2$ and partition $-1,-1/3,1/3,1$. The smooth curve is a schematic guide through those heights; the absent textbook formula is not inferred.
 
 Original estimates:
 
 $$U_3=(2+1.1+2)\frac23=3.4,\qquad L_3=(1.1+1+1.1)\frac23\approx2.13.$$
 
-![[../assets/diagrams/HW4.1A-parabola-four.jpg|Four subdivisions]]
+![[../assets/diagrams/ab_home_2-hw41a-parabola-4.svg|Upper and lower rectangles for four subdivisions]]
+
+Reconstructed using the written heights $2,1.25,1,1.25,2$ and partition $-1,-1/2,0,1/2,1$. The curve is a schematic guide; the textbook formula is not supplied.
 
 $$U_4=\frac12(2+1.25+1.25+2)=3.25,\qquad L_4=\frac12(1.25+1+1+1.25)=2.25.$$
 
@@ -56,7 +64,9 @@ The source's $L_4$ line omits a clearly written width factor; it is supplied abo
 
 ## 13 — Graph-based estimates
 
-![[../assets/diagrams/HW4.1A-increasing-curve.jpg|Original upper and lower rectangles]]
+![[../assets/diagrams/ab_home_2-hw41a-endpoint-data.svg|Upper and lower endpoint rectangles from the written data]]
+
+Generated from the transcribed endpoint values at spacing $\Delta x=1/2$. Connecting lines are a visual guide, not the unknown function. The original sketch supplies the initial zero-height endpoint.
 
 $$L=\frac12(6.2+10.8+14.9+18.1+19.4)=34.7.$$
 

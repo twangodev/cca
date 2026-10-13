@@ -1,6 +1,6 @@
 # Homework 3.5 — Full curve-sketching practice
 
-Reviewed handwritten work, pages 1–2. The functions can be read from the displayed limit and derivative calculations, although the textbook's full instructions are absent. Original sketches are retained. Related: [[HW3.4|Limits and asymptotes]], [[HW3.3B|Concavity]].
+Reviewed handwritten work, pages 1–2. The functions can be read from the displayed limit and derivative calculations, although the textbook's full instructions are absent. The graphs below are generated from the stated functions; the handwritten sketches remain in the linked original pages. Related: [[HW3.4|Limits and asymptotes]], [[HW3.3B|Concavity]].
 
 ## 1. $f(x)=(x+1)/\sqrt{x^2+1}$
 
@@ -20,7 +20,9 @@ $$\alpha=\frac{3-\sqrt{17}}4\approx-0.28,\qquad \beta=\frac{3+\sqrt{17}}4\approx
 
 Concave up on $(-\infty,\alpha)\cup(\beta,\infty)$; concave down on $(\alpha,\beta)$. The source gives approximate inflection points $\boxed{(-0.28,0.69),\ (1.78,1.36)}$.
 
-![[../assets/diagrams/hw3-5-1-curve.jpg|Original first curve sketch]]
+![[../assets/diagrams/ab_home_2-hw35-curve1.svg|Analytic graph of the first curve with its maximum and inflections]]
+
+Generated from the stated function, with horizontal asymptotes $y=\pm1$, the maximum and both calculated inflection points marked.
 
 ## 2. $f(x)=\ln x/x$
 
@@ -42,7 +44,9 @@ $$\boxed{\left(e^{3/2},\frac3{2e^{3/2}}\right)\approx(4.48,0.33)}.$$
 
 Concave down on $(0,e^{3/2})$; concave up on $(e^{3/2},\infty)$.
 
-![[../assets/diagrams/hw3-5-2-logarithm.jpg|Original logarithmic curve sketch]]
+![[../assets/diagrams/ab_home_2-hw35-curve2.svg|Analytic graph of logarithm divided by x]]
+
+Generated from $f(x)=\ln(x)/x$ on $x>0$, with its maximum and inflection marked. The vertical asymptote is $x=0$; the horizontal asymptote is $y=0$.
 
 ## 3. $f(x)=1/(x^2+x-2)$
 
@@ -63,7 +67,9 @@ The written “Max” is $\boxed{(-1/2,-4/9)}$.
 
 The numerator of $f''$ is positive for all real $x$. Thus the curve is concave up on $(-\infty,-2)\cup(1,\infty)$ and concave down on $(-2,1)$. There are no inflection points, because concavity changes only across excluded points.
 
-![[../assets/diagrams/hw3-5-3-rational.jpg|Original three-branch rational curve sketch]]
+![[../assets/diagrams/ab_home_2-hw35-curve3.svg|Analytic three-branch rational graph with vertical asymptotes]]
+
+Generated from the stated rational function, with separate branches at $x=-2$ and $x=1$ and the central local maximum marked.
 
 ## Original pages
 

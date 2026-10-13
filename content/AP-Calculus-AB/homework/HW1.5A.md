@@ -44,13 +44,17 @@ $$
 
 **Original explanation:** “This means every 4 hours, the level of drugs increase, as they were administered, and then begin to drop as the body processes them. In this case, the drug administration doubled the drug amount.”
 
-The graph drawn beside this explanation is preserved as drawn; its axes and labeled points do not themselves establish the drug-level values above.
+The separate graph beside this explanation is marked **18** in the source. Its axes and labeled points do not establish the drug-level values above.
 
-![[../assets/diagrams/hw15a-question10-graph.png|Original graph drawn next to question 10]]
+![[../assets/diagrams/ab_home_2-hw15a-adjacent-sketch18.svg|Schematic reconstruction of the adjacent sketch marked 18]]
+
+The adjacent drawing is marked **18** on the source page. This schematic preserves its holes, filled points and branch directions; it is a separate limit sketch, not a plot of the drug concentrations.
 
 ## 11. Sketch and existence interval
 
-![[../assets/diagrams/hw15a-question11-graph.png|Student piecewise sketch with a hole and a changed value at negative one]]
+![[../assets/diagrams/ab_home_2-hw15a-problem11.svg|Schematic reconstruction of the student piecewise limit graph]]
+
+Schematic reconstruction of the student sketch: the open endpoint at $x=-1$ and the different filled value are preserved. The curved middle branch is a visual guide, not an inferred formula.
 
 **Original answer:** $\lim_{x\to a}f(x)$ exists on
 
@@ -60,7 +64,9 @@ $$
 
 ## 16. Requested graph
 
-![[../assets/diagrams/hw15a-question16-graph.png|Student sketch with holes at zero and three and isolated filled points]]
+![[../assets/diagrams/ab_home_2-hw15a-problem16.svg|Reconstructed limit sketch with holes and isolated function values]]
+
+Schematic reconstruction preserving the holes at $(0,1)$, $(3,-2)$ and $(3,2)$ and the filled values at $(0,-1)$ and $(3,1)$. Branch shapes follow the drawing; no function formula or missing requirements are asserted.
 
 The requirements for this sketch are not included in the source. A crossed-out coordinate-axis doodle below it contains no further readable answer.
 

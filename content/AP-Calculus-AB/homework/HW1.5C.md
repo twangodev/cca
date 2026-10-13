@@ -109,8 +109,10 @@ $$
 
 ## 10. Graph construction
 
-![[../assets/diagrams/hw15c-question10-graph.png|Student graph with changed value at zero and a vertical asymptote at two]]
+![[../assets/diagrams/ab_home_2-hw15c-problem10.svg|Reconstructed piecewise sketch with an asymptote at two]]
 
-The source has a graph but no written conditions for question 10. The graph is preserved without inventing a formula or prompt.
+Schematic reconstruction preserving the holes at $(0,1)$ and $(0,-2)$, the filled value $(0,-1)$, and the branches on either side of $x=2$. Curve shapes are visual guides, not inferred formulas.
+
+The source has a graph but no written conditions for question 10. Its visible features are reconstructed without inventing a formula or prompt; the original sketch remains in the linked PDF.
 
 Related: [[HW1.6A|Limit laws and algebra]] and [[HW1.6B|One-sided limits]].
