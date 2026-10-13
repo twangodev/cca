@@ -31,7 +31,9 @@ $$2=3c^2-2\quad\Longrightarrow\quad\boxed{c=\pm\frac2{\sqrt3}\approx\pm1.1547}.$
 
 **Original sketch and comment:** “Secant lines are parallel with tangent.”
 
-![[../assets/diagrams/hw3-2-16-secant-tangents.jpg|Secant and parallel tangent sketches]]
+![[../assets/diagrams/ab-home-3-hw3-2-16-secant-tangents.svg|Exact cubic, endpoint secant, and parallel tangents at c = ±2/√3]]
+
+Exact cubic, endpoint secant, and parallel tangents at c = ±2/√3.
 
 ## 19. Existence and uniqueness of a root
 

@@ -79,9 +79,11 @@ $$v(t)=4t^3-6t^2+2t-1,\qquad a(t)=12t^2-12t+2.$$
 
 **b.** $a(1)=12-12+2=2\text{ m/s}^2$.
 
-**c.** An initial sketch is crossed out. The revised original sketch overlays $s$, $v$, and $a$:
+**c.** An initial sketch is crossed out. The revised original sketch overlays $s$, $v$, and $a$. The following plot uses the written formulas rather than the approximate sketch; the original sketch remains in the PDF.
 
-![[../assets/diagrams/hw2-3b-motion-sketches-64.png]]
+![[../assets/diagrams/ab-home-3-hw2-3b-motion-sketches-64.svg|Graphs regenerated from the written formulas; vertical units are m, m/s, and m/s² respectively]]
+
+Graphs regenerated from the written formulas; vertical units are m, m/s, and m/s² respectively.
 
 ## 66. Species–area model
 
@@ -115,3 +117,7 @@ $$h'(4)=\frac{g(4)f'(4)-f(4)g'(4)}{g(4)^2}=\frac{5(6)-2(-3)}{25}=\frac{36}{25}.$
 **d.** $h=g/(f+g)$:
 
 $$h'(4)=\frac{(2+5)(-3)-5(6-3)}{(2+5)^2}=-\frac{36}{49}.$$
+
+## Original pages
+
+[[../assets/HW2.3B.pdf|Original handwritten pages (PDF)]]

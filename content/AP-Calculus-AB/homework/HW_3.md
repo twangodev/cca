@@ -50,13 +50,17 @@ $$
 
 $\delta_1=|4-2.56|=1.44$, $\delta_2=|4-5.76|=1.76$. The smaller distance is 1.44. The boxed handwriting says $1.44>\delta$; any $0<\delta\le1.44$ suffices for the strict epsilon condition.
 
-![[../assets/diagrams/HW_3-epsilon-sketch.png|Original square-root epsilon window]]
+![[../assets/diagrams/ab-home-3-HW_3-epsilon-sketch.svg|Exact square-root graph with ε = 0.4 around (4, 2); the symmetric δ = 1.44 window is shaded]]
+
+Exact square-root graph with ε = 0.4 around (4, 2); the symmetric δ = 1.44 window is shaded.
 
 ### Additional graph problem (heading is a person's name)
 
 (a) DNE. (b) The sketch uses $\varepsilon=1$ and records $\delta=0.5$ (must be less than 0.9). (c) This does not prove $\lim_{x\to0}g(x)=-1$: the definition must work for every positive epsilon. The written counterexample uses $\varepsilon=0.5$, for which no delta puts the graph within the epsilon window.
 
-![[../assets/diagrams/HW_3-delta-counterexample.png|Original graph for the additional problem]]
+![[../assets/diagrams/ab-home-3-HW_3-delta-counterexample.svg|Qualitative reconstruction of the source’s jumps, holes, and ε/δ annotations; curve shapes and unlabeled locations are schematic]]
+
+Qualitative reconstruction of the source’s jumps, holes, and ε/δ annotations; curve shapes and unlabeled locations are schematic.
 
 ### 17. Proving $\lim_{x\to-3}(1-4x)=13$
 
@@ -112,10 +116,12 @@ $$
 
 Original answer: False. The two sketches show separate limits that do not exist, but a sum tending to $5+3=8$.
 
-![[../assets/diagrams/HW_3-sum-counterexample.png|Student's pair of counterexample sketches]]
+![[../assets/diagrams/ab-home-3-HW_3-sum-counterexample.svg|Qualitative reconstructions of the original f and g sketches, including jumps and labels 5 and 3; no formulas inferred]]
+
+Qualitative reconstructions of the original f and g sketches, including jumps and labels 5 and 3; no formulas inferred.
 
 > [!note] Omitted prompt
-> The actual functions and question statement are not supplied. The intended fact is valid: existence of a sum's limit does not imply existence of both separate limits. The sketches, rather than invented formulas, are preserved.
+> The actual functions and question statement are not supplied. The intended fact is valid: existence of a sum's limit does not imply existence of both separate limits. The sketches are reconstructed without inventing formulas. They do not by themselves establish the claimed cancellation or a sum limit of 8; that original claim remains unverified.
 
 ### 3. An oscillating factor bounded by constants
 
@@ -126,7 +132,7 @@ $$
 The work uses
 
 $$
--1\le\sin(3/x)\le1,quad
+-1\le\sin(3/x)\le1,\quad
 4\le5+\sin(3/x)\le6,
 $$
 
@@ -151,4 +157,6 @@ Original answer: False. The student notes that the squeeze theorem requires equa
 
 Let $f(x)=\tfrac12x^2$ and $h(x)=2x^2$. The sketch places $g$ between these parabolas. Both bounds tend to zero at $x=0$, so by the squeeze theorem $\lim_{x\to0}g(x)=0$.
 
-![[../assets/diagrams/HW_3-parabolic-bounds.png|Original parabolic squeeze sketch]]
+![[../assets/diagrams/ab-home-3-HW_3-parabolic-bounds.svg|Exact parabolic bounds and the admissible region for unspecified g; no formula is assigned to g]]
+
+Exact parabolic bounds and the admissible region for unspecified g; no formula is assigned to g.

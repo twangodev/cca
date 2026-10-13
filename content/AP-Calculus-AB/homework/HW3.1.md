@@ -1,40 +1,56 @@
 # Homework 3.1 — Extrema and critical numbers
 
-Reviewed handwritten work, pages 1–2. Several answers are graph sketches without their textbook prompts. The original sketches are retained as figures; approximate coordinates are not invented from unlabeled axes. Related: [[HW3.3A|Derivative tests and concavity]].
+Reviewed handwritten work, pages 1–2. Several answers are graph sketches without their textbook prompts. The original sketches are redrawn as explicitly unscaled schematics where no formula is given; approximate coordinates are not inferred from unlabeled axes. The source PDF preserves the handwriting. Related: [[HW3.3A|Derivative tests and concavity]].
 
 ## 8. Original graph answer
 
-![[../assets/diagrams/hw3-1-8-sketch.jpg|Problem 8 sketch]]
+![[../assets/diagrams/ab-home-3-hw3-1-8-sketch.svg|Unscaled reconstruction of problem 8’s original two-peak sketch]]
+
+Unscaled reconstruction of problem 8’s original two-peak sketch.
 
 The sheet contains no accompanying explanation or original question.
 
 ## 12. Original graph answers
 
-**(a)** ![[../assets/diagrams/hw3-1-12a-line.jpg|Problem 12a line segment]]
+**(a)** ![[../assets/diagrams/ab-home-3-hw3-1-12a-line.svg|Unscaled reconstruction of the increasing closed line segment]]
 
-**(b)** ![[../assets/diagrams/hw3-1-12b-curve.jpg|Problem 12b curve]]
+Unscaled reconstruction of the increasing closed line segment.
+
+**(b)** ![[../assets/diagrams/ab-home-3-hw3-1-12b-curve.svg|Unscaled reconstruction of the closed left endpoint, turning points, and rising right branch]]
+
+Unscaled reconstruction of the closed left endpoint, turning points, and rising right branch.
 
 ## 14. Original graph answers
 
-**(a)** ![[../assets/diagrams/hw3-1-14a-curve.jpg|Problem 14a curve]]
+**(a)** ![[../assets/diagrams/ab-home-3-hw3-1-14a-curve.svg|Unscaled reconstruction of the two peaks and downward terminal arrows]]
 
-**(b)** ![[../assets/diagrams/hw3-1-14b-curve.jpg|Problem 14b curve]]
+Unscaled reconstruction of the two peaks and downward terminal arrows.
+
+**(b)** ![[../assets/diagrams/ab-home-3-hw3-1-14b-curve.svg|Unscaled reconstruction of three troughs, two internal peaks, and upward terminal arrows]]
+
+Unscaled reconstruction of three troughs, two internal peaks, and upward terminal arrows.
 
 ## 16. Endpoint maximum
 
-![[../assets/diagrams/hw3-1-16-line.jpg|Problem 16 decreasing line]]
+![[../assets/diagrams/ab-home-3-hw3-1-16-line.svg|Unscaled decreasing ray with the original maximum labeled; the slope is unspecified]]
+
+Unscaled decreasing ray with the original maximum labeled; the slope is unspecified.
 
 **Original answer:** Absolute maximum at $\boxed{(-2,8/3)}$. The original function and endpoint instructions are missing.
 
 ## 20. Endpoint maximum
 
-![[../assets/diagrams/hw3-1-20-curve.jpg|Problem 20 increasing curve]]
+![[../assets/diagrams/ab-home-3-hw3-1-20-curve.svg|Schematic increasing concave-down curve ending at the written maximum (π/2, 1); no formula inferred]]
+
+Schematic increasing concave-down curve ending at the written maximum (π/2, 1); no formula inferred.
 
 **Original answer:** Absolute maximum at $\boxed{(\pi/2,1)}$.
 
 ## 24. Absolute-value shape
 
-![[../assets/diagrams/hw3-1-24-minimum.jpg|Problem 24 V-shaped graph]]
+![[../assets/diagrams/ab-home-3-hw3-1-24-minimum.svg|Unscaled V-shaped answer with the original minimum at (0, 0)]]
+
+Unscaled V-shaped answer with the original minimum at (0, 0).
 
 **Original answer:** Absolute minimum at $\boxed{(0,0)}$.
 
@@ -110,7 +126,9 @@ $$\boxed{\text{absolute maximum }(1,1),\quad\text{absolute minimum }(-1,-1/3)}.$
 
 ## 58. Critical numbers from a sketch
 
-![[../assets/diagrams/hw3-1-58-critical-sketch.jpg|Problem 58 graph with corners and turning points]]
+![[../assets/diagrams/ab-home-3-hw3-1-58-critical-sketch.svg|Unscaled reconstruction of the three corners and two turning points; approximate critical numbers remain in the written answer]]
+
+Unscaled reconstruction of the three corners and two turning points; approximate critical numbers remain in the written answer.
 
 **Original approximate answer:** $\boxed{x=-2.1,-1.3,-0.2,1.3,2.3}$. The underlying question and exact graph scale are missing.
 
@@ -118,7 +136,9 @@ $$\boxed{\text{absolute maximum }(1,1),\quad\text{absolute minimum }(-1,-1/3)}.$
 
 **Student work:** $g(x)=(x-5)^3+2$, so $g'(x)=3(x-5)^2$. Thus $x=5$ is a critical number. The derivative does not change sign there, so there is no local extremum.
 
-![[../assets/diagrams/hw3-1-68-derivative.jpg|Derivative graph remaining nonnegative]]
+![[../assets/diagrams/ab-home-3-hw3-1-68-derivative.svg|Exact graph of g′(x) = 3(x − 5)², nonnegative on both sides of its zero]]
+
+Exact graph of g′(x) = 3(x − 5)², nonnegative on both sides of its zero.
 
 **Original explanation:** “Local extrema exist when $g'(x)$ changes signs”; the accompanying sketch notes that $g'$ “doesn't ever change signs.” For this smooth function, the first derivative test confirms the stated conclusion.
 

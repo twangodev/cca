@@ -72,13 +72,19 @@ $$\lim_{x\to\infty}\cos^{-1}\left(\frac{1+x^2}{1+2x^2}\right)=\cos^{-1}(1/2)=\fr
 
 Related: [[HW6.4.md|logarithmic differentiation]], [[HW6.8.md|limits]].
 
-## Original sketches and visual work
+## Reference triangles
 
-These crops preserve the source diagrams and any visual annotations that accompany the transcribed work. The printable PDF remains linked above.
+These vector diagrams reproduce the reference triangles and side labels used above. The printable PDF remains linked above.
 
-![[../assets/diagrams/hw6-6-problem-8-reference-triangle.jpg|problem 8 reference triangle]]
+![[../assets/diagrams/ab-home-3-hw6-6-problem-8-reference-triangle.svg|Reference triangle with the source’s exact side lengths]]
 
-![[../assets/diagrams/hw6-6-problem-10-first-triangle.jpg|problem 10 first triangle]]
+Reference triangle with the source’s exact side lengths.
 
-![[../assets/diagrams/hw6-6-problem-10-second-triangle.jpg|problem 10 second triangle]]
+![[../assets/diagrams/ab-home-3-hw6-6-problem-10-first-triangle.svg|Reference triangle with the source’s exact side lengths]]
+
+Reference triangle with the source’s exact side lengths.
+
+![[../assets/diagrams/ab-home-3-hw6-6-problem-10-second-triangle.svg|Reference triangle with the source’s exact side lengths]]
+
+Reference triangle with the source’s exact side lengths.
 
