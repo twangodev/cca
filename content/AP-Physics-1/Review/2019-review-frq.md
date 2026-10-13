@@ -48,7 +48,9 @@ If the radius is $30\,\mathrm m$, this speed is $1.5708\,\mathrm{m/s}$; the sour
 
 **B.I. Original force diagram:**
 
-![ferris wheel force diagram](assets/2019-review-frq-ferris-wheel-force-diagram.jpg)
+![[AP-Physics-1/Review/assets/physics_2-2019-review-frq-ferris-wheel-force-diagram.svg]]
+
+*Redraw of the original normal-force and gravitational-force directions. Arrow lengths are schematic.*
 
 The normal force points up and gravity points down.
 
@@ -96,9 +98,13 @@ Attach the spring horizontally to a wall. Point the speed gun at the opposite en
 
 **D.I. Original data plot:**
 
-![spring length data](assets/2019-review-frq-spring-length-data.jpg)
+![[AP-Physics-1/Review/assets/physics_2-2019-review-frq-spring-length-data.svg]]
 
-It plots spring length in centimeters against hanging mass in grams for springs A and B. Both start near $25\,\mathrm{cm}$; A’s fitted line is steeper. The original plot remains the data record rather than inventing exact numerical values for its drawn points.
+*Schematic comparison only: both lines begin near 25 cm, and A rises more steeply than B. Original plotted measurements are not transcribed as exact values or refitted; consult the linked source graph for its data points.*
+
+[Original graph/diagram crop](assets/2019-review-frq-spring-length-data.jpg).
+
+It plots spring length in centimeters against hanging mass in grams for springs A and B. Both start near $25\,\mathrm{cm}$; A’s fitted line is steeper. The linked original plot remains the data record; the SVG reproduces the comparison schematically without inventing exact numerical measurements for its drawn points.
 
 **D.II. Original answer:** The period is the same in both cases because
 
@@ -126,13 +132,17 @@ The calculation assumes $\lambda=2L$, $L=0.3\,\mathrm m$, and $v=340\,\mathrm{m/
 
 **A.II. Original pressure graph at Z:**
 
-![pressure oscillation](assets/2019-review-frq-pressure-oscillation.jpg)
+![[AP-Physics-1/Review/assets/physics_2-2019-review-frq-pressure-oscillation.svg]]
+
+*Normalized sinusoidal redraw over two periods, starting at $P_0$ and rising. Amplitude is schematic; the source specifies no pressure amplitude.*
 
 Pressure oscillates sinusoidally about $P_0$ through two periods, starting at $P_0$ and initially increasing.
 
 **B. Original frequency spectrum:**
 
-![frequency spectrum](assets/2019-review-frq-frequency-spectrum.jpg)
+![[AP-Physics-1/Review/assets/physics_2-2019-review-frq-frequency-spectrum.svg]]
+
+*Qualitative redraw with three labeled peaks. Widths, heights and peak spacing are schematic, not measured spectral data or a claim about harmonic ratios.*
 
 Three peaks are labeled $f_0$, $f_1$, and $f_2$.
 

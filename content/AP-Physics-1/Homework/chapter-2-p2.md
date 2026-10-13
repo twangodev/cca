@@ -57,7 +57,9 @@ The package is initially $125\,\mathrm{m}$ above the ground. The source gives $v
 
 ## Question 17 — graph
 
-![[AP-Physics-1/Homework/assets/chapter-2-p2-question-17-position-time.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-2-p2-question-17-position-time.svg]]
+
+*Schematic redraw of the handwritten curve, preserving its unusual time-on-vertical-axis layout; curve coordinates are illustrative, not measured data.*
 
 The original sketch labels time (hours) vertically and miles horizontally. No additional written solution is present.
 
@@ -65,15 +67,21 @@ The original sketch labels time (hours) vertically and miles horizontally. No ad
 
 ### A
 
-![[AP-Physics-1/Homework/assets/chapter-2-p2-question-18a-graph.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-2-p2-question-18a-graph.svg]]
+
+*Qualitative redraw of the original numbered-axis sketch. The source gives no axis quantities or units; intermediate curve coordinates are layout controls, not numerical observations.*
 
 ### B
 
-![[AP-Physics-1/Homework/assets/chapter-2-p2-question-18b-graph.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-2-p2-question-18b-graph.svg]]
+
+*Qualitative redraw of the original numbered-axis sketch. The source gives no axis quantities or units; intermediate curve coordinates are layout controls, not numerical observations.*
 
 ### C
 
-![[AP-Physics-1/Homework/assets/chapter-2-p2-question-18c-graph.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-2-p2-question-18c-graph.svg]]
+
+*Qualitative redraw of the original numbered-axis sketch. The source gives no axis quantities or units; intermediate curve coordinates are layout controls, not numerical observations.*
 
 ## Question 19
 
@@ -100,6 +108,8 @@ The original sketch labels time (hours) vertically and miles horizontally. No ad
 
 ## Question 22 — cars
 
-![[AP-Physics-1/Homework/assets/chapter-2-p2-question-22-cars.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-2-p2-question-22-cars.svg]]
+
+*Schematic redraw: A and B have constant positive velocity (A higher); C starts later at zero and rises. Open endpoint marks and relative durations follow the sketch; no numerical velocity/time scale was supplied.*
 
 In the picture, blue represents car A, the yellowish color represents car B, and green represents car C.

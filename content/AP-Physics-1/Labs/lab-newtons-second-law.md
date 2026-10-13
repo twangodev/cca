@@ -59,7 +59,9 @@ Hanging mass: $0.05\,\mathrm{kg}$; force of gravity: $0.5\,\mathrm{N}$ in every 
 
 ### Part 1 — original interpretation
 
-![Figure 1: original acceleration versus force](assets/newtons-force-acceleration.jpg)
+![[AP-Physics-1/Labs/assets/physics_2-newtons-force-acceleration.svg]]
+
+*Regenerated from the exact measurements in Table 2. The light line reproduces the rounded fit equation printed in the original graph; no data were altered or newly fitted.*
 
 In Figure 1, as the force increases, the acceleration will also increase at a linear rate. Because it increases at a linear rate, acceleration is directly proportional to force. This makes sense because this is Newton's second law: the acceleration is directly proportional to the magnitude of the net force, in the same direction, and inversely proportional to mass.
 
@@ -70,7 +72,9 @@ The slope of the graph represents the mass of the object. The steeper the slope,
 
 ### Part 2 — original interpretation
 
-![Figure 2: original acceleration versus inverse mass](assets/newtons-inverse-mass-acceleration.jpg)
+![[AP-Physics-1/Labs/assets/physics_2-newtons-inverse-mass-acceleration.svg]]
+
+*Regenerated from the exact measurements in Table 3. The light line reproduces the rounded fit equation printed in the original graph; no data were altered or newly fitted.*
 
 In Figure 2, if mass increases, acceleration decreases. The total mass is inversely proportional to acceleration. Because Figure 2 shows mass inverse and the trend is proportional, the graph trend is inversely proportional. Newton's second law says acceleration is directly proportional to net force and inversely proportional to mass.
 

@@ -64,7 +64,11 @@
 
 **A. Original force diagram:**
 
-![dynamics force diagram](assets/mit-review-dynamics-force-diagram.jpg)
+![[AP-Physics-1/Review/assets/physics_2-mit-review-dynamics-force-diagram.svg]]
+
+*Redraw of the original force directions. The two additional downward-force labels remain uncertain and are shown as “?”; their original crop remains linked for inspection.*
+
+[Original graph/diagram crop](assets/mit-review-dynamics-force-diagram.jpg).
 
 Tension points up. Weight and two additional forces point down; the small additional-force labels are not fully legible in the diagram crop.
 
@@ -124,7 +128,9 @@ The stated value is consistent with using $g=10\,\mathrm{m/s^2}$ and $a=2\,\math
 
 **A. Original force diagram:**
 
-![energy force diagram](assets/mit-review-energy-force-diagram.jpg)
+![[AP-Physics-1/Review/assets/physics_2-mit-review-energy-force-diagram.svg]]
+
+*Redraw of the original gravitational-force arrow and diagonal normal-force arrow; no ramp angle or missing geometry is inferred.*
 
 The diagram has a downward gravitational force and a force directed up and to the right.
 

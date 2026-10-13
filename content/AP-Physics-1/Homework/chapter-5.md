@@ -29,14 +29,18 @@ $$
 
 Multiplying by $60\,\mathrm{s/min}$ gives approximately $10.9\,\mathrm{rev/min}$.
 
-![[AP-Physics-1/Homework/assets/chapter-5-ferris-wheel-weightlessness.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-5-ferris-wheel-weightlessness.svg]]
+
+*Redraw of the original top-of-wheel sketch, including its upward normal-force arrow. At the limiting weightless speed used above, $F_N=0$, so that arrow has zero magnitude; it depicts the force direction, not a nonzero force in that limit.*
 
 > [!tip] Unit correction
 > The original labels $T$ as “rounds/T.” A period is a duration: here approximately $5.49\,\mathrm{s}$.
 
 ## Question 3 — tube exit
 
-![[AP-Physics-1/Homework/assets/chapter-5-tube-exit.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-5-tube-exit.svg]]
+
+*Vector redraw of the curved tube and the original straight tangent exit path (top view).*
 
 The original drawing shows a straight tangent after the ball exits the curved horizontal tube.
 
@@ -50,7 +54,9 @@ $$
 
 ## Question 5 — lowest point of a vertical circle
 
-![[AP-Physics-1/Homework/assets/chapter-5-bottom-circle-tension.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-5-bottom-circle-tension.svg]]
+
+*Schematic redraw of the original: tension is toward the center, weight downward. Arrow lengths are schematic rather than measured forces.*
 
 At the lowest point, tension must exceed weight because the net force points toward the center:
 
@@ -71,7 +77,9 @@ Original result: $14.71\,\mathrm{m/s^2}$.
 
 ## Question 7 — friction supplies centripetal force
 
-![[AP-Physics-1/Homework/assets/chapter-5-friction-circular-motion.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-5-friction-circular-motion.svg]]
+
+*Force-direction redraw: normal force upward, weight downward, static friction horizontally toward the center.*
 
 Original derivation:
 
@@ -107,11 +115,13 @@ $$
 
 ### A
 
-![[AP-Physics-1/Homework/assets/chapter-5-elevator-forces.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-5-elevator-forces.svg]]
+
+*Schematic force directions; magnitudes depend on the acceleration, as recorded in the four-case table below.*
 
 ### B — four cases
 
-![[AP-Physics-1/Homework/assets/chapter-5-elevator-cases.png]]
+The four cases below transcribe the source panel’s force comparisons; $F_N$ points upward and $mg$ downward in each case.
 
 | Elevator motion | Original force comparison |
 | --- | --- |
@@ -132,12 +142,14 @@ The gravitational force is four times as large for unchanged masses and half the
 
 ## Question 11 — field sketch
 
-![[AP-Physics-1/Homework/assets/chapter-5-gravitational-field.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-5-gravitational-field.svg]]
 
-The original drawing is preserved, including its outer bottom-row arrows pointing outward.
+*Faithful redraw of the original inward gravitational-field arrows. Positions and arrow lengths are schematic, not measured field strengths.*
 
-> [!tip] Diagram correction
-> A gravitational field around an isolated spherical mass points **toward** the mass everywhere outside it. The outward arrows on the bottom row are inconsistent with gravity. See [OpenStax, Newton's universal law of gravitation](https://openstax.org/books/college-physics/pages/6-5-newtons-universal-law-of-gravitation).
+Every arrow in the original, including the bottom-row arrows, points toward the central mass.
+
+> [!note] Field direction
+> A gravitational field around an isolated spherical mass points **toward** the mass everywhere outside it. The original drawing follows this rule, including its bottom row. See [OpenStax, Newton's universal law of gravitation](https://openstax.org/books/college-physics/pages/6-5-newtons-universal-law-of-gravitation).
 
 ## Question 12 — Kepler's second law
 

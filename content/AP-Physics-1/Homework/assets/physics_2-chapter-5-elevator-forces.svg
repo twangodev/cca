@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="446.4pt" height="309.6pt" viewBox="0 0 446.4 309.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 309.6 
+L 446.4 309.6 
+L 446.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 178.012254 176.569611 
+Q 178.012254 125.84878 178.012254 77.364017 
+" clip-path="url(#p82046130fb)" style="fill: none; stroke: #1f2937; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 174.612254 84.164017 
+L 178.012254 77.364017 
+L 181.412254 84.164017 
+z
+" clip-path="url(#p82046130fb)" style="fill: #1f2937; stroke: #1f2937; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 178.012254 180.566012 
+Q 178.012254 231.286843 178.012254 279.771606 
+" clip-path="url(#p82046130fb)" style="fill: none; stroke: #1f2937; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 181.412254 272.971606 
+L 178.012254 279.771606 
+L 174.612254 272.971606 
+z
+" clip-path="url(#p82046130fb)" style="fill: #1f2937; stroke: #1f2937; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <defs>
+     <path id="me45db19bc9" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #000000"/>
+    </defs>
+    <g clip-path="url(#p82046130fb)">
+     <use xlink:href="#me45db19bc9" x="178.012254" y="178.567812" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <!-- $F_N$ -->
+    <g transform="translate(184.037286 76.246924)">
+     <text>
+      <tspan x="0" y="-0.25" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">F</tspan>
+      <tspan x="6.902344" y="1.549994" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'">N</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- $mg$ -->
+    <g transform="translate(184.037286 287.123074)">
+     <text>
+      <tspan x="0" y="-0.28125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">m</tspan>
+      <tspan x="11.689453" y="-0.28125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">g</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="223.2" y="13.94199" transform="rotate(-0 223.2 13.94199)">Elevator force directions</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p82046130fb">
+   <rect x="95.168052" y="27.94199" width="256.063897" height="278.65777"/>
+  </clipPath>
+ </defs>
+</svg>

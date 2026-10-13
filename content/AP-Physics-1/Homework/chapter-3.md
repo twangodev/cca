@@ -16,11 +16,15 @@ Original answer: the maximum magnitude is $7.5\,\mathrm{km}$ and the minimum is 
 
 ### $A+B$
 
-![[AP-Physics-1/Homework/assets/chapter-3-vector-addition.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-3-vector-addition.svg]]
+
+*Vector construction redrawn from the original line segments; A, B, C and green construction segments retain their original placement. No component values or new arrow directions are inferred.*
 
 ### $A-B$
 
-![[AP-Physics-1/Homework/assets/chapter-3-vector-subtraction.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-3-vector-subtraction.svg]]
+
+*Vector construction redrawn from the original line segments; A, B, C and green construction segments retain their original placement. No component values or new arrow directions are inferred.*
 
 ## Question 3
 
@@ -156,21 +160,29 @@ The vertical axis represents velocity and the horizontal axis represents time. T
 
 Horizontal velocity:
 
-![[AP-Physics-1/Homework/assets/chapter-3-rock-a-horizontal-velocity.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-3-rock-a-horizontal-velocity.svg]]
+
+*Qualitative velocity–time redraw; no numeric scale supplied. For vertical velocity, downward is positive, as stated in the submission.*
 
 Vertical velocity:
 
-![[AP-Physics-1/Homework/assets/chapter-3-rock-a-vertical-velocity.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-3-rock-a-vertical-velocity.svg]]
+
+*Qualitative velocity–time redraw; no numeric scale supplied. For vertical velocity, downward is positive, as stated in the submission.*
 
 ### Rock B
 
 Horizontal velocity:
 
-![[AP-Physics-1/Homework/assets/chapter-3-rock-b-horizontal-velocity.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-3-rock-b-horizontal-velocity.svg]]
+
+*Qualitative velocity–time redraw; no numeric scale supplied. For vertical velocity, downward is positive, as stated in the submission.*
 
 Vertical velocity:
 
-![[AP-Physics-1/Homework/assets/chapter-3-rock-b-vertical-velocity.jpg]]
+![[AP-Physics-1/Homework/assets/physics_2-chapter-3-rock-b-vertical-velocity.svg]]
+
+*Qualitative velocity–time redraw; no numeric scale supplied. For vertical velocity, downward is positive, as stated in the submission.*
 
 ## Question 15 — projectile at $34.5^\circ$
 
