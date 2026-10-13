@@ -13,7 +13,9 @@
 - Asymptotes: $y=\tfrac12x+\tfrac12$ and $y=-\tfrac12x-\tfrac12$.
 
 **b. Sketch:**
-![[assets/ws-shifted-conics-q23-hyperbola.jpg]]
+![[assets/precalc_1-shifted-hyperbola.svg|shifted hyperbola]]
+
+Regenerated from the stated center, vertices, foci, and asymptotes. Filled dots mark vertices; crosses mark foci. These features give $y^2-(x+1)^2/4=1$.
 
 ## 29
 

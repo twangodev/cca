@@ -23,7 +23,9 @@ $$A=(0,-1),\quad B=\left(\frac\pi4,-1-\frac{\sqrt2}{2}\right),\quad C=\left(\fra
 > [!warning] Coordinate-order correction
 > These pairs are written in $(\theta,r)$ order. In the usual polar order $(r,\theta)$, they are
 > $A=(-1,0)$, $B=(-1-\sqrt2/2,\pi/4)$, $C=(-2,\pi/2)$, and $D=(-1-\sqrt2/2,3\pi/4)$. Negative radii are allowed.
-![[assets/ws-polar-practice-2-q5-labeled-points.jpg]]
+![[assets/precalc_1-polar-labeled-points.svg|polar labeled points]]
+
+Regenerated from $r=-1-\sin\theta$, with A–D placed using the table’s negative radii and the usual $(r,\theta)$ convention.
 
 ## 6. Circle with given center and radius
 
@@ -54,7 +56,12 @@ $$\boxed{27=r^2+6r\cos\left(\theta-\frac{5\pi}{4}\right)}.$$
 | $5\pi/6$ | $3/2$ |
 | $\pi$ | $3$ |
 
-![[assets/ws-polar-practice-2-q7-rose.jpg]]
+![[assets/precalc_1-polar-four-petal-rose.svg|polar four petal rose]]
+
+Regenerated from the stated equation: four petals with tips at $(\pm3,0)$ and $(0,\pm3)$.
+
+> [!correction] Petal length
+> The original sketch appears to place its tips on the rings labeled 2. The equation and table give maximum radius 3; the regenerated graph uses that value.
 
 ## Original work
 

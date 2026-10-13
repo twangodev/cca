@@ -13,7 +13,9 @@
 | $\pi/3$ | $4\sqrt3/3$ |
 | $\pi/2$ | $2$ |
 
-![[assets/ws-polar-graphs-1-q1-horizontal-line.jpg]]
+![[assets/precalc_1-polar-horizontal-line.svg|polar horizontal line]]
+
+Regenerated in Cartesian coordinates: $r\sin\theta=y$, so the graph is the horizontal line $y=2$.
 
 ## 2. $r=-4\sin\theta$
 
@@ -29,7 +31,9 @@ The rewritten table on the right is the final work; the earlier table is crossed
 | $5\pi/6$ | $-2$ |
 | $\pi$ | $0$ |
 
-![[assets/ws-polar-graphs-1-q2-circle.jpg]]
+![[assets/precalc_1-polar-circle.svg|polar circle]]
+
+Regenerated from the polar equation: a circle centered at $(0,-2)$ with radius 2.
 
 ## 3. $r=1-4\sin\theta$
 
@@ -52,7 +56,9 @@ The rewritten table on the right is the final work; the earlier table is crossed
 | $11\pi/6$ | $3$ |
 | $2\pi$ | $1$ |
 
-![[assets/ws-polar-graphs-1-q3-limacon.jpg]]
+![[assets/precalc_1-polar-limacon.svg|polar limacon]]
+
+Regenerated from the written equation and exact value table; negative radii produce the smaller inner loop below the pole.
 
 ## Original work
 

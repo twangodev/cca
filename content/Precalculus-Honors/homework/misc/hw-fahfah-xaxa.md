@@ -44,7 +44,9 @@ $$
 
 Boxed tangent line: $y-1=-8(x+1)$.
 
-![[assets/hw-fahfah-xaxa-q12-tangent.jpg|Student's parabola and tangent sketch for question 12]]
+![[assets/precalc_1-parabola-tangent.svg|parabola tangent]]
+
+Regenerated from the written function and tangent equation, with the point of tangency $(-1,1)$ marked.
 
 ## 16. $f(x)=1/x^2$, $a=-1$
 
@@ -62,7 +64,9 @@ Boxed tangent line: $y-1=2(x+1)$.
 > [!note] Intermediate notation correction
 > The source briefly adds an extra square to $(h^2-2h+1)$ and drops the square on $(h-1)$ in later lines. The displayed chain above corrects those slips; the source's final derivative and tangent line are correct.
 
-![[assets/hw-fahfah-xaxa-q16-tangent.jpg|Student's reciprocal-square graph and tangent sketch for question 16]]
+![[assets/precalc_1-reciprocal-square-tangent.svg|reciprocal square tangent]]
+
+Regenerated from the written function and tangent equation, with the point of tangency $(-1,1)$ marked.
 
 ## 20. $f(x)=2-3x+x^2$, $a=-1$
 
