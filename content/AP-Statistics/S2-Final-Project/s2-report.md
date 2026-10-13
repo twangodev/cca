@@ -76,51 +76,59 @@ By incorporating this audio file, the study aimed to introduce a controlled and 
 
 ### 4.1 Data Distribution And Statistics
 
+The figures below redraw the historical CODAP distributions as vectors. Numeric CSV columns reproduce the plotted age, estimated-error, first-error, total-time, and error-count distributions and their rounded statistics. Gender, first-error time, and the combined error-number distribution have the specific count limitations noted below; this is a reconstruction of the report, not a new analysis of a repaired dataset.
+
 #### 4.1.1 Age Distribution
 
-![[assets/s2-report-4-1-1-age-distribution-1.jpg|4 1 1 age distribution]]
+![[assets/statistics-s2-age-distribution.svg|Reconstructed age distribution: 59 observations]]
 
 As shown in the dot plot by CODAP, the age is right skew, with most of the ages in the sample between 14-21 years old. There is one outlier who is 65 years old. The data from the random sample had a median of 21 years old, a mean of 26.47 years old, and a moderate standard deviation of 12.71 years.
 
 #### 4.1.2 Gender Distribution
 
-![[assets/s2-report-4-1-2-gender-distribution-1.jpg|4 1 2 gender distribution]]
+![[assets/statistics-s2-gender-distribution.svg|Reported gender frequencies: 28 female and 30 male]]
+
+*The original chart reports 58 gender values. The archived CSV contains those 28 female and 30 male values (including one male entry with a leading space), plus one participant with a blank gender field.*
 
 As shown in the chart by CODAP, there are 28 females and 30 males in our study. Females comprise of 48% of the sample, while males comprise of 52% of the sample.
 
 #### 4.1.3 Estimated Error Distribution
 
-![[assets/s2-report-4-1-3-estimated-error-distribution-1.jpg|4 1 3 estimated error distribution]]
+![[assets/statistics-s2-estimated-error-distribution.svg|Reconstructed estimated first-error distribution: 59 observations]]
 
 As shown in the dot plot by CODAP, the estimated number participants believed the first error would occur is unimodal with a large spread. The data from the sample has a median of 36, a mean of 36.64, and a large standard deviation of 20.47.
 
 #### 4.1.4 First Error Distribution
 
-![[assets/s2-report-4-1-4-first-error-distribution-1.jpg|4 1 4 first error distribution]]
+![[assets/statistics-s2-first-error-distribution.svg|Reconstructed first-error distribution: 49 numeric observations]]
 
 As shown in the dot plot by CODAP, the first error is right skew, with most errors occurring below 50. There are 3 outliers, 88, 89 and 89. The data from the sample has a median of 28, a mean of 35.5, and a large standard deviation of 23.1. It's also notable that there were 4 instances where the first error was at 13.
 
 #### 4.1.5 First Error Time (seconds) Distribution
 
-![[assets/s2-report-4-1-5-first-error-time-seconds-distribution-1.jpg|4 1 5 first error time seconds distribution]]
+![[assets/statistics-s2-first-error-time-distribution.svg|Reconstructed first-error-time distribution: 57 numeric observations]]
+
+*There are 57 numeric times in the archived CSV; they reproduce the visible dot stacks and reported rounded statistics. The original CODAP screenshot labels 58 cases. The extra case is not assigned an invented numeric time.*
 
 As shown in the dot plot by CODAP, the first error time is right skew, with most of the errors occurring before 40 seconds. There are two outliers at 73 seconds (1 minute 13 seconds). Additionally, the data from the sample has a median of 26 seconds, a mean of 29.75 seconds, and a large standard deviation of 17.02 seconds.
 
 #### 4.1.6 Total Time (seconds) Distribution
 
-![[assets/s2-report-4-1-6-total-time-seconds-distribution-1.jpg|4 1 6 total time seconds distribution]]
+![[assets/statistics-s2-total-time-distribution.svg|Reconstructed total counting-time distribution: 59 observations]]
 
 As shown in the dot plot by CODAP, the total time is slightly right skewed, with most of the data between 60 seconds (1 minute) and 93 seconds (1 minute 33 seconds). There are no outliers. Additionally, the data from this sample has a median of 80 seconds (1 minute 20 seconds), a mean of 82.1 seconds (1 minute 22 seconds), and a moderate standard deviation of 20.6 seconds.
 
 #### 4.1.7 Error Count Distribution
 
-![[assets/s2-report-4-1-7-error-count-distribution-1.jpg|4 1 7 error count distribution]]
+![[assets/statistics-s2-error-count-distribution.svg|Reconstructed error-count distribution: 58 numeric observations]]
 
 As shown in the dot plot by CODAP, the error count is slightly right skew, with the greatest number of errors being 3. There are no outliers. Additionally, the data from this sample has a median of 3 errors, a mean of 3.069 errors, and a moderate standard deviation of 1.756 errors.
 
 #### 4.1.8 Error Distribution
 
-![[assets/s2-report-4-1-8-error-distribution-1.jpg|4 1 8 error distribution]]
+![[assets/statistics-s2-error-number-distribution.svg|Reconstructed historical distribution of 169 counting errors]]
+
+*The original figure plots 169 error occurrences, with three at the counting number 17. These historical frequencies reproduce the reported median 56, mean 53.7, and sample standard deviation 25.4. The CSV instead lists 170 occurrences, including a fourth 17; that additional occurrence is not silently added to this historical chart. Each dot is an error occurrence, so participants may contribute multiple dots.*
 
 As shown in the dot plot by CODAP, the errors are almost everywhere, but some could argue that it is slightly bimodal. There are no outliers. Additionally, the data from this sample has a median of 56, mean of 53.7, and large standard deviation of 25.4.
 
@@ -128,19 +136,46 @@ As shown in the dot plot by CODAP, the errors are almost everywhere, but some co
 
 #### 4.2.1 Error Count vs. Age
 
-![[assets/s2-report-4-2-1-error-count-vs-age-1.jpg|4 2 1 error count vs age]]
+![[assets/statistics-s2-age-versus-error-count.svg|Age versus error count: reconstructed scatterplot and positive-intercept trend line]]
+
+Let $c$ be error count and $A$ be age in years. The original chart prints
+
+$$
+A=0.016c-26.5,\qquad r^2=0,
+$$
+
+but draws its line near positive 26.5 years.
+
+> [!warning] Review correction
+> The negative intercept in the chart annotation conflicts with the line actually drawn. The 58 archived numeric age/count pairs reproduce the visible scatterplot and give a least-squares intercept of approximately **+26.4845**, a slope of approximately **0.016287**, and $r^2\approx0.00000498$. The vector redraw therefore preserves the positive drawn line, $A=0.016c+26.5$, and labels the sign correction. The original printed equation and rounded $r^2$ are preserved above; overlapping points remain at their exact coordinates.
 
 The regression line exhibits a negligible slope, and with an R-squared value of zero, it indicates that none of the data can be explained by the linear regression model. Consequently, it appears that there is no discernible relationship between age and the error count
 
 #### 4.2.2 Error Count vs. First Error
 
-![[assets/s2-report-4-2-2-error-count-vs-first-error-1.jpg|4 2 2 error count vs first error]]
+![[assets/statistics-s2-first-error-reported-fit.svg|Historical reported first-error trend line; scatter data not inferred]]
+
+The original chart reports the following line, where $F$ is the first counting number with an error:
+
+$$
+F=-1.5c+37.5,\qquad r^2=0.015.
+$$
+
+*This redraw shows only the reported trend line. Its historical scatterplot does not reproduce the available complete CSV pairs, and includes points at zero despite the missing first-error observations. No zero values or other missing pairings are inferred here. [[assets/s2-report-4-2-2-error-count-vs-first-error-1.jpg|Original scatterplot with reported fit]] retains those historical points.*
 
 The regression line exhibits a negative slope, and which an R-squared value of 0.015, it indicates that only 1.5 percent of the data can be explained by the linear regression model. Consequently, it appears that there is no discernible relationship between first error and the mess up count.
 
 #### 4.2.3 Error Count vs. First Error Time
 
-![[assets/s2-report-4-2-3-error-count-vs-first-error-time-1.jpg|4 2 3 error count vs first error time]]
+![[assets/statistics-s2-first-error-time-reported-fit.svg|Historical reported first-error-time trend line; scatter data not inferred]]
+
+The original chart reports the following line, where $T$ is the time to first error in seconds:
+
+$$
+T=-1.9c+35,\qquad r^2=0.04.
+$$
+
+*This redraw shows only the reported trend line. The original scatterplot includes zero times and its reported fit is not reproduced by the available complete CSV pairs. Missing times are not converted to zero or assigned to participants. [[assets/s2-report-4-2-3-error-count-vs-first-error-time-1.jpg|Original scatterplot with reported fit]] remains linked for the historical points.*
 
 The regression line exhibits a negative slope, and which an R-squared value of 0.04, it indicates that only 4 percent of the data can be explained by the linear regression model. Consequently, it appears that there is no discernible relationship between First Error Time and mess up count
 
@@ -150,9 +185,11 @@ The regression line exhibits a negative slope, and which an R-squared value of 0
 
 ##### 4.3.1.1 Hypothesis
 
-H0: The difference between the mean of estimated error and mean of first error is zero
+Let $d$ be estimated error minus first error for the same participant. The report's hypotheses are:
 
-Ha: The difference between the mean of estimated error and mean of first error is not zero
+$$
+H_0:\mu_d=0,\qquad H_a:\mu_d\ne0.
+$$
 
 ##### 4.3.1.2 Conditions
 
@@ -184,9 +221,9 @@ A chi-squared independence test for gender and error count allows us to assess w
 
 ##### 4.4.1.1 Hypothesis
 
-H0: Gender and error count are independent
+**$H_0$:** Gender and error count are independent.
 
-HA: Gender and error count are dependent
+**$H_a$:** Gender and error count are dependent.
 
 ##### 4.4.1.2 Conditions
 
