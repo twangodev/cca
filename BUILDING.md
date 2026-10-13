@@ -26,7 +26,7 @@ and are disposable. Edit source content directly; no CCA preparation scripts are
 required. The former SvelteKit app and deployment workflow have been removed.
 Production authentication and deployment remain a later step.
 
-Unconverted original PDFs and handwritten pages remain available during review.
+Original PDFs and handwritten scans remain linked for printing and provenance.
 Reviewed documents become Markdown and linked figure crops; their original files
 remain recoverable in Git history and the legacy archive. Useful print artifacts
 and functional datasets are retained and labeled. The three CSVs
@@ -39,6 +39,7 @@ subject hubs. Read handwriting directly when OCR mixes columns or invents text.
 The existing Wisconsin Python environment supplies MinerU; extraction tools are
 not CCA publishing dependencies. See `AGENTS.md` for routing and filing rules.
 
-Vega-Lite specifications and Kotlin examples remain as source code pending shared
+Vega-Lite specifications remain available as source, with static diagrams for the
+Economics assignments. Kotlin examples remain source code pending shared
 interactive-rendering support. Local PDF range requests currently return the
 complete file. External Desmos embeds remain intact.
