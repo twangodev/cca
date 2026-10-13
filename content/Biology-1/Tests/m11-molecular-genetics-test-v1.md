@@ -6,7 +6,7 @@
 
     ![[assets/biology-dna-replication-fork.svg|DNA replication fork shown as an unwound strand schematic]]
 
-    Flat vector reconstruction of the source helix: visible base letters, paired/unpaired positions, template colors, new-strand segments, and synthesis-arrow directions are retained. The source supplies no 5′/3′ termini, so none are added; this is not a newly solved leading-strand label. [[assets/dna-replication.png|Original diagram]].
+    Flat reconstruction of the source helix: base pairs are unfolded with their physical strands through the helix crossings. Cyan/teal shows the original DNA; green shows newly synthesized segments. Visible bases, paired/unpaired positions, and synthesis-arrow directions are retained, including the final parent T/A pair at the fork. The source supplies no 5′/3′ termini, so none are added; this is not a newly solved leading-strand label. [[assets/dna-replication.png|Original diagram]].
 
     1. **Draw** an "X" on the diagram above to Indicate where the "replication fork" is. **Label** the leading strand. [1 pt]
 
