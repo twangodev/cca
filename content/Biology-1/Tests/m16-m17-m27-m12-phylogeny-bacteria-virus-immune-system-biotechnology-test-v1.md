@@ -141,7 +141,9 @@
 
     Based on the information in the table, which of the following cladograms best represents the evolutionary relationships among the species?
 
-    ![cladogram.png](assets/cladogram-1.png)
+    ![[assets/biology-animal-cladogram-choices.svg|Animal cladogram choices A–D]]
+
+    Vector reconstruction preserving all four source topologies, taxa, and choice labels. Blue circles/crosses reproduce the original recorded marks. Branch lengths are schematic and do not encode time or measured divergence. [[assets/cladogram-1.png|Original diagram]].
 
 20. Many plants sense and respond to light with the help of the phytochrome A protein. The phytochrome A protein is encoded by the Phy gene.
 
@@ -157,7 +159,9 @@
 
     Table 1. Percentage of identical nucleotides in PhyA coding sequences for five species:
 
-    ![cladogram.png](assets/cladogram-2.png)
+    ![[assets/biology-plant-cladogram-choices.svg|Plant cladogram choices A–D]]
+
+    Vector reconstruction preserving all four source topologies, taxa, and choice labels. The diagonal trees are laid out with right-angle branches for readability; blue marks preserve the original selection/rejections. Branch lengths are schematic. [[assets/cladogram-2.png|Original diagram]].
 
 ## Review and corrections
 

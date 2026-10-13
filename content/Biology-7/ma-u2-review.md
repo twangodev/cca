@@ -94,7 +94,9 @@ The original uses **bold** for answers. Its yellow highlighting means “going t
 
 16. The diagram shows a cell during the anaphase stage of mitosis.
 
-    ![[assets/mitosis-anaphase.jpg|Source diagram of chromosomes separating during mitotic anaphase]]
+    ![[assets/biology-mitotic-anaphase-single-chromatids.svg|Mitotic anaphase with separated single chromatids]]
+
+    Vector redrawing preserving the source spindle poles, spindle fibers, and six separated single-chromatid strokes toward each pole (three of each color). This remains the mitosis figure used for comparison, without replacing the question with a meiosis diagram. [[assets/mitosis-anaphase.jpg|Original diagram]].
 
     How would this diagram be different if it showed anaphase I of meiosis instead of anaphase of mitosis?
 

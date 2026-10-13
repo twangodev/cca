@@ -4,7 +4,9 @@
 
 1. DNA replication is a process where each strand of a parent DNA molecule serves as a template for a complementary strand in a daughter molecule. The result is two identical DNA molecules. (6 points total)
 
-    ![dna-replication](assets/dna-replication.png)
+    ![[assets/biology-dna-replication-fork.svg|DNA replication fork shown as an unwound strand schematic]]
+
+    Flat vector reconstruction of the source helix: visible base letters, paired/unpaired positions, template colors, new-strand segments, and synthesis-arrow directions are retained. The source supplies no 5′/3′ termini, so none are added; this is not a newly solved leading-strand label. [[assets/dna-replication.png|Original diagram]].
 
     1. **Draw** an "X" on the diagram above to Indicate where the "replication fork" is. **Label** the leading strand. [1 pt]
 
@@ -61,7 +63,9 @@
 
 For the next two questions, use the following diagram:
 
-![diagram](assets/diagram.png)
+![[assets/biology-dna-structure-lettered.svg|DNA structural schematic with letter and question-number labels]]
+
+Vector reconstruction of the source abstract sugar/phosphate and base-ring outlines, retaining A–J, dashed inter-base connections, and the #27/#29 leader targets. It preserves the source abstraction rather than supplying missing atom identities. [[assets/diagram.png|Original diagram]].
 
 1. Which structure is #29 pointing to?
 

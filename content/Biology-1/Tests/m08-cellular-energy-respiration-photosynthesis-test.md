@@ -20,7 +20,9 @@
 
 3. Look at the figure below. All the following are parts of an ADP molecule except
 
-    ![adp](assets/adp.png)
+    ![[assets/biology-molecule-groups.svg|Molecule schematic with lettered groups A–D]]
+
+    Vector redrawing of the source molecule, retaining its three phosphate groups and the original A–D brackets. [[assets/adp.png|Original diagram]].
 
     1. Structure A
     2. Structure B
@@ -30,7 +32,9 @@
 
 4. What process do the arrows for oxygen going in and water coming out represent in the diagram of the mitochondria?
 
-    ![mitochondria](assets/mitochondria-1.png)
+    ![[assets/biology-mitochondrion-exchange.svg|Mitochondrion showing input and output arrows]]
+
+    Vector schematic preserving the source arrows for oxygen and glucose entering and water, carbon dioxide, and ATP leaving. [[assets/mitochondria-1.png|Original diagram]].
 
     1. **Electron Transport Chain**
     2. Fermentation
@@ -40,7 +44,9 @@
 
 5. Which structure in the mitochondria shown below is where H+ (protons) is transported to create a gradient for ATP synthesis?
 
-    ![mitochondria](assets/mitochondria-2.png)
+    ![[assets/biology-mitochondrion-lettered-compartments.svg|Mitochondrion with compartments labeled A–D]]
+
+    Vector redrawing of the source membrane/compartment diagram, with the original lettered leader targets retained. [[assets/mitochondria-2.png|Original diagram]].
 
     1. A
     2. B
@@ -49,7 +55,9 @@
 
 6. Imagine that the y-axis of each graph in the figure below represents the rate of photosynthesis and the x-axis represents the temperature from 0°C to 35°C. The optimal water temperature for aquatic plants for photosynthesis is between 25°C and 32°C. Which of the following graphs best represents the effect of water temperature on the rate of photosynthesis in aquatic plants?
 
-    ![graph](assets/graph.png)
+    ![[assets/biology-photosynthesis-qualitative-choices.svg|Four qualitative photosynthesis graph choices A–D]]
+
+    Qualitative vector reconstructions of the four source curve shapes. These are schematic choices, not measured temperature data or fitted functions; axis meanings are supplied by the question. [[assets/graph.png|Original diagram]].
 
     1. A
     2. B
@@ -71,7 +79,9 @@
 
 8. Where in the chloroplast are NADPH and ATP used to begin to modify $CO_2$ into G3P?
 
-    ![chloroplast](assets/chloroplast.png)
+    ![[assets/biology-chloroplast-lettered-structures.svg|Chloroplast with lettered structures A–E]]
+
+    Vector schematic preserving the source envelope pointers, stroma pointer, single thylakoid, connected stack, and lettered brackets. [[assets/chloroplast.png|Original diagram]].
 
     1. A
     2. B
@@ -153,7 +163,9 @@
 
 The picture below shows a self-sustaining chamber where it is a CLOSED SYSTEM (no exchange of matter outside the chamber).
 
-![terrarium](assets/terrarium.png)
+![[assets/biology-terrarium-layers.svg|Terrarium schematic with labeled substrate layers]]
+
+Vector reconstruction retaining the source charcoal, Peatlite mix, and gravel layers. Foliage is illustrative; no plant species or specimen counts are inferred. [[assets/terrarium.png|Original diagram]].
 
 In the closed chamber, you have plants, some mini snails, and water (in the gravel layer). You purchased three of these closed chambers and decided to do an extensive experiment on them.
 

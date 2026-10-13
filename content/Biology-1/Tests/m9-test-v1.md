@@ -68,7 +68,9 @@
 
     For Questions 9-12, refer to the image and answer choices below.
 
-    ![meiosis.png](assets/meiosis-1.png)
+    ![[assets/biology-meiosis-stage-panels.svg|Meiosis diagram panels A–M]]
+
+    Vector reconstruction preserving all source panel letters, cell counts, chromosome shading/forms, spindle presence, nuclear envelopes, and cleavage features. Panel A retains duplicated chromosomes and panel C separating single chromatids; F retains off-equator clusters distinct from H. The uncertain stage assignment for K remains flagged in the review below. [[assets/meiosis-1.png|Original diagram]].
 
     - Prophase I
     - Metaphase I
@@ -102,7 +104,9 @@
 15. During which phase does the cytoplasm of the cell completely separate? **Cytokinesis**
 16. Select the phase the diagram below depict.
 
-    ![metaphase.png](assets/metaphase.png)
+    ![[assets/biology-metaphase-homologous-pairs.svg|Two homologous chromosome pairs aligned at the equator]]
+
+    Vector redrawing preserving the two source homologous pairs, four duplicated chromosomes, centromeres, opposite spindle poles, and contrasting colors. The existing correction identifying metaphase I is retained below. [[assets/metaphase.png|Original diagram]].
 
     **Metaphase**
 

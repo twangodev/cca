@@ -314,7 +314,9 @@
 
 2. The pedigree below tracks the presence of attached earlobes through a family's generation. Having attached earlobes is an autosomal recessive trait.
 
-    ![inheritance-1.jpg](assets/inheritance-1.jpg)
+    ![[assets/biology-pedigree-attached-earlobes.svg|Attached-earlobe pedigree, generations I–III]]
+
+    Vector redrawing preserving every source person, parent–child relationship, sex symbol, trait shading, and generation/individual number. [[assets/inheritance-1.jpg|Original diagram]].
 
     If individuals 1-1 and 1-2 had a fourth child, what is the chance that the child would not have attached earlobes?
 
@@ -382,7 +384,9 @@
 
 10. The pedigree below tracks Duchenne Muscular Dystrophy (DMD) through several generations. DMD is a X-linked recessive trait.
 
-    ![inheritance-2.jpg](assets/inheritance-2.png)
+    ![[assets/biology-pedigree-dmd.svg|DMD pedigree, generations I–III]]
+
+    Vector redrawing preserving every source person, parent–child relationship, sex symbol, trait shading, and generation/individual number. Unshaded symbols are not relabeled as carriers. [[assets/inheritance-2.png|Original diagram]].
 
     If individual II-3 has a son with a carrier woman, what is the percent chance that he will have DMD?
 
@@ -399,11 +403,15 @@ For the following two questions, match the pedigrees with the correct type of in
 - Dominant
 - Recessive
 
-1. ![inheritance-3.png](assets/inheritance-3.png)
+1. ![[assets/biology-pedigree-matching-one.svg|Inheritance-matching pedigree with individuals 1–19]]
+
+    Vector redrawing preserving all 19 individuals, their relationships, sex symbols, shading, and numbering. [[assets/inheritance-3.png|Original diagram]].
 
     Recessive
 
-2.  ![inheritance-4.png](assets/inheritance-4.png)
+2.  ![[assets/biology-pedigree-matching-two.svg|Second inheritance-matching pedigree]]
+
+    Vector redrawing preserving the source relationships, sex symbols, shading, and its partial numbering (1–7). Unnumbered individuals remain unnumbered. [[assets/inheritance-4.png|Original diagram]].
 
     Dominant
 

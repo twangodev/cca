@@ -49,7 +49,9 @@
 
 7. In the diagram below, structure E refers to, and male gametes are produced and found on structure _.
 
-    ![flower](assets/flower.png)
+    ![[assets/biology-flower-lettered-structures.svg|Flower anatomy with structures labeled A–J]]
+
+    Vector reconstruction of the source flower cross-section, retaining all lettered leader targets and the grouping brackets for the pistil and stamen. Colors distinguish structures without adding identification labels. [[assets/flower.png|Original diagram]].
 
     1. Stigma; D
     2. Style; H
