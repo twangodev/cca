@@ -48,7 +48,9 @@ The comparison assumes constant $g$ and the small-angle model. The differing mea
 
 ### b.i. Plot period squared versus length for the averaged control and four length cases; label quantities and units
 
-![Original period-squared graph](assets/pendulum-original-period-squared-points.jpg)
+![[AP-Physics-1/Labs/assets/physics-1-pendulum-points-reviewed.svg|pendulum points reviewed]]
+
+Recorded plot coordinates are redrawn in blue; the red cross separately marks the corrected squared control period. The source’s other plotted values were rounded.
 
 | Length (m) | Original plotted y | Reviewed $T^2$ (s²) |
 | --- | --- | --- |
@@ -63,7 +65,9 @@ The comparison assumes constant $g$ and the small-angle model. The differing mea
 
 ### b.ii. Draw a best-fit line and label its slope
 
-![Original best-fit graph](assets/pendulum-original-best-fit.jpg)
+![[AP-Physics-1/Labs/assets/physics-1-pendulum-fits-reviewed.svg|pendulum fits reviewed]]
+
+The dashed line reproduces the student’s stated equation. The solid line uses the five squared periods from the recorded timing data; the original and reviewed datasets are shown separately. No new measurements or error bars are introduced.
 
 Original line: $y=4.62078x-0.059672$.
 

@@ -23,7 +23,9 @@ The referenced figures are absent from the submission.
 
 ## Question 3 — angular velocity and acceleration graphs
 
-![[AP-Physics-1/Homework/assets/chapter-8-angular-velocity-acceleration.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-angular-velocity-acceleration-schematics.svg|angular velocity acceleration schematics]]
+
+Qualitative redraw of the two student sketches: constant positive angular velocity, a decrease, then a lower constant value; zero acceleration surrounding a negative pulse. The source uses different horizontal scales and supplies no transition times or magnitudes, so these are separate uncalibrated sketches.
 
 The first sketch is $\omega$ versus time; the second is $\alpha$ versus time.
 
@@ -195,7 +197,9 @@ $B=C>A>D$.
 
 ## Question 17 — right-hand-rule drawing
 
-![[AP-Physics-1/Homework/assets/chapter-8-right-hand-rule.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-right-hand-rule-student-diagrams.svg|right hand rule student diagrams]]
+
+Schematic redraw of the three original disk views, page-view rotation arrows, dashed axes, and axial arrows (a: right; b: down; c: upper right). The missing question supplies no additional direction labels.
 
 The three original rotation sketches and axial arrows are preserved.
 

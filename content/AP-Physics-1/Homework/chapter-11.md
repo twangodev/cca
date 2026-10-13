@@ -135,15 +135,19 @@ Around $6.2\,\mathrm m$.
 
 ## Question 10 — transverse and longitudinal sketches
 
-### Original transverse sketch
+### Transverse sketch — regenerated
 
-![[AP-Physics-1/Homework/assets/chapter-11-transverse-sine.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-transverse-sine.svg|transverse sine]]
+
+Regenerated from the stated $f(x)=\sin x$; the marked crest-to-crest separation is $2\pi$ in the graph’s coordinate units.
 
 Equation: $f(x)=\sin x$.
 
-### Original sketch labeled “Longitudinal”
+### Student sketch labeled “Longitudinal” — regenerated
 
-![[AP-Physics-1/Homework/assets/chapter-11-longitudinal-sketch.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-sin-tan-original.svg|sin tan original]]
+
+Regenerated from the student’s $\sin(\tan x)$ expression. The source’s “$\lambda$” bracket spans repeating intervals; dotted lines mark excluded points $x=\pi/2+k\pi$. Rapid oscillations near those points are sampled rather than assigned a value at the singularity. This preserves the original answer, not a corrected longitudinal-wave model.
 
 Equation: $\sin(\tan x)$.
 
@@ -154,7 +158,9 @@ Equation: $\sin(\tan x)$.
 
 Equation: $\sin x$.
 
-![[AP-Physics-1/Homework/assets/chapter-11-standing-wave-nodes.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-standing-wave-nodes.svg|standing wave nodes]]
+
+Regenerated sine profile with the original node (N) and antinode (A) markings.
 
 The source marks $N$ at zero crossings and $A$ at maxima/minima. These represent nodes and antinodes if the picture is a standing-wave amplitude profile, rather than an arbitrary traveling-wave snapshot.
 
@@ -162,13 +168,17 @@ The source marks $N$ at zero crossings and $A$ at maxima/minima. These represent
 
 ### First graph
 
-![[AP-Physics-1/Homework/assets/chapter-11-wave-superposition.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-wave-superposition-schematic.svg|wave superposition schematic]]
 
-The original colored wave curves and marked points are preserved.
+Schematic redraw of the original in-phase curves and quarter-cycle markers. Their visible amplitudes have a 1:2:3 ratio, so the green curve is the sum of the red and blue curves. No wavelength or physical units are supplied.
+
+The visible relationships between the original colored curves and marked points are preserved in the schematic.
 
 ### Second graph
 
-![[AP-Physics-1/Homework/assets/chapter-11-sine-cosine-superposition.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-sine-cosine-superposition.svg|sine cosine superposition]]
+
+Regenerated directly from the three stated functions; colors match the student’s graph.
 
 - Green: $\sin x+\cos x$, the result.
 - Red: $\sin x$.

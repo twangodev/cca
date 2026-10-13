@@ -159,12 +159,16 @@ $$
 
 ## Question 14 — vector drawing
 
-![[AP-Physics-1/Homework/assets/chapter-7-question-14-vector-diagram.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-momentum-vector-diagram.svg|momentum vector diagram]]
+
+Vector redraw of the arrows and component construction on the source grid. Arrow endpoints are shown at the visible grid locations; the missing prompt does not identify the vectors’ physical quantities.
 
 No written solution accompanies the drawing.
 
 ## Question 15 — graph
 
-![[AP-Physics-1/Homework/assets/chapter-7-question-15-graph.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-momentum-step-sketch.svg|momentum step sketch]]
 
-No written solution or axis labels accompany the graph.
+Schematic redraw of the unlabeled student sketch: a positive plateau, a negative plateau, then zero. Heights are approximately +25 and −12 on the visible grid; horizontal transition locations are approximate visual positions, not recovered problem data.
+
+No written solution or physical axis labels accompany the source graph.

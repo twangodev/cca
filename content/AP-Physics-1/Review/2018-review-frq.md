@@ -9,7 +9,9 @@
 
 **A. Original force diagram:**
 
-![spacecraft gravity](assets/2018-review-frq-spacecraft-gravity.jpg)
+![[AP-Physics-1/Review/assets/physics-1-spacecraft-gravity.svg|spacecraft gravity]]
+
+Vector redraw of the original circular orbit, orbital radius R, and inward gravitational force on the spacecraft. No orbital scale is supplied.
 
 Gravity points toward Earth’s center.
 
@@ -50,7 +52,9 @@ Plot $RA$ vertically and $L$ horizontally. The slope is $\rho$.
 
 **A.II. Original plot:**
 
-![dough resistivity plot](assets/2018-review-frq-dough-resistivity-plot.jpg)
+![[AP-Physics-1/Review/assets/physics-1-dough-resistivity-schematic.svg|dough resistivity schematic]]
+
+Schematic redraw of the student’s RA-versus-L graph. The four dots reproduce approximate positions read from the grid; their original measurement table is absent. The straight line represents the student’s stated approximate slope 0.4 Ω·m, not a new fit to recovered measurements.
 
 **A.III. Original result:** Slope $=2/5$. The source calls the dough’s “resistance” approximately $0.4\,\Omega\cdot\mathrm m$.
 
@@ -71,13 +75,17 @@ Plot $RA$ vertically and $L$ horizontally. The slope is $\rho$.
 
 **A.I. Original angular-velocity graph:**
 
-![constant torque angular velocity](assets/2018-review-frq-constant-torque-angular-velocity.jpg)
+![[AP-Physics-1/Review/assets/physics-1-constant-torque-angular-velocity.svg|constant torque angular velocity]]
+
+Qualitative redraw of the student’s linear decrease from ω₀ to zero at t₁.
 
 It falls linearly from $\omega_0$ at $t=0$ to zero at $t=t_1$.
 
 **A.II. Original angular-acceleration graph:**
 
-![constant angular acceleration](assets/2018-review-frq-constant-angular-acceleration.jpg)
+![[AP-Physics-1/Review/assets/physics-1-constant-angular-acceleration.svg|constant angular acceleration]]
+
+Qualitative redraw of the student’s constant negative angular acceleration. Its magnitude is not supplied.
 
 It is a constant negative value.
 
@@ -99,13 +107,17 @@ $$
 
 **C.I. Original modified angular-velocity graph:**
 
-![changing torque angular velocity](assets/2018-review-frq-changing-torque-angular-velocity.jpg)
+![[AP-Physics-1/Review/assets/physics-1-changing-torque-angular-velocity.svg|changing torque angular velocity]]
+
+Qualitative redraw of the student’s straight decrease through t₁/2 followed by a flattening curve that remains positive at t₁. No post-midpoint torque formula is supplied, so the curve is a schematic, not an inferred equation.
 
 It matches the initial straight-line decrease through $t_1/2$, then flattens and remains positive at $t_1$.
 
 **C.II. Original modified angular-acceleration graph:**
 
-![changing angular acceleration](assets/2018-review-frq-changing-angular-acceleration.jpg)
+![[AP-Physics-1/Review/assets/physics-1-changing-angular-acceleration.svg|changing angular acceleration]]
+
+Qualitative redraw of the student’s constant negative angular acceleration until t₁/2, then an increase toward zero. No magnitude or post-midpoint function is supplied.
 
 It is initially constant and negative, then approaches zero after $t_1/2$.
 
@@ -118,19 +130,25 @@ It is initially constant and negative, then approaches zero after $t_1/2$.
 
 **A.I. Original velocity arrows:**
 
-![wave velocity arrows](assets/2018-review-frq-wave-velocity-arrows.jpg)
+![[AP-Physics-1/Review/assets/physics-1-wave-velocity-arrows.svg|wave velocity arrows]]
+
+Velocity-arrow schematic preserving P at a trough with v = 0 and Q at the descending equilibrium crossing with upward velocity. The horizontal arrow preserves rightward wave propagation.
 
 P is at a trough and labeled $v=0$. Q has an upward arrow. The wave travels right.
 
 **A.II. Original acceleration arrows:**
 
-![wave acceleration arrows](assets/2018-review-frq-wave-acceleration-arrows.jpg)
+![[AP-Physics-1/Review/assets/physics-1-wave-acceleration-arrows.svg|wave acceleration arrows]]
+
+Acceleration-arrow schematic preserving the upward acceleration at trough P and zero acceleration at equilibrium point Q. The wave travels right.
 
 P has an upward acceleration arrow; Q is labeled $a=0$ at equilibrium.
 
 **B.I. Original statement:** At $t=T/4$, the wave translates right by “1 unit.”
 
-![translated wave](assets/2018-review-frq-translated-wave.jpg)
+![[AP-Physics-1/Review/assets/physics-1-translated-wave-profile.svg|translated wave profile]]
+
+Regenerated profile from the visible 8 cm amplitude, 24 cm wavelength, and trough at x = 0; the original marked dots, rightward direction, and open endpoint are preserved. This reproduces the supplied drawing; it does not invent an absent initial profile.
 
 The drawn wave has amplitude $8\,\mathrm{cm}$ and wavelength $24\,\mathrm{cm}$.
 
@@ -139,7 +157,9 @@ The drawn wave has amplitude $8\,\mathrm{cm}$ and wavelength $24\,\mathrm{cm}$.
 
 **B.II. Original marked-point drawing:**
 
-![marked wave point](assets/2018-review-frq-marked-wave-point.jpg)
+![[AP-Physics-1/Review/assets/physics-1-marked-wave-point.svg|marked wave point]]
+
+Regenerated profile from the visible 8 cm amplitude, 24 cm wavelength, and trough at x = 0; the original marked dots, rightward direction, and open endpoint are preserved. P is marked at the descending equilibrium crossing x = 18 cm.
 
 **C. Original arithmetic:**
 

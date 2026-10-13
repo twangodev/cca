@@ -50,9 +50,19 @@ See [[data-velocity-and-acceleration|the spreadsheet]] for the original calculat
 
 ## Analysis: Part 1
 
-![Figure 1: position versus time](assets/velocity-table1-position-time.jpg)
+![[AP-Physics-1/Labs/assets/physics-1-velocity-table1-position-time.svg|velocity table1 position time]]
 
-![Figure 2: position and original calculated “velocity”](assets/velocity-table1-position-and-quotient.jpg)
+Regenerated from all 16 recorded Table 1 positions. The fitted slope is the approximately constant velocity; no additional readings are supplied.
+
+The reviewed numeric fit is
+
+$$
+x(t)\approx (0.529294\,\mathrm{m/s})t-1.035253\,\mathrm m.
+$$
+
+![[AP-Physics-1/Labs/assets/physics-1-velocity-table1-position-quotient.svg|velocity table1 position quotient]]
+
+The original two series are regenerated from Table 1 on separate, correctly labeled axes. The red series remains the student’s position/time quotient, not a measured instantaneous velocity.
 
 **Original analysis:** In Figure 1, the velocity has an increasing trend. We know this because we can calculate velocity using $v=\Delta d/\Delta t$. In Figure 2, velocity is graphed, and we can see that velocity is increasing. If velocity was constant, the position would be increasing at a constant rate of about $0.529\,\mathrm{m/s}$. We know this because of the slope in the position/time graph. If the velocity was not constant, then the velocity would be increasing in this situation.
 
@@ -61,7 +71,9 @@ See [[data-velocity-and-acceleration|the spreadsheet]] for the original calculat
 
 ## Analysis: Part 2A
 
-![Figure 3: original position versus squared time](assets/velocity-table2-position-time-squared.jpg)
+![[AP-Physics-1/Labs/assets/physics-1-velocity-table2-position-time-squared.svg|velocity table2 position time squared]]
+
+Regenerated from Table 2 with a numeric squared-time axis. The source spreadsheet used equally spaced category labels; this corrected axis and fit do not alter the recorded positions.
 
 **Original analysis:** The acceleration has an increasing trend. We can see in Figure 3, the acceleration trend is going up. We can calculate the trend using $a=v/t$. If the acceleration was constant, the acceleration would be about $0.0381\,\mathrm{m/s^2}$. We know this because on the first second, we can determine acceleration using $a=v/t$. If acceleration was not constant, then acceleration would be increasing over time in this situation.
 
@@ -70,7 +82,9 @@ See [[data-velocity-and-acceleration|the spreadsheet]] for the original calculat
 
 ## Analysis: Part 2B
 
-![Figure 4: original velocity versus time](assets/velocity-table2-velocity-time.jpg)
+![[AP-Physics-1/Labs/assets/physics-1-velocity-table2-velocity-time.svg|velocity table2 velocity time]]
+
+Regenerated from all 16 recorded velocities using time in seconds. The numeric slope is approximately 0.20415 m/s²; the source’s category-index equation remains recorded below.
 
 **Original analysis:** The acceleration has an increasing trend because the velocity is increasing as shown in Figure 4. If acceleration was constant, it would still be about $0.0381\,\mathrm{m/s^2}$ (the same as Part 2A because it is the same problem). If acceleration is not constant, then it would be increasing over time in this situation (same as Part 2B).
 

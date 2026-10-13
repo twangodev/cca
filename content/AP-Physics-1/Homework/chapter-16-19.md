@@ -183,7 +183,9 @@ Both states have $P_T=I_TV_T$. The original concludes: “Because $I_T$ increase
 
 ## Question 12 — nested resistor network
 
-![[AP-Physics-1/Homework/assets/chapter-16-19-resistor-network.jpg]]
+![[AP-Physics-1/Homework/assets/physics-1-nested-resistor-network.svg|nested resistor network]]
+
+Vector redraw of the original battery, terminals, junctions A/B/C, and six-resistor topology. Individual resistance values are not supplied.
 
 The diagram has $R_1$ in series with a network consisting of $R_2$ parallel to $R_3+(R_4\parallel(R_5+R_6))$.
 
