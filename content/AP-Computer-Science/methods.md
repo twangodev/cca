@@ -2,13 +2,28 @@
 
 ## Definition
 
+This method prints `Hi!` and returns `0`:
+
 ```java
-// Create a function that prints "Hi" and returns 0
-public int hello() { // Creates a function with the function signature hello()
-	System.out.println("Hi!");
-	return 0; // Function signature enforces the specified return value. 
+public int hello() {
+    System.out.println("Hi!");
+    return 0;
 }
 ```
 
-Function definition follows the following syntax:
-`<visibility> <return_type> <name>(<args>) { <body> }`
+It belongs inside a class. General schematic syntax:
+
+```text
+accessModifier returnType name(parameters) {
+    body
+}
+```
+
+The declared return type determines the allowed return value; `void` means no value is returned.
+
+> [!note] Terminology clarification
+> A method's signature includes its name and parameter types, not its return type. Thus changing only the return type cannot create an overload.
+
+Source: [Java Language Specification §8.4.2](https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html#jls-8.4.2).
+
+Related: [[object-oriented-programming|Classes and overloading]] · [[recursion|Recursion]]

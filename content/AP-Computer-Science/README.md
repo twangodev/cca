@@ -6,21 +6,29 @@ title: "AP Computer Science"
 
 Junior Year · California Crosspoint Academy
 
-## Notes
+Java course notes, reviewed for code syntax and technical accuracy. Substantive corrections are labeled in the individual notes; the original topics and examples are retained.
 
-- [[arrays|Arrays]]
-- [[commenting|Commenting]]
+## Java foundations
+
 - [[introduction-to-java|Introduction to Java]]
-- [[logic|Logic]]
-- [[logical-operators|Logical Operators]]
-- [[loops|For Loop]]
+- [[commenting|Commenting]]
+- [[variables|Variables and arithmetic]]
+- [[type-casting|Type casting]]
+- [[number-systems|Number systems]]
+- [[strings-and-characters|Strings and characters]]
+- [[scanner|Scanner input]]
+- [[random|Random numbers]]
+
+## Control flow and data
+
+- [[logic|Logical operators and De Morgan's laws]]
+- [[logical-operators|Conditionals and equality]]
+- [[loops|Loops and scope]]
+- [[arrays|Arrays]]
+
+## Methods and algorithms
+
 - [[methods|Methods]]
-- [[number-systems|Number Systems]]
-- [[object-oriented-programming|Object Oriented Programming]]
-- [[random|Random]]
+- [[object-oriented-programming|Classes and overloading]]
 - [[recursion|Recursion]]
-- [[scanner|Scanner]]
-- [[strings-and-characters|Strings and Characters]]
-- [[time-complexity|Time Complexity]]
-- [[type-casting|Type Casting]]
-- [[variables|Variables]]
+- [[time-complexity|Time complexity]]

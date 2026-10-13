@@ -1,26 +1,27 @@
 # Commenting
-## Single Line Comments (Rems)
 
-Whatever after the `//` operator will become a comment within the single line
+## Single-line comments (rems)
+
+Text after `//` is a comment until the end of that line.
 
 ```java
 System.out.println("Hello!"); // This line prints "Hello!"
 ```
 
-## Block Comments (Block Rems)
+## Block comments (block rems)
 
-To have multi-line comments without using the `//` operator on each line, use the `/* <comment> */` syntax
+Use `/* ... */` for a comment spanning multiple lines.
 
 ```java
 public class HelloWorld {
+    /* This is my first line
+       This is my second line
+       Goodbye! */
 
-	/* This is my first line
-	This is my second line
-	Goodbye! */
-	
-	public static void main(String args[]) {
-		System.out.println("Wow!");
-	}
-
+    public static void main(String[] args) {
+        System.out.println("Wow!");
+    }
 }
 ```
+
+Related: [[introduction-to-java|Introduction to Java]]

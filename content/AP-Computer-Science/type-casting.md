@@ -1,22 +1,42 @@
 # Type Casting
 
-## Widening Casting
+## Widening conversions
 
-Java will automatically cast smaller types to larger types.
+Common widening paths are:
 
-The order for casting is as follows: `byte` → `short` → `char` → `int` → `long` → `float` → `double`
+```text
+byte → short → int → long → float → double
+char → int → long → float → double
+```
 
-## Narrowing Casting
-
-When converting from a larger type to a smaller type, it must be explicitly stated in Java
-
-### Syntax
+> [!warning] Correction to the original notes
+> There is no widening step `short → char`. Widening to a floating-point type can also lose precision; it does not always preserve every digit.
 
 ```java
 int myInt = 10;
-double myInt = (double) myInt;
+double myDouble = myInt; // Widening: an explicit cast is unnecessary.
 ```
 
-## Casting Mechanics and Tricks
+## Narrowing conversions
 
-To round a `double` to a `int`, add `0.5` to the double, then convert to `int`
+Use an explicit cast for conversions such as `double` to `int`:
+
+```java
+double value = 10.9;
+int truncated = (int) value; // 10
+```
+
+The original example declared two variables named `myInt` and cast `int` to `double`, which is widening. The examples above correct both issues.
+
+Source: [Java conversions §5.1.2–5.1.3](https://docs.oracle.com/javase/specs/jls/se17/html/jls-5.html#jls-5.1.2).
+
+## Rounding
+
+> [!warning] Correction to the original shortcut
+> `(int) (value + 0.5)` only works as the intended nearest-integer shortcut for nonnegative, in-range values. A cast truncates toward zero, so negative values break that rule.
+
+Use `Math.round(value)` for nearest-integer rounding with halfway cases toward positive infinity. For a `double`, its result is a `long`.
+
+Source: [Math.round(double)](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#round-double-).
+
+Related: [[variables|Arithmetic]] · [[random|Random numbers]]

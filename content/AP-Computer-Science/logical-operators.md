@@ -1,32 +1,55 @@
-# Logical Operators
+# Conditionals and Equality
 
-## The If-Else Statement
+## If–else
 
-```java
-if (<condition1>) { 
-	<body1> 
-} else if (<condition2>) {
-	<body2>
+Schematic syntax:
+
+```text
+if (condition1) {
+    body1
+} else if (condition2) {
+    body2
 } else {
-	<body3>
+    body3
 }
 ```
 
-> [!tip]
-> Curly braces are not required for one-line if-else statements
+Braces can be omitted for a single controlled statement, but using them helps avoid ambiguity.
 
-### Switch Statements
+## Switch statements
+
+The traditional colon-style switch can fall through into following cases. Use `break` to leave the switch.
 
 ```java
-switch (<expression>) {
-	case <case1>: <expr> 
-	case <case2>: <expr>
-	default: <expr>
+switch (choice) {
+    case 1:
+        System.out.println("First");
+        break;
+    case 2:
+        System.out.println("Second");
+        break;
+    default:
+        System.out.println("Other");
+}
 ```
 
-> [!tip]
-> Java will jump to the first matching case, and will execute blocks after matching case. To prevent execution of following cases, use `break` at the end of the block.
+Source: [Java Language Specification §14.11](https://docs.oracle.com/javase/specs/jls/se17/html/jls-14.html#jls-14.11).
 
 ## Equality
 
-The `==` sign is the default way to check for equality. This is equivalent to the `.equals(obj)` method, which is built-in to all classes (all objects extend the `Object` superclass)
+- `==` compares primitive values. For objects, it compares references.
+- `.equals(...)` is a method whose behavior depends on the class. `String.equals(...)` compares text; the inherited `Object.equals(...)` implementation compares identity.
+
+> [!warning] Correction to the original notes
+> The original claim that `==` is equivalent to `.equals(obj)` is false in general. Two different objects can have equal contents.
+
+```java
+String first = new String("Hello");
+String second = new String("Hello");
+System.out.println(first == second);      // false
+System.out.println(first.equals(second)); // true
+```
+
+Sources: [Reference equality](https://docs.oracle.com/javase/specs/jls/se17/html/jls-15.html#jls-15.21.3), [Object.equals](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-).
+
+Related: [[logic|Logical operators]] · [[strings-and-characters|Strings and characters]]

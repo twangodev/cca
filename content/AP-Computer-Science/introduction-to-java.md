@@ -1,84 +1,81 @@
 # Introduction to Java
 
+## Hello World
+
 ```java
 public class Main {
-	public static void main(String[] args) { // Main method
-		System.out.println("Hello World");
-	}	
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
 }
 ```
 
-A snippet of the Hello World code
-
 ## Classes
 
-Classes are often referred to as blueprints in programming. Specifically, they represent data abstractions. Classes are used to create, or “instantiate” objects, which can be updated to represent behaviors and change.
+Classes are blueprints for objects: they describe information and behavior. Creating an object is called instantiation.
 
-> [!tip]
-> Java is an object-oriented language, meaning that everything must be contained within a class
+When thinking about a class, ask: What does it represent? How does it behave?
 
-When thinking about classes, ask yourself, what does it represent? How does it behave?
+> [!note] Review clarification
+> These course examples place methods in classes. Java also has primitive values, so describing it as object-oriented does not mean every value is an object.
 
-## About Java Execution
+Related: [[object-oriented-programming|Object-oriented programming]].
 
-Source code becomes Java bytecode (has ending of `.class`). Bytecode can run on the Java Virtual Machine (JVM). JVM can run on a majority of platforms
+## Java execution
 
-#### Manually Running Java
+The compiler turns source (`.java`) into bytecode (`.class`), which runs on a Java Virtual Machine (JVM). JVM implementations make the same bytecode usable on many platforms.
 
-Compile java files in the command line with `javac`, then execute the generated `.class` file with `java`
+For the example above, save `Main.java`, then run:
 
-> [!tip]
-> File names must be the same as the class name, otherwise there will be a compilation error
-
-## Differences between `print()` and `println()`
-
-`print()` only appends to the standard output, but `println()` will print on a new line.
-
-> [!tip]
-> `println(str);` is equivalent to `print(str + "\n");`
-
-## Strings
-
-### Relevant String Methods
-
-| Signature                        | Description                                                                                                                                   | Return Type |
-|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| substring(startIndex, endIndex?) | Returns a substring from startIndex (inclusive) to endIndex (exclusive). If endIndex is not specified, it returns everything after startIndex | String      |
-| toLowerCase()                    | Returns a String with all lowercase letters                                                                                                   | String      |
-| toUpperCase()                    | Returns a String with all uppercase letters                                                                                                   | String      |
-| replace(target, replacement)     | Returns a String which replaces all instances of target with replacement                                                                      | String      |
-
-> [!note]
-> Methods that return a `String` will not change the original `String`, as `String` is immutable
-
-### Escape Sequences
-
-Using the backslash character `\`, special characters can be formed
-
-| Sequence | Meaning                          |
-|----------|----------------------------------|
-| \n       | New line or line-break character |
-| \t       | Tab                              |
-| \\       | The backslash character \        |
-
-### String Concatenation
-
-```java
-System.out.println("Hello" + " " + "World" + 5")
->>> Hello World5
+```sh
+javac Main.java
+java Main
 ```
 
-Using the `+` operator, different primitive variables can be “added together”
+> [!note] Correction to the original file-name rule
+> With ordinary file-based compilation, a **public top-level class** needs a matching filename. The original note stated this as a rule for every class. Run `java Main`, using the class name rather than `java Main.class`.
 
-> [!tip]
-> Concatenation in Java is not dependent on type, unlike Python. This means combining numbers with strings isn’t a problem.
+Source: [Java Language Specification §7.6](https://docs.oracle.com/javase/specs/jls/se17/html/jls-7.html#jls-7.6).
 
-#### Unique Cases
+## `print()` and `println()`
+
+`print()` writes without ending the current line. `println()` writes its argument and then ends that line.
+
+> [!note] Correction to the original shortcut
+> `println(str)` is similar to printing `str` followed by a newline, but uses the platform's line separator, which is not always the single character `"\n"`.
+
+Source: [PrintStream API](https://docs.oracle.com/javase/8/docs/api/java/io/PrintStream.html).
+
+## String methods
+
+| Method | Meaning | Return type |
+| --- | --- | --- |
+| `substring(startIndex, endIndex)` | From the inclusive start to the exclusive end | `String` |
+| `substring(startIndex)` | From the inclusive start through the end | `String` |
+| `toLowerCase()` | A lowercase version | `String` |
+| `toUpperCase()` | An uppercase version | `String` |
+| `replace(target, replacement)` | Replace all literal occurrences of the target | `String` |
+
+Strings are immutable: these methods return strings without modifying the original string object.
+
+Source: [String API](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html).
+
+### Escape sequences
+
+| Sequence | Meaning |
+| --- | --- |
+| `\n` | Newline |
+| `\t` | Tab |
+| `\\` | One backslash |
+
+### Concatenation
 
 ```java
+System.out.println("Hello" + " " + "World" + 5); // Hello World5
 System.out.println("Hi" + 5 + 5); // Hi55
-```
-
-```java
 System.out.println(1 + 2 + "Three"); // 3Three
 ```
+
+The extra quote after `5` in the original first example was a syntax error. The `+` operator concatenates when a string is involved, converting the other operand to text. Evaluation proceeds left to right: the last example adds the two integers before reaching the string.
+
+Related: [[strings-and-characters|Strings and characters]] · [[variables|Variables]] · [[commenting|Commenting]]

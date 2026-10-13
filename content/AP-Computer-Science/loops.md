@@ -1,44 +1,64 @@
-# For Loop
+# Loops
 
-```java
-for (<init>, <predicate>, <update-expr>) { <body> }
+## For loop
+
+Schematic syntax:
+
+```text
+for (initialization; condition; update) {
+    body
+}
 ```
 
-## Evaluation Procedure
+> [!note] Syntax correction
+> The three parts are separated by semicolons, rather than the commas in the original example.
 
-1. `<init>` is run once, only at the beginning
-2. `<predicate>` is evaluated, if `false`, the for loop execution stops
-3. `<body>` is executed
-4. `<update-expr>` is executed
-5. Repeat from Step 2
+### Evaluation procedure
 
-> [!tip]
-> When the `break` keyword is evaluated, the loop exists immediately
+1. Run the initialization once.
+2. Evaluate the condition. If false, stop.
+3. Execute the body.
+4. Execute the update.
+5. Repeat from step 2.
+
+`break` exits the nearest enclosing loop or switch immediately.
 
 ## Scope
 
-A new frame is created during execution of the `<body>`
-
-> [!tip]
-> Uninitialized variables outside the scope of body can be initialized within the child frame (local scope), but do not effect the parent frame (global scope)
-
-## While Loops
+Variables declared inside the body are local to that block. A variable declared outside can be assigned inside; that assignment affects the same variable.
 
 ```java
-while (<condition>) { <body> }
+int total = 0;
+for (int i = 0; i < 3; i++) {
+    total += i;
+}
+System.out.println(total); // 3
+// i is out of scope here.
 ```
 
-### Evaluation Procedure
+> [!warning] Correction to the original notes
+> The original claim that assignments in a child scope do not affect an outer variable was incorrect. Scope determines where a name is accessible; it does not create a copy of every outer variable.
 
-1. `<condition>` is evaluated, if `true`, `<body>` is executed
-2. Repeat step 1
+Source: [Java Language Specification §6.3](https://docs.oracle.com/javase/specs/jls/se17/html/jls-6.html#jls-6.3).
 
-### Do/While Loops
+## While loop
 
-```java
-do { <body> } while (<condition>);
+```text
+while (condition) {
+    body
+}
 ```
-#### Evaluation Procedure
 
-1. `<body>` is executed, and `<condition>` is checked
-2. If `<condition>` is `true`, then repeat step 1
+Evaluate the condition before each iteration. If true, execute the body; otherwise stop.
+
+## Do–while loop
+
+```text
+do {
+    body
+} while (condition);
+```
+
+Execute the body first, then check the condition. The body runs at least once.
+
+Related: [[logic|Logic]] · [[arrays|Arrays]] · [[recursion|Recursion]]

@@ -1,49 +1,51 @@
 # Variables
 
-## Assignment
+## Declaration and initialization
 
 ```java
-int x = 0; // Create a variable x, which is bound to 0
+int x = 0;
 ```
 
-Variable definition follows the following syntax: `<type> <name> = <binding>;`
+Schematic syntax: `type name = initialValue;`.
 
-### Multiple Declarations
-
-Java supports multi-line definitions
-
-#### Initializing and Binding Variables
+Java allows several declarations in one statement:
 
 ```java
-double a, b, c; // Pure assignment
-double x = 1.1, y = 1.2, z; // only x and y are bound
+double a, b, c; // Declared, not initialized.
+double x = 1.1, y = 1.2, z; // x and y initialized; z only declared.
 ```
 
-## Primitive Types
+Local variables must be assigned before they are read.
 
-In Java, 8 primitive types are supported, and `String` (total 9). Each of these is **immutable**
+## Primitive types
 
-> [!tip]
-> `char` is defined with a single quote
+Java has eight primitive types: `byte`, `short`, `int`, `long`, `float`, `double`, `char`, and `boolean`. `String` is a reference type whose objects are immutable; variables can generally be reassigned unless `final`.
 
-> [!tip]
-> For precise calculations involving decimals, use `BigDecimal` instead of `float` or `double`, as floating points will result in rounding inaccuracies
+> [!warning] Correction to the original notes
+> `String` is not a ninth primitive type, and declaring a variable does not make the variable immutable.
 
-### Arithmetic
+Use single quotes for a `char`, such as `'A'`. For exact decimal arithmetic, `BigDecimal` can avoid binary floating-point representation errors when constructed appropriately.
 
-Integer - Integer division will result in a integer, but floored
+Source: [Java types and variables](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html).
 
-Other mixed arithmetic operations will covert all the operands into doubles before dividing
+## Arithmetic
 
-#### Evaluation Rule
+Integer division truncates toward zero:
 
-Java follows PEMDAS: Parenthesis, Exponents, Multiply, Divide, Add, and Subtract
+```java
+System.out.println(7 / 2);   // 3
+System.out.println(-7 / 2);  // -3
+System.out.println(7 / 2.0); // 3.5
+```
 
-#### Automatic Flooring
+> [!warning] Corrections to the original notes
+> Integer division is not floor division for negative results. Mixed arithmetic does not always become `double`: numeric promotion depends on the operand types. Assigning a fractional `double` to an `int` requires a cast rather than automatic flooring.
 
-When defining an `int`, Java will automatically floor the calculation
+Java uses parentheses and operator precedence: multiplication, division, and remainder precede addition and subtraction. Java has no arithmetic exponent operator: `^` means XOR; use `Math.pow` for powers.
 
-#### Increments
+Source: [Java expressions §15.17–15.18](https://docs.oracle.com/javase/specs/jls/se17/html/jls-15.html#jls-15.17).
+
+### Increments and decrements
 
 ```java
 int a = 0;
@@ -53,31 +55,24 @@ int c = ++a;
 System.out.println(a + " " + b + " " + c); // 2 0 2
 ```
 
-> [!tip]
-> Java’s order of evaluation of `a++` will bind `b` to `a`, then perform the `++` operation on `a`, incrementing the value of `a`. Likewise, `++a` will increment, then bind.
+Postfix `a++` yields the old value, then increments `a`. Prefix `++a` increments first and yields the new value. `--` follows the same pattern while subtracting one.
 
-The operation `--` has the same behavior as `++`, other than the fact that it subtracts
+### Compound assignments
 
-#### Arithmetic Assignments (same behavior as in Python)
+`+=`, `-=`, `*=`, `/=`, and `%=` combine an operation with assignment. Java's compound assignments can perform an implicit narrowing conversion, so their behavior is not identical to Python's.
 
-`+=`, `-=`, `*=`, `/=`, `%=`
+## Floating-point numbers
 
-### Doubles
+An integer can be widened to `double` or `float`. The primitive names are lowercase; `Double` is a separate wrapper class. A `float` literal generally needs an `f` suffix, such as `1.2f`.
 
-#### `Double` Legalities
+For $a	imes 10^b$, a floating-point literal can use the form `aEb`, such as `1.2E3` for `1200.0`.
 
-When assigning a integer value to a decimal, no error is produced, as Java will automatically covert it to a `Double`. The same goes for `float`
+## Booleans
 
-#### `Double` Base 10 Tips
+A `boolean` is `true` or `false`; `!` reverses its value.
 
-When defining a variable that is equal to $a\times10^b$, one may follow the form `<a>E<b>`
+### Truth table
 
-### Booleans
+The original note ended with this heading but contained no table. See [[logic|Logic]] for the recorded operator definitions.
 
-A primitive type that only has two states: `true` and `false`
-
-#### Negation
-
-To negate, or invert, a boolean, use the `!` operator
-
-#### Truth Table
+Related: [[type-casting|Type casting]] · [[number-systems|Number systems]] · [[strings-and-characters|Strings and characters]]

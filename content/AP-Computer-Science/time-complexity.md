@@ -1,22 +1,20 @@
 # Time Complexity
 
-Big O-notation is the use of the function $O$ to decscibe the behavior of steps a function will take as input grows
+Big O notation describes an asymptotic upper bound on how an algorithm's work grows with input size $n$. It does not measure an exact number of seconds.
 
-## Constant
-$O(1)$
+| Growth | Notation |
+| --- | --- |
+| Constant | $O(1)$ |
+| Logarithmic | $O(\log n)$ |
+| Linear | $O(n)$ |
+| Quadratic | $O(n^2)$ |
+| Exponential | $O(2^n)$ |
 
-## Linear
-$O(n)$
+## Binary search
 
-## Logarithmic
-$O(\log n)$
+Binary search repeatedly halves the remaining range in a sorted list. Its worst-case number of iterations grows on the order of $\log_2 n$.
 
-### Binary Search
-To find the amount of steps required for the worst case can be described with this equation
-$\log_2 n$, where `n` is the number of elements in a sorted list
+> [!note] Review clarification
+> The original expression $\log_2 n$ describes the growth rate, not the exact integer number of steps for every implementation and input. For example, a standard inclusive-bound search of a nonempty list takes at most $\lfloor\log_2 n\rfloor + 1$ iterations.
 
-## Quadratic
-$O(n^2)$
-
-## Exponential
-$O(2^n)$
+Related: [[arrays|Arrays]] · [[loops|Loops]] · [[recursion|Recursion]]

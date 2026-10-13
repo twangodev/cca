@@ -1,109 +1,119 @@
 # Number Systems
 
-## Base 10: Decimal
+## Base 10: decimal
 
-Only 10 digits exist in the system: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+Digits: `0` through `9`. This is the familiar mathematical notation and the usual notation for integer literals in Java.
 
-Used commonly in math, is the default representation of numbers in Java
+## Base 2: binary
 
-## Base 2: Binary
+Digits: `0` and `1`.
 
-Only uses two digits, 0 and 1
-
-### Storing Binary in Java
-
-To store binary in Java, the `0b` header is used to indicate binary
+### Binary literals in Java
 
 ```java
-int x = 0b100110;
+int x = 0b100110; // Decimal 38
 ```
 
-### Recursively Converting Decimal to Binary
+A prefix chooses the notation of the literal; the resulting variable still stores an `int` value.
+
+### Recursive decimal-to-binary exercise
+
+Original algorithm, for nonnegative inputs small enough to avoid `int` overflow:
 
 ```java
 int decimalToBinary(int decimal) {
-	if (decimal == 0) return 0;
-  return decimalToBinary(decimal / 2) * 10 + decimal % 2;
+    if (decimal == 0) return 0;
+    return decimalToBinary(decimal / 2) * 10 + decimal % 2;
 }
 ```
 
-#### Base 2 Storage Units
+> [!note] Review clarification
+> This constructs a **decimal integer whose digits spell the binary representation**, not a different kind of integer storage. For example, input `6` yields the decimal integer `110`. Many larger results overflow `int`. For a representation as text, Java provides `Integer.toBinaryString(decimal)`.
 
-##### Bit
+Source: [Integer.toBinaryString](https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html#toBinaryString-int-).
 
-The state of a single bit of memory, whether its `0` or `1`.
+### Bits and bytes
 
-##### Byte
+| Unit | Size |
+| --- | --- |
+| Bit | One binary digit, `0` or `1` |
+| Byte | 8 bits |
+| Kibibyte (KiB) | 1,024 bytes |
+| Mebibyte (MiB) | 1,024 KiB |
+| Gibibyte (GiB) | 1,024 MiB |
 
-8 bits
+> [!note] Correction to the original unit labels
+> The original notes called these binary multiples KB, MB, and GB. Their unambiguous names are KiB, MiB, and GiB. Decimal kB, MB, and GB use factors of 1,000 instead.
 
-##### Kilobyte (KB)
+Source: [NIST: binary prefixes](https://physics.nist.gov/cuu/Units/binary.html).
 
-1,024 Bytes
+## Base 8: octal
 
-##### Megabyte (MB)
-
-1,024 KB
-
-##### Gigabyte (GB)
-
-1,024 MB
-
-## Base 8: Octal
-
-Only 8 digits within the system: 0, 1, 2, 3, 4, 5, 6, 7
-
-### Storing Octal in Java
-
-To store octal in Java, the `0` header is used
+Digits: `0` through `7`. A leading zero indicates an octal integer literal in Java:
 
 ```java
-int x = 0384;
+int x = 034; // Decimal 28
 ```
 
-### Converting Decimal to Octal
+> [!warning] Correction to the original example
+> The original literal `0384` is invalid because octal has no digit `8`. The replacement above demonstrates a valid octal literal.
 
-Similar to [Recursively Converting Decimal to Binary](#recursively-converting-decimal-to-binary), we use the 8 digits instead of 2
+Source: [Integer literals §3.10.1](https://docs.oracle.com/javase/specs/jls/se17/html/jls-3.html#jls-3.10.1).
+
+### Recursive decimal-to-octal exercise
 
 ```java
 int decimalToOctal(int decimal) {
-	if (decimal == 0) return 0;
-	return decimalToOctal(decimal / 8) * 10 + decimal % 8;
+    if (decimal == 0) return 0;
+    return decimalToOctal(decimal / 8) * 10 + decimal % 8;
 }
 ```
 
-## Base 16: Hexadecimal
+As with the binary exercise, this constructs a decimal digit encoding, is limited by `int` overflow, and assumes a nonnegative input. `Integer.toOctalString(decimal)` produces text instead.
 
-Only 16 digits in the system: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F
+## Base 16: hexadecimal
 
-> [!tip]
-> Hexadecimal uses characters A-F to represents 10-15, respectively
-
-### Storing Hexadecimal in Java
-
-To store hexadecimal in Java, the `0x` header is used
+Digits: `0` through `9`, then `A` through `F` for values 10 through 15. The Java prefix is `0x`:
 
 ```java
 int x = 0x4CB3;
 ```
 
-### Converting Decimal to Hexadecimal
+### Recursive decimal-to-hexadecimal exercise
+
+Original digit mapping and recursive helper:
 
 ```java
-String getHexString(int decimal) { // Map hex string to 
-	switch (decimal) {
-		case 10: return "A";
-		case 11: return "B";
-		case 12: return "C";
-		case 13: return "D";
-		case 14: return "E";
-		case 15: return "F";
-	}
-	return Integer.toString(decimal);
+String getHexString(int digit) {
+    switch (digit) {
+        case 10: return "A";
+        case 11: return "B";
+        case 12: return "C";
+        case 13: return "D";
+        case 14: return "E";
+        case 15: return "F";
+        default: return Integer.toString(digit);
+    }
 }
 
 String decimalToHex(int decimal) {
-	if (decimal == 0) return ""; // Will result in empty string if decimal = 0
-	return decimalToHex(decimal / 16) + getHexString(decimal % 16);
+    if (decimal == 0) return "";
+    return decimalToHex(decimal / 16) + getHexString(decimal % 16);
 }
 ```
+
+> [!warning] Original edge case and corrected entry point
+> The original notes correctly observed that `decimalToHex(0)` returns an empty string. Keep that empty string as the recursive stopping value, but use a wrapper to return `"0"` for the actual input zero. This exercise assumes nonnegative integers.
+
+```java
+String nonnegativeDecimalToHex(int decimal) {
+    if (decimal < 0) {
+        throw new IllegalArgumentException("Expected a nonnegative integer");
+    }
+    return decimal == 0 ? "0" : decimalToHex(decimal);
+}
+```
+
+Java also provides `Integer.toHexString(decimal)`.
+
+Related: [[recursion|Recursion]] · [[type-casting|Type casting]] · [[variables|Variables]]
