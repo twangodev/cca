@@ -20,29 +20,29 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 267.228906 
-L 422.64 267.228906 
-L 422.64 0 
-L 0 0 
+   <path d="M 0 267.228906
+L 422.64 267.228906
+L 422.64 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 52.56 226.008906 
-L 188.64 226.008906 
-L 188.64 89.928906 
-L 52.56 89.928906 
-L 52.56 226.008906 
+    <path d="M 52.56 226.008906
+L 188.64 226.008906
+L 188.64 89.928906
+L 52.56 89.928906
+L 52.56 226.008906
 z
 " clip-path="url(#p65adfc2115)" style="fill: none; stroke: #2463a5; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 279.36 226.008906 
-L 370.08 226.008906 
-L 370.08 135.288906 
-L 279.36 135.288906 
-L 279.36 226.008906 
+    <path d="M 279.36 226.008906
+L 370.08 226.008906
+L 370.08 135.288906
+L 279.36 135.288906
+L 279.36 226.008906
 z
 " clip-path="url(#p65adfc2115)" style="fill: none; stroke: #2463a5; stroke-width: 2; stroke-linejoin: miter"/>
    </g>

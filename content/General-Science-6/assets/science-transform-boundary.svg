@@ -20,53 +20,53 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 432 
-L 648 432 
-L 648 0 
-L 0 0 
+   <path d="M 0 432
+L 648 432
+L 648 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 87.624 339.48 
-L 302.832 339.48 
-L 302.832 92.52 
-L 87.624 92.52 
+    <path d="M 87.624 339.48
+L 302.832 339.48
+L 302.832 92.52
+L 87.624 92.52
 z
 " clip-path="url(#pf740fe708c)" style="fill: #ece7da; stroke: #263746; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 345.168 339.48 
-L 560.376 339.48 
-L 560.376 92.52 
-L 345.168 92.52 
+    <path d="M 345.168 339.48
+L 560.376 339.48
+L 560.376 92.52
+L 345.168 92.52
 z
 " clip-path="url(#pf740fe708c)" style="fill: #ece7da; stroke: #263746; stroke-width: 1.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 186.408 284.557412 
-Q 186.408 215.998528 186.408 149.675711 
+    <path d="M 186.408 284.557412
+Q 186.408 215.998528 186.408 149.675711
 " clip-path="url(#pf740fe708c)" style="fill: none; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
-    <path d="M 183.008 156.475711 
-L 186.408 149.675711 
-L 189.808 156.475711 
+    <path d="M 183.008 156.475711
+L 186.408 149.675711
+L 189.808 156.475711
 z
 " clip-path="url(#pf740fe708c)" style="fill: #2369a0; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
    </g>
    <g id="patch_5">
-    <path d="M 461.592 147.442588 
-Q 461.592 216.001472 461.592 282.324289 
+    <path d="M 461.592 147.442588
+Q 461.592 216.001472 461.592 282.324289
 " clip-path="url(#pf740fe708c)" style="fill: none; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
-    <path d="M 464.992 275.524289 
-L 461.592 282.324289 
-L 458.192 275.524289 
+    <path d="M 464.992 275.524289
+L 461.592 282.324289
+L 458.192 275.524289
 z
 " clip-path="url(#pf740fe708c)" style="fill: #2369a0; stroke: #2369a0; stroke-width: 2; stroke-linecap: round"/>
    </g>
    <g id="line2d_1">
-    <path d="M 324 357.12 
-L 324 74.88 
+    <path d="M 324 357.12
+L 324 74.88
 " clip-path="url(#pf740fe708c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #6c737a"/>
    </g>
    <g id="text_1">

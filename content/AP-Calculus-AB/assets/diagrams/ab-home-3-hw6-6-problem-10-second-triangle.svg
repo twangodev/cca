@@ -20,25 +20,25 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 316.8 
-L 338.4 316.8 
-L 338.4 0 
-L 0 0 
+   <path d="M 0 316.8
+L 338.4 316.8
+L 338.4 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 135.977401 258.957165 
-L 196.382127 258.957165 
-L 196.382127 77.742988 
-L 135.977401 258.957165 
+    <path d="M 135.977401 258.957165
+L 196.382127 258.957165
+L 196.382127 77.742988
+L 135.977401 258.957165
 " clip-path="url(#pe5961510e9)" style="fill: none; stroke: #245ba6; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 186.71737 258.957165 
-L 186.71737 249.292409 
-L 196.382127 249.292409 
+    <path d="M 186.71737 258.957165
+L 186.71737 249.292409
+L 196.382127 249.292409
 " clip-path="url(#pe5961510e9)" style="fill: none; stroke: #65758b; stroke-linecap: square"/>
    </g>
    <g id="text_1">

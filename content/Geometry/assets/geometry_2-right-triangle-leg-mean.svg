@@ -20,52 +20,52 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 286.216667 
-L 430.8 286.216667 
-L 430.8 0 
-L 0 0 
+   <path d="M 0 286.216667
+L 430.8 286.216667
+L 430.8 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 41.9 215.4 
-L 273.233333 51.822631 
+    <path d="M 41.9 215.4
+L 273.233333 51.822631
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 273.233333 51.822631 
-L 388.9 215.4 
+    <path d="M 273.233333 51.822631
+L 388.9 215.4
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 388.9 215.4 
-L 41.9 215.4 
+    <path d="M 388.9 215.4
+L 41.9 215.4
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 273.233333 51.822631 
-L 273.233333 215.4 
+    <path d="M 273.233333 51.822631
+L 273.233333 215.4
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
-    <path d="M 261.666667 215.4 
-L 261.666667 203.833333 
+    <path d="M 261.666667 215.4
+L 261.666667 203.833333
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
-    <path d="M 261.666667 203.833333 
-L 273.233333 203.833333 
+    <path d="M 261.666667 203.833333
+L 273.233333 203.833333
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
-    <path d="M 263.78919 58.500649 
-L 270.467208 67.944793 
+    <path d="M 263.78919 58.500649
+L 270.467208 67.944793
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
-    <path d="M 270.467208 67.944793 
-L 279.911351 61.266775 
+    <path d="M 270.467208 67.944793
+L 279.911351 61.266775
 " clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
    <g id="text_1">

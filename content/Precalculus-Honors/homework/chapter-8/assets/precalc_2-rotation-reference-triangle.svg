@@ -20,41 +20,41 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 288 
-L 432 288 
-L 432 0 
-L 0 0 
+   <path d="M 0 288
+L 432 288
+L 432 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 165.730423 248.440068 
-L 257.129654 248.440068 
+    <path d="M 165.730423 248.440068
+L 257.129654 248.440068
 " clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 257.129654 248.440068 
-L 257.129654 65.641606 
+    <path d="M 257.129654 248.440068
+L 257.129654 65.641606
 " clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 257.129654 65.641606 
-L 165.730423 248.440068 
+    <path d="M 257.129654 65.641606
+L 165.730423 248.440068
 " clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 245.247754 248.440068 
-L 245.247754 236.558168 
-L 257.129654 236.558168 
+    <path d="M 245.247754 248.440068
+L 245.247754 236.558168
+L 257.129654 236.558168
 " clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #697480; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <g id="patch_2">
-     <path d="M 206.652538 255.400068 
-L 216.207538 255.400068 
-L 216.207538 241.480068 
-L 206.652538 241.480068 
+     <path d="M 206.652538 255.400068
+L 216.207538 255.400068
+L 216.207538 241.480068
+L 206.652538 241.480068
 z
 " style="fill: #ffffff"/>
     </g>
@@ -62,10 +62,10 @@ z
    </g>
    <g id="text_2">
     <g id="patch_3">
-     <path d="M 252.352154 164.000837 
-L 261.907154 164.000837 
-L 261.907154 150.080837 
-L 252.352154 150.080837 
+     <path d="M 252.352154 164.000837
+L 261.907154 164.000837
+L 261.907154 150.080837
+L 252.352154 150.080837
 z
 " style="fill: #ffffff"/>
     </g>
@@ -73,10 +73,10 @@ z
    </g>
    <g id="text_3">
     <g id="patch_4">
-     <path d="M 201.470038 166.102243 
-L 221.390038 166.102243 
-L 221.390038 147.97943 
-L 201.470038 147.97943 
+     <path d="M 201.470038 166.102243
+L 221.390038 166.102243
+L 221.390038 147.97943
+L 201.470038 147.97943
 z
 " style="fill: #ffffff"/>
     </g>

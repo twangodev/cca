@@ -20,35 +20,35 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 288 
-L 720 288 
-L 720 0 
-L 0 0 
+   <path d="M 0 288
+L 720 288
+L 720 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 179.70012 234.027112 
-L 123.912368 80.751524 
+    <path d="M 179.70012 234.027112
+L 123.912368 80.751524
 " clip-path="url(#p00eb8e9909)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 123.912368 80.751524 
-L 190.254274 194.638474 
+    <path d="M 123.912368 80.751524
+L 190.254274 194.638474
 " clip-path="url(#p00eb8e9909)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 190.254274 194.638474 
-L 179.70012 234.027112 
+    <path d="M 190.254274 194.638474
+L 179.70012 234.027112
 " clip-path="url(#p00eb8e9909)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <g id="patch_2">
-     <path d="M 143.211244 164.349318 
-L 160.401244 164.349318 
-L 160.401244 150.429318 
-L 143.211244 150.429318 
+     <path d="M 143.211244 164.349318
+L 160.401244 164.349318
+L 160.401244 150.429318
+L 143.211244 150.429318
 z
 " style="fill: #ffffff"/>
     </g>
@@ -56,10 +56,10 @@ z
    </g>
    <g id="text_2">
     <g id="patch_3">
-     <path d="M 176.382197 221.292793 
-L 193.572197 221.292793 
-L 193.572197 207.372793 
-L 176.382197 207.372793 
+     <path d="M 176.382197 221.292793
+L 193.572197 221.292793
+L 193.572197 207.372793
+L 176.382197 207.372793
 z
 " style="fill: #ffffff"/>
     </g>
@@ -75,12 +75,12 @@ z
     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="190.356219" y="197.653716" transform="rotate(-0 190.356219 197.653716)">C</text>
    </g>
    <g id="patch_4">
-    <path d="M 179.70012 269.540562 
-Q 179.70012 158.993276 179.70012 49.564023 
+    <path d="M 179.70012 269.540562
+Q 179.70012 158.993276 179.70012 49.564023
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
-    <path d="M 177.30012 54.364023 
-L 179.70012 49.564023 
-L 182.10012 54.364023 
+    <path d="M 177.30012 54.364023
+L 179.70012 49.564023
+L 182.10012 54.364023
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
    </g>
    <g id="text_6">
@@ -128,18 +128,18 @@ L 182.10012 54.364023
   </g>
   <g id="axes_2">
    <g id="line2d_4">
-    <path d="M 535.202615 234.027112 
-L 479.414864 80.751524 
+    <path d="M 535.202615 234.027112
+L 479.414864 80.751524
 " clip-path="url(#pbc403d94d4)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
-    <path d="M 479.414864 80.751524 
-L 545.756769 194.638474 
+    <path d="M 479.414864 80.751524
+L 545.756769 194.638474
 " clip-path="url(#pbc403d94d4)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
-    <path d="M 545.756769 194.638474 
-L 535.202615 234.027112 
+    <path d="M 545.756769 194.638474
+L 535.202615 234.027112
 " clip-path="url(#pbc403d94d4)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="text_11">
@@ -152,12 +152,12 @@ L 535.202615 234.027112
     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="545.858714" y="197.653716" transform="rotate(-0 545.858714 197.653716)">C</text>
    </g>
    <g id="patch_5">
-    <path d="M 545.756769 221.996151 
-Q 545.756769 135.917231 545.756769 50.956345 
+    <path d="M 545.756769 221.996151
+Q 545.756769 135.917231 545.756769 50.956345
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
-    <path d="M 543.356769 55.756345 
-L 545.756769 50.956345 
-L 548.156769 55.756345 
+    <path d="M 543.356769 55.756345
+L 545.756769 50.956345
+L 548.156769 55.756345
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
    </g>
    <g id="text_14">

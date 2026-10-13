@@ -20,19 +20,19 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 309.6 
-L 446.4 309.6 
-L 446.4 0 
-L 0 0 
+   <path d="M 0 309.6
+L 446.4 309.6
+L 446.4 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 3.00024 305.780802 
-L 443.39976 305.780802 
-L 443.39976 27.94199 
-L 3.00024 27.94199 
+    <path d="M 3.00024 305.780802
+L 443.39976 305.780802
+L 443.39976 27.94199
+L 3.00024 27.94199
 z
 " style="fill: #ffffff"/>
    </g>
@@ -40,8 +40,8 @@ z
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="me339d80502" d="M 0 0 
-L 0 3.5 
+       <path id="me339d80502" d="M 0 0
+L 0 3.5
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
@@ -130,8 +130,8 @@ L 0 3.5
     <g id="ytick_1">
      <g id="line2d_9">
       <defs>
-       <path id="m3fdc132fe5" d="M 0 0 
-L -3.5 0 
+       <path id="m3fdc132fe5" d="M 0 0
+L -3.5 0
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
@@ -197,23 +197,23 @@ L -3.5 0
     </g>
    </g>
    <g id="line2d_15">
-    <path d="M 137.034877 271.05095 
-L 163.841804 246.740054 
-L 182.989609 229.375128 
-L 202.137414 201.591247 
-L 221.285219 177.280351 
-L 236.603464 166.861396 
-L 259.58083 166.861396 
+    <path d="M 137.034877 271.05095
+L 163.841804 246.740054
+L 182.989609 229.375128
+L 202.137414 201.591247
+L 221.285219 177.280351
+L 236.603464 166.861396
+L 259.58083 166.861396
 " clip-path="url(#pbf32d813e8)" style="fill: none; stroke: #2563eb; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
-    <path d="M 213.626097 305.780802 
-L 213.626097 27.94199 
+    <path d="M 213.626097 305.780802
+L 213.626097 27.94199
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 3.00024 271.05095 
-L 443.39976 271.05095 
+    <path d="M 3.00024 271.05095
+L 443.39976 271.05095
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_17">

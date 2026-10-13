@@ -20,25 +20,25 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 288 
-L 360 288 
-L 360 0 
-L 0 0 
+   <path d="M 0 288
+L 360 288
+L 360 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 169.173333 241.639626 
-L 277.44 153.146168 
-L 169.173333 64.65271 
-L 60.906667 153.146168 
-L 169.173333 241.639626 
+    <path d="M 169.173333 241.639626
+L 277.44 153.146168
+L 169.173333 64.65271
+L 60.906667 153.146168
+L 169.173333 241.639626
 " clip-path="url(#p330aa0bff8)" style="fill: none; stroke: #245b8a; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 223.306667 197.392897 
-L 60.906667 153.146168 
+    <path d="M 223.306667 197.392897
+L 60.906667 153.146168
 " clip-path="url(#p330aa0bff8)" style="fill: none; stroke: #ab423d; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="text_1">
@@ -62,12 +62,12 @@ L 60.906667 153.146168
     <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="96.093333" y="204.675422" transform="rotate(-0 96.093333 204.675422)">90 ft</text>
    </g>
    <g id="patch_2">
-    <path d="M 227.5621 193.914652 
-Q 246.314272 178.58727 264.200786 163.967447 
+    <path d="M 227.5621 193.914652
+Q 246.314272 178.58727 264.200786 163.967447
 " style="fill: none; stroke: #245b8a; stroke-linecap: round"/>
-    <path d="M 259.401722 165.04864 
-L 264.200786 163.967447 
-L 262.186302 168.455415 
+    <path d="M 259.401722 165.04864
+L 264.200786 163.967447
+L 262.186302 168.455415
 " style="fill: none; stroke: #245b8a; stroke-linecap: round"/>
    </g>
    <g id="text_6">

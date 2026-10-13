@@ -20,41 +20,41 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 288 
-L 432 288 
-L 432 0 
-L 0 0 
+   <path d="M 0 288
+L 432 288
+L 432 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 210.153137 90.104341 
-L 119.812432 240.456523 
+    <path d="M 210.153137 90.104341
+L 119.812432 240.456523
 " clip-path="url(#p53adab95d1)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 119.812432 240.456523 
-L 310.387926 150.331478 
+    <path d="M 119.812432 240.456523
+L 310.387926 150.331478
 " clip-path="url(#p53adab95d1)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 310.387926 150.331478 
-L 210.153137 90.104341 
+    <path d="M 310.387926 150.331478
+L 210.153137 90.104341
 " clip-path="url(#p53adab95d1)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 204.130424 100.12782 
-L 214.153903 106.150533 
-L 220.176616 96.127055 
+    <path d="M 204.130424 100.12782
+L 214.153903 106.150533
+L 220.176616 96.127055
 " clip-path="url(#p53adab95d1)" style="fill: none; stroke: #697480; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <g id="patch_2">
-     <path d="M 156.387785 172.240432 
-L 173.577785 172.240432 
-L 173.577785 158.320432 
-L 156.387785 158.320432 
+     <path d="M 156.387785 172.240432
+L 173.577785 172.240432
+L 173.577785 158.320432
+L 156.387785 158.320432
 z
 " style="fill: #ffffff"/>
     </g>
@@ -62,46 +62,46 @@ z
    </g>
    <g id="text_2">
     <g id="patch_3">
-     <path d="M 251.675532 127.177909 
-L 268.865532 127.177909 
-L 268.865532 113.257909 
-L 251.675532 113.257909 
+     <path d="M 251.675532 127.177909
+L 268.865532 127.177909
+L 268.865532 113.257909
+L 251.675532 113.257909
 z
 " style="fill: #ffffff"/>
     </g>
     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="260.270532" y="123.335097" transform="rotate(-0 260.270532 123.335097)">30</text>
    </g>
    <g id="patch_4">
-    <path d="M 210.153137 96.679302 
-Q 210.153137 72.953894 210.153137 50.346521 
+    <path d="M 210.153137 96.679302
+Q 210.153137 72.953894 210.153137 50.346521
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
-    <path d="M 207.753137 55.146521 
-L 210.153137 50.346521 
-L 212.553137 55.146521 
+    <path d="M 207.753137 55.146521
+L 210.153137 50.346521
+L 212.553137 55.146521
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
    </g>
    <g id="text_3">
     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #697480" x="210.153137" y="42.939649" transform="rotate(-0 210.153137 42.939649)">N</text>
    </g>
    <g id="patch_5">
-    <path d="M 119.812432 248.590647 
-Q 119.812432 220.186798 119.812432 192.900983 
+    <path d="M 119.812432 248.590647
+Q 119.812432 220.186798 119.812432 192.900983
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
-    <path d="M 117.412432 197.700983 
-L 119.812432 192.900983 
-L 122.212432 197.700983 
+    <path d="M 117.412432 197.700983
+L 119.812432 192.900983
+L 122.212432 197.700983
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
    </g>
    <g id="text_4">
     <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #697480" x="119.812432" y="184.716433" transform="rotate(-0 119.812432 184.716433)">N</text>
    </g>
    <g id="patch_6">
-    <path d="M 310.387926 158.465602 
-Q 310.387926 130.061753 310.387926 102.775938 
+    <path d="M 310.387926 158.465602
+Q 310.387926 130.061753 310.387926 102.775938
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
-    <path d="M 307.987926 107.575938 
-L 310.387926 102.775938 
-L 312.787926 107.575938 
+    <path d="M 307.987926 107.575938
+L 310.387926 102.775938
+L 312.787926 107.575938
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
    </g>
    <g id="text_5">

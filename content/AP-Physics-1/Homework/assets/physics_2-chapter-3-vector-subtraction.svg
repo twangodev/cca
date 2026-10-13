@@ -20,32 +20,32 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 309.6 
-L 446.4 309.6 
-L 446.4 0 
-L 0 0 
+   <path d="M 0 309.6
+L 446.4 309.6
+L 446.4 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 273.111946 242.879904 
-L 167.416061 78.464083 
+    <path d="M 273.111946 242.879904
+L 167.416061 78.464083
 " clip-path="url(#p563ac39e9b)" style="fill: none; stroke: #111827; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 273.111946 242.879904 
-L 402.295805 213.519936 
+    <path d="M 273.111946 242.879904
+L 402.295805 213.519936
 " clip-path="url(#p563ac39e9b)" style="fill: none; stroke: #111827; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 167.416061 78.464083 
-L 38.232202 107.824051 
+    <path d="M 167.416061 78.464083
+L 38.232202 107.824051
 " clip-path="url(#p563ac39e9b)" style="fill: none; stroke: #16a34a; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 273.111946 242.879904 
-L 38.232202 107.824051 
+    <path d="M 273.111946 242.879904
+L 38.232202 107.824051
 " clip-path="url(#p563ac39e9b)" style="fill: none; stroke: #dc2626; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="text_1">

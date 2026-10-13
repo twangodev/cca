@@ -20,41 +20,41 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 288 
-L 432 288 
-L 432 0 
-L 0 0 
+   <path d="M 0 288
+L 432 288
+L 432 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 221.762125 238.902757 
-L 118.653657 86.038165 
+    <path d="M 221.762125 238.902757
+L 118.653657 86.038165
 " clip-path="url(#pe32f6ae7c8)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 118.653657 86.038165 
-L 307.748458 180.904243 
+    <path d="M 118.653657 86.038165
+L 307.748458 180.904243
 " clip-path="url(#pe32f6ae7c8)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 307.748458 180.904243 
-L 221.762125 238.902757 
+    <path d="M 307.748458 180.904243
+L 221.762125 238.902757
 " clip-path="url(#pe32f6ae7c8)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 213.169753 226.164041 
-L 225.908469 217.571668 
-L 234.500841 230.310384 
+    <path d="M 213.169753 226.164041
+L 225.908469 217.571668
+L 234.500841 230.310384
 " clip-path="url(#pe32f6ae7c8)" style="fill: none; stroke: #697480; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <g id="patch_2">
-     <path d="M 161.612891 169.430461 
-L 178.802891 169.430461 
-L 178.802891 155.510461 
-L 161.612891 155.510461 
+     <path d="M 161.612891 169.430461
+L 178.802891 169.430461
+L 178.802891 155.510461
+L 161.612891 155.510461
 z
 " style="fill: #ffffff"/>
     </g>
@@ -62,10 +62,10 @@ z
    </g>
    <g id="text_2">
     <g id="patch_3">
-     <path d="M 256.160292 216.8635 
-L 273.350292 216.8635 
-L 273.350292 202.9435 
-L 256.160292 202.9435 
+     <path d="M 256.160292 216.8635
+L 273.350292 216.8635
+L 273.350292 202.9435
+L 256.160292 202.9435
 z
 " style="fill: #ffffff"/>
     </g>
@@ -93,12 +93,12 @@ z
     </g>
    </g>
    <g id="patch_4">
-    <path d="M 221.762125 267.633667 
-Q 221.762125 177.440366 221.762125 88.365099 
+    <path d="M 221.762125 267.633667
+Q 221.762125 177.440366 221.762125 88.365099
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
-    <path d="M 219.362125 93.165099 
-L 221.762125 88.365099 
-L 224.162125 93.165099 
+    <path d="M 219.362125 93.165099
+L 221.762125 88.365099
+L 224.162125 93.165099
 " style="fill: none; stroke: #697480; stroke-linecap: round"/>
    </g>
    <g id="text_6">
