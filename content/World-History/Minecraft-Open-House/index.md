@@ -1,6 +1,8 @@
 # Minecraft Open House
 
-## Contents
+Lighthouse of Alexandria project: original planning and writing, with labeled historical review notes and links to archaeological evidence.
 
-- [[essay|Open House History Project: The Lighthouse of Alexandria]]
-- [[outline|Outline: The Lighthouse of Alexandria Minecraft Project]]
+- [[outline|Project outline and assignment questions]]
+- [[essay|Original essay and historical corrections]]
+- [[../egypt-pyramids|Related architecture assignment: Egyptian pyramids]]
+- [[../README|World History]]

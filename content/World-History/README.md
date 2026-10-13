@@ -6,13 +6,21 @@ title: "World History"
 
 Sophomore Year · California Crosspoint Academy
 
-## Notes
+Personal coursework and study notes. Original answers and essays remain visible; labeled review notes distinguish corrections, missing context and the course’s theological interpretations.
 
-- [[alliance-activity|Topic 5.1: World War I Begins]]
-- [[Civic-Discussion/index|Civic Discussion]]
-- [[classical-greek-essay|Classical Greek Essay]]
-- [[egypt-pyramids|Egypt Pyramids]]
-- [[government-debate|Government Debate Graphic Organizer]]
-- [[medival-period-government-influence|How the Medieval Period influenced Modern Government]]
-- [[Minecraft-Open-House/index|Minecraft Open House]]
-- [[semester-1-2-questions|Semester 1-2 Questions]]
+## Study and class activities
+
+- [[semester-1-2-questions|Semester 1–2 study bank: 1,359 recorded questions]]
+- [[alliance-activity|World War I: alliance worksheet]]
+- [[government-debate|Government debate organizer]]
+
+## Essays and architecture projects
+
+- [[classical-greek-essay|Athens and Sparta comparison essay]]
+- [[medival-period-government-influence|Medieval influences on modern government]]
+- [[egypt-pyramids|Egyptian pyramid image-description assignment]]
+- [[Minecraft-Open-House/index|Lighthouse of Alexandria: Minecraft open-house project]]
+
+## Presentations
+
+- [[Civic-Discussion/index|Civic discussion: Lenin biography presentation]]

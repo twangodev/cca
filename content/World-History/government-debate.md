@@ -1,5 +1,9 @@
 # Government Debate Graphic Organizer
 
+Debate organizer supporting democracy. The lists preserve the original arguments and rhetoric; they are talking points to evaluate, not universal descriptions of every government of each type.
+
+## Original coursework
+
 Support: Democracy
 
 ## Advantages of Democracy 
@@ -51,3 +55,17 @@ Support: Democracy
 - Since One person controls the entire country, they can force the people to do certain things by controlling the information, basically the tyrants can force everything on their will.
 - Though, realistically people won't have much resources to support themselves and the dictator has all the power, therefore the tyrant will become desired from physical necessity.
 
+## Review notes
+
+> [!note] Reviewing the debate claims
+> A democracy can include constitutional protections for minorities; a simple majority need not have unrestricted power. A constitutional monarchy can have elections, a parliament and legal limits on the monarch. Oligarchy does not inherently grant women power, and democracy is not defined by poor leadership or inefficient vote collection. Treat these bullets as claims that would need examples and evidence in a debate.
+>
+> For a concrete comparison, the United Kingdom is a constitutional monarchy in which legislative power rests with Parliament and the monarch has constitutional duties. [Royal Household: monarchy and constitution](https://www.royal.uk/the-role-of-the-monarchy)
+
+The final tyranny bullet is unclear in the original: “the tyrant will become desired from physical necessity.” No intended argument has been invented to complete or replace it.
+
+## Related notes
+
+- [[classical-greek-essay|Athens and Sparta: comparison essay]]
+- [[medival-period-government-influence|Medieval influences on government]]
+- [[README|World History]]
