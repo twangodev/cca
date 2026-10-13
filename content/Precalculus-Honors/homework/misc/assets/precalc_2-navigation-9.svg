@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="288pt" viewBox="0 0 432 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 288 
+L 432 288 
+L 432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 130.497494 255.073883 
+L 130.497494 61.325203 
+" clip-path="url(#p1076f960de)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 130.497494 61.325203 
+L 294.320296 255.073883 
+" clip-path="url(#p1076f960de)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 294.320296 255.073883 
+L 130.497494 255.073883 
+" clip-path="url(#p1076f960de)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 145.03292 255.073883 
+L 145.03292 240.538457 
+L 130.497494 240.538457 
+" clip-path="url(#p1076f960de)" style="fill: none; stroke: #697480; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 112.360619 165.159543 
+L 148.634369 165.159543 
+L 148.634369 151.239543 
+L 112.360619 151.239543 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="130.497494" y="161.31673" transform="rotate(-0 130.497494 161.31673)">226.6</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 208.264207 165.159543 
+L 216.553582 165.159543 
+L 216.553582 151.239543 
+L 208.264207 151.239543 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="212.408895" y="161.31673" transform="rotate(-0 212.408895 161.31673)">?</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 194.27202 262.033883 
+L 230.54577 262.033883 
+L 230.54577 248.113883 
+L 194.27202 248.113883 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="212.408895" y="258.19107" transform="rotate(-0 212.408895 258.19107)">191.6</text>
+   </g>
+   <g id="text_4">
+    <!-- $A_1$ -->
+    <g transform="translate(123.580245 258.148319)">
+     <text>
+      <tspan x="0" y="-0.25" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">A</tspan>
+      <tspan x="8.208984" y="1.549994" style="font-size: 8.4px; font-family: 'DejaVu Sans'">1</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- $A_2$ -->
+    <g transform="translate(123.580245 64.399639)">
+     <text>
+      <tspan x="0" y="-0.25" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">A</tspan>
+      <tspan x="8.208984" y="1.549994" style="font-size: 8.4px; font-family: 'DejaVu Sans'">2</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="294.363047" y="258.148319" transform="rotate(-0 294.363047 258.148319)">A</text>
+   </g>
+   <g id="text_7">
+    <!-- $\theta$ -->
+    <g transform="translate(258.751253 244.813582)">
+     <text>
+      <tspan x="0" y="-0.78125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">θ</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="216" y="13.94199" transform="rotate(-0 216 13.94199)">9: distance triangle</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1076f960de">
+   <rect x="96.296491" y="19.94199" width="239.407018" height="265.05777"/>
+  </clipPath>
+ </defs>
+</svg>

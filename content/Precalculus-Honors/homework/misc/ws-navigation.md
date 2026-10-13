@@ -102,8 +102,8 @@ The sketch labels $B,S,A$ along one line and $SF$ perpendicular to it. The work 
 
 $$\sin(35^\circ50')=\frac{AF}{5},\qquad AF=5\sin(35^\circ50')=\boxed{2.927\text{ mi}}.$$
 
-> [!note] Diagram label
-> If $AF$ is the slanted hypotenuse as drawn, the opposite leg would be $SF$. The missing prompt is needed to identify the intended segment; “AF” is retained from the student’s equation.
+> [!note] Review clarification
+> The earlier conversion questioned this segment identification. The source bracket gives $BA=5$, and the written angles $\angle B=35^\circ50'$ and $\angle A=54^\circ10'$ sum to $90^\circ$. Thus $\triangle BAF$ is right at $F$, $BA$ is its hypotenuse, and $AF$ is opposite $\angle B$. The student's recorded $AF=5\sin(35^\circ50')\approx2.927$ miles is consistent with this construction; $SF$ is the altitude.
 
 ## 63
 
@@ -124,27 +124,47 @@ The written sum is $180+45+63$, with a boxed answer **208**.
 
 **b.** The right-isosceles triangle is labeled $a,a,a\sqrt2$, followed by $400\sqrt2$ and the boxed time $\boxed{\sqrt2\text{ hours}}$.
 
-## Original diagrams
+## Vector diagrams
 
-![[assets/ws-navigation-q5-bearing-triangle.jpg]]
+![[assets/precalc_2-navigation-5.svg]]
 
-![[assets/ws-navigation-q7-observation-triangle.jpg]]
+Triangle redrawn from the source lengths and vertex labels; $\theta$ remains at $L$.
 
-![[assets/ws-navigation-q61-right-triangle.jpg]]
+![[assets/precalc_2-navigation-7.svg]]
 
-![[assets/ws-navigation-q9-distance-triangle.jpg]]
+Labeled observation triangle; the drawn side 3.3 is preserved alongside the existing clarification of the equation’s numerator.
 
-![[assets/ws-navigation-q11-bearing.jpg]]
+![[assets/precalc_2-navigation-61.svg]]
 
-![[assets/ws-navigation-q62-angles.jpg]]
+Source lengths, right angle, north reference, and written angle labels reproduced.
 
-![[assets/ws-navigation-q63-distance.jpg]]
+![[assets/precalc_2-navigation-9.svg]]
 
-![[assets/ws-navigation-q64-equal-legs.jpg]]
+Right triangle redrawn using the supplied lengths.
 
-![[assets/ws-navigation-q13-speed-triangle.jpg]]
+![[assets/precalc_2-navigation-11.svg]]
 
-![[assets/ws-navigation-q15-right-angle.jpg]]
+Source triangle with legs 45 and 30 and its bearing-angle annotations. This preserves the construction; it does not resolve the invalid quadrant-bearing answer identified above.
+
+![[assets/precalc_2-navigation-62.svg]]
+
+Vector reconstruction from the source angle labels and the bracket $BA=5$. Both the full triangle’s right angle at $F$ and the altitude’s right angle at $S$ are marked.
+
+![[assets/precalc_2-navigation-63.svg]]
+
+Vector construction of the perpendicular 180- and 270-distance legs, preserving the source’s direction annotations.
+
+![[assets/precalc_2-navigation-64.svg]]
+
+Equal-leg construction with the source’s north references and angle labels. The original arithmetic correction (288 rather than 208) remains above.
+
+![[assets/precalc_2-navigation-13.svg]]
+
+Source speed triangle with the stated side, right angle, 75° interior angle, 285° direction, and half-hour annotation.
+
+![[assets/precalc_2-navigation-15.svg]]
+
+Perpendicular legs generated from the written lengths and source bearings; the third side is the distance sought.
 
 ## Original work
 

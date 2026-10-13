@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="288pt" viewBox="0 0 432 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 288 
+L 432 288 
+L 432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 165.730423 248.440068 
+L 257.129654 248.440068 
+" clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 257.129654 248.440068 
+L 257.129654 65.641606 
+" clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 257.129654 65.641606 
+L 165.730423 248.440068 
+" clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #1667a8; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 245.247754 248.440068 
+L 245.247754 236.558168 
+L 257.129654 236.558168 
+" clip-path="url(#p6eb5ffb3d6)" style="fill: none; stroke: #697480; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 206.652538 255.400068 
+L 216.207538 255.400068 
+L 216.207538 241.480068 
+L 206.652538 241.480068 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="211.430038" y="251.557255" transform="rotate(-0 211.430038 251.557255)">1</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 252.352154 164.000837 
+L 261.907154 164.000837 
+L 261.907154 150.080837 
+L 252.352154 150.080837 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="257.129654" y="160.158024" transform="rotate(-0 257.129654 160.158024)">2</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 201.470038 166.102243 
+L 221.390038 166.102243 
+L 221.390038 147.97943 
+L 201.470038 147.97943 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <!-- $\sqrt{5}$ -->
+    <g transform="translate(202.430038 162.25943)">
+     <text>
+      <tspan x="0" y="-2.655" style="font-size: 6.858351px; font-family: 'STIXSizeOneSym'">√</tspan>
+      <tspan x="8.733902" y="-0.5" style="font-size: 12px; font-family: 'DejaVu Sans'">5</tspan>
+     </text>
+     <rect x="7.233902" y="-14.25" width="10.634766" height="0.75"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- $\theta$ -->
+    <g transform="translate(188.580231 239.300144)">
+     <text>
+      <tspan x="0" y="-0.78125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">θ</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="216" y="13.94199" transform="rotate(-0 216 13.94199)">60: rotation reference triangle</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6eb5ffb3d6">
+   <rect x="129.170731" y="19.94199" width="173.658539" height="265.05777"/>
+  </clipPath>
+ </defs>
+</svg>

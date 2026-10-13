@@ -80,11 +80,15 @@ DNE means “does not exist.” Without the corresponding prompts these answers 
 
 ## 27 and 28. Continuity sketches
 
-![[assets/hw-limits-1-1-q27-continuity.jpg|Question 27: a curve meeting a line, with a jump at the right endpoint]]
+![[assets/precalc_2-continuity-27.svg]]
+
+Schematic of the student’s curve, joining line, and jump at $x=4$. Closed/open markers and continuation arrows are preserved. Vertical heights and the unlabeled join position are schematic, not inferred numerical values.
 
 Student's interval: $c\in(-\infty,4)\cup(4,\infty)$.
 
-![[assets/hw-limits-1-1-q28-continuity.jpg|Question 28: joined curved pieces with a discontinuity at pi]]
+![[assets/precalc_2-continuity-28.svg]]
+
+Schematic tracing of the original shape, with the two different values at $x=\pi$ and the finite open right endpoint preserved. Unlabeled vertical heights and the exact right-endpoint coordinate remain unspecified.
 
 Student's interval: $c\in(-\infty,\pi)\cup(\pi,\infty)$.
 
