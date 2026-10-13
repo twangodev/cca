@@ -48,7 +48,9 @@ $$f(x)=\frac{x^4}{4}+\frac34.$$
 
 ## 48 — Sketch
 
-![[../assets/diagrams/HW3.9-antiderivative-sketch.jpg|Original sketch for problem 48]]
+![[../assets/diagrams/ab-home-5-hw3-9-48.svg|hw3 9 48]]
+
+Qualitative redraw preserving the source curve rising from the horizontal axis, flattening near a maximum, then decreasing and leveling off above the axis. No function or scale is inferred.
 
 No function, scale, or problem statement accompanies this sketch.
 

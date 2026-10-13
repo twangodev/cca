@@ -1,6 +1,6 @@
 # HW 1.8B — Domains, continuity, and the IVT
 
-Handwritten homework, reviewed against every source page. Numbering follows the original; textbook prompts not written on these pages are not reconstructed.
+Handwritten homework, reviewed against every source page. [[../assets/HW1.8B.pdf|Original pages]]. Numbering follows the original; textbook prompts not written on these pages are not reconstructed.
 
 ## 26. $G(x)=\frac{x^2+1}{2x^2-x-1}$
 
@@ -31,7 +31,9 @@ Each sine and cosine function is continuous everywhere. By composition, $F$ is c
 
 **Original answer:** discontinuities at $(\pi/2+\pi k)^2$ and when $x<0$.
 
-![[../assets/diagrams/hw1-8b-tangent-square-root.png]]
+![[../assets/diagrams/ab-home-5-hw1-8b-tangent-square-root.svg|hw1 8b tangent square root]]
+
+Plot generated from $y=\tan\sqrt{x}$, showing the first two vertical asymptotes.
 
 > [!tip] Domain clarification
 > Negative $x$ are outside the real domain. On $[0,\infty)$, the excluded points are $(\pi/2+k\pi)^2$ for integers $k\ge0$. The function is continuous wherever it is defined, including right-continuity at $0$.
@@ -50,7 +52,9 @@ The source checks continuity within each piece, then checks $\sin(\pi/4)=\cos(\p
 
 ## 42. Piecewise graph
 
-![[../assets/diagrams/hw1-8b-piecewise-sketch-42.png]]
+![[../assets/diagrams/ab-home-5-hw1-8b-piecewise-42.svg|hw1 8b piecewise 42]]
+
+Schematic redraw preserving the source branches and the open/filled endpoints at $x=4$. Only that labeled horizontal location is calibrated; the remaining shape has no supplied formula or scale.
 
 **Original answer:** “Discontinuous at 4, right.” The textbook prompt is absent; the sketch and this wording are preserved without reconstructing the requested one-sided classification.
 
@@ -64,7 +68,9 @@ $$4c+4=8-2c,\qquad6c=4,\qquad c=\frac23.$$
 
 ## 50. Two IVT sketches (additional work)
 
-![[../assets/diagrams/hw1-8b-ivt-counterexample-50.png]]
+![[../assets/diagrams/ab-home-5-hw1-8b-ivt-sketches.svg|hw1 8b ivt sketches]]
+
+Qualitative redraw of both source sketches. The dashed line is an intermediate height; the disconnected strokes and their endpoint markings are preserved. No formula is inferred.
 
 The source contains two sketches with filled endpoints at heights $1$ and $3$ and a dashed intermediate horizontal line. The full question and a readable written conclusion are absent; several lines below are crossed out.
 

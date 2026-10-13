@@ -88,19 +88,33 @@ $$V=\pi\int_{(-1+\sqrt5)/2}^1(1-\sqrt y)^2dy+\pi\int_0^{(-1+\sqrt5)/2}y^2dy\appr
 
 Related: [[HW5.2A.md|disk volumes]], [[HW5.2C.md|shifted-axis volume practice]].
 
-## Original sketches and visual work
+## Generated regions
 
-These crops preserve the source diagrams and any visual annotations that accompany the transcribed work. The printable PDF remains linked above.
+These vector plots show the planar regions encoded by the written washer integrals. Perspective outlines of the rotated solids and the original visual annotations remain in the printable PDF linked above. They do not establish the missing textbook prompts.
 
-![[../assets/diagrams/hw5-2b-problem-8-washer-region.jpg|problem 8 washer region]]
+![[../assets/diagrams/ab-home-5-hw5-2b-8.svg|hw5 2b 8]]
 
-![[../assets/diagrams/hw5-2b-problem-14-trigonometric-washers.jpg|problem 14 trigonometric washers]]
+Generated planar region from the written functions, integration limits, and washer radii. The dashed rotation axis is encoded by those radii; the absent textbook prompt has not been reconstructed. Original perspective sketches remain in the linked PDF.
 
-![[../assets/diagrams/hw5-2b-problem-10-y-axis-washers.jpg|problem 10 y axis washers]]
+![[../assets/diagrams/ab-home-5-hw5-2b-14.svg|hw5 2b 14]]
 
-![[../assets/diagrams/hw5-2b-problem-16-shifted-axis-region.jpg|problem 16 shifted axis region]]
+Generated planar region from the written functions, integration limits, and washer radii. The dashed rotation axis is encoded by those radii; the absent textbook prompt has not been reconstructed. Original perspective sketches remain in the linked PDF.
 
-![[../assets/diagrams/hw5-2b-problem-12-cubic-washers.jpg|problem 12 cubic washers]]
+![[../assets/diagrams/ab-home-5-hw5-2b-10.svg|hw5 2b 10]]
 
-![[../assets/diagrams/hw5-2b-problem-18-piecewise-washers.jpg|problem 18 piecewise washers]]
+Generated planar region from the written functions, integration limits, and washer radii. The dashed rotation axis is encoded by those radii; the absent textbook prompt has not been reconstructed. Original perspective sketches remain in the linked PDF.
+
+![[../assets/diagrams/ab-home-5-hw5-2b-16.svg|hw5 2b 16]]
+
+Generated planar region from the written functions, integration limits, and washer radii. The dashed rotation axis is encoded by those radii; the absent textbook prompt has not been reconstructed. Original perspective sketches remain in the linked PDF.
+
+![[../assets/diagrams/ab-home-5-hw5-2b-12.svg|hw5 2b 12]]
+
+Generated planar region from the written functions, integration limits, and washer radii. The dashed rotation axis is encoded by those radii; the absent textbook prompt has not been reconstructed. Original perspective sketches remain in the linked PDF.
+
+![[../assets/diagrams/ab-home-5-hw5-2b-18.svg|hw5 2b 18]]
+
+Both pieces of the integral are shaded: the rectangle $0\le y\le2$, $2\le x\le4$, and the upper region $2\le y\le4$, $y\le x\le4$. The dotted line marks the integration split at $y=2$; rotation is about the dashed line $x=1$.
+
+Generated planar region from the written functions, integration limits, and washer radii. The dashed rotation axis is encoded by those radii; the absent textbook prompt has not been reconstructed. Original perspective sketches remain in the linked PDF.
 

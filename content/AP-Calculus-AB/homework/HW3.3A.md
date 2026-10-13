@@ -68,15 +68,19 @@ The second derivative is $f''(x)=-12x+6$; $f''(0)>0$ and $f''(1)<0$, confirming 
 
 **Original preference:** “1st derivative test is better as it doesn't require getting 2nd derivative.” This is a comment about the work required here, rather than a claim that one test is always preferable.
 
-## 20(a). Original curve sketch
+## 20(a). Curve sketch
 
-![[../assets/diagrams/hw3-3a-20-curve.jpg|Problem 20a curve and asymptote sketch]]
+![[../assets/diagrams/ab-home-5-hw3-3a-20.svg|hw3 3a 20]]
+
+Qualitative redraw of the decreasing source curve and dashed horizontal guide. The guide height, axis scale, and function are unspecified.
 
 No original function or prompt is supplied.
 
-## 22. Original curve sketch
+## 22. Curve sketch
 
-![[../assets/diagrams/hw3-3a-22-curve.jpg|Problem 22 branches and asymptote sketch]]
+![[../assets/diagrams/ab-home-5-hw3-3a-22.svg|hw3 3a 22]]
+
+Qualitative redraw preserving the two branches, left-branch endpoint, and dashed horizontal guide. No formula, exact extrema, or calibrated scale is inferred.
 
 No original function or prompt is supplied.
 
