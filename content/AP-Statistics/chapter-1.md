@@ -1,136 +1,69 @@
 # 1: Collecting Data in Reasonable Ways
 
-To begin statistics, you first must ask question about a population, then collect data
+Begin with a question about a **population**, then collect data from that population or a sample.
 
-## Collecting Data
+## Types of studies
 
-### Types of Studies
+- **Experiment:** researchers deliberately impose treatments and observe responses.
+- **Observational study:** researchers observe or survey without assigning treatments. A simulation models a chance process; it is not automatically an observational study of people.
 
-#### Experimental
+## Population, sample, parameter, statistic
 
-Experimental studies comprise of experiments. Typical features of an experimental study will comprise of control of different conditions, and typically won’t give *******freedom******* to the participants
+A **census** attempts to collect data from every member of the population. It can be costly and can still suffer from undercoverage, nonresponse, or inaccurate answers.
 
-#### Observational
+A **sample** is a subset of the population. Its selection method matters for representativeness.
 
-Examples of observational studies would be polling, surveying, research, or simulations. Typical features of an observational study will comprise of no control, just *********observing*********, and has a sense of freedom
+| Term | Meaning |
+| --- | --- |
+| Parameter | Numerical characteristic of the population |
+| Statistic | Numerical characteristic calculated from a sample |
 
-### Sampling
+> [!warning] Review correction
+> The original tip said a parameter “requires census.” A parameter exists whether or not we know it; a sample statistic can estimate it.
 
-#### Census
+## Sampling methods
 
-Counts everything, take the U.S. Census for example, which gathers statistics (ideally) for every American. Some cons about this sampling method is that it is too resource intensive ******************************************and not cost effective
+| Method | Procedure and cautions |
+| --- | --- |
+| Simple random sample (SRS) | Every possible sample of the specified size has an equal chance of selection. Use a random generator or draw names. Sampling without replacement prevents repeats; a random sample can still be unrepresentative by chance. |
+| Stratified random sample | Divide into strata that are similar within each stratum, then randomly sample from **every** stratum. |
+| Cluster sample | Randomly select whole clusters, then census the members of those selected clusters. Useful clusters resemble small versions of the population; classrooms or communities may be clusters. |
+| Convenience sample | Select whoever is easiest to reach; often systematically unrepresentative. |
+| Systematic sample | Choose a random start, then every $k$th member. A repeating pattern aligned with $k$ can bias the result. |
 
-#### Samples
+## Biases
 
-Therefore, if a census cannot be done, you want to choose a smaller set, known as a sample. Note that it must be representative.
+- **Voluntary response:** people decide whether to participate; those with strong opinions may dominate.
+- **Nonresponse:** selected people do not respond, and respondents may differ from nonrespondents.
+- **Undercoverage:** the sampling frame leaves out part of the population, whether intentionally or unintentionally.
+- **Response bias:** answers are systematically inaccurate because of wording, interviewer effects, social pressure, or other measurement issues.
 
-#### Parameter and Statistics
+## Experimental design
 
-Population Characteristic (Parameter): The number that represents population (the value of the population).
+| Term | Meaning |
+| --- | --- |
+| Treatment | An experimental condition, or combination of factor levels |
+| Explanatory variable | Variable used to explain or predict the response; manipulated in an experiment |
+| Response variable | Outcome measured |
+| Experimental unit | Person or object receiving a treatment |
+| Replication | Apply treatments to enough independent units to assess variation |
+| Confounding | Effects of two variables cannot be separated in the study |
 
-Statistics: The number that represents the sample
+Use **direct control** to keep other conditions similar. Use **random assignment** to distribute uncontrolled differences across treatments.
 
-> [!tip]
-> Parameter requires census, while statistic requires the sample
-
-### Methods for Sampling
-
-#### Simple Random Sample (SRS)
-
-Example: Using a computer as a random number generator, names in a bucket, etc.
-
-Cons: By randomness, you may get similar (homogeneous) people, repeats
-
-> [!warning]
-> Ensure whether you need to include “without replacement”
-
-#### Stratified Random Sample
-
-Group people/objects into “strata” that are homogeneous, then SRS each group.
-
-#### Cluster Sampling
-
-Group people/objects into clusters that are non-homogeneous (choose a group where people/objects may inherently be different, then SRS the cluster, census people within the cluster
-
-Examples would include classroom or community
-
-#### Convenience Sample
-
-A very easy way to sample, but terrible. Consists of using whatever is the most accessible
-
-#### Systematic Sample
-
-Systematically select people (e.g every 10 people)
-
-Isn’t the most ideal as you could possibility of over-represent people
-
-### Biases
-
-#### Voluntary Response Bias
-
-A type of bias which involves volunteering. The problem with this is is that it will often result with samples dominated by strongly opinionated people
-
-#### Non-response Bias
-
-People who aren’t responding might have an affect
-
-#### Undercoverage Bias (Selection Bias)
-
-The way of choosing people intentionally leaves out people
-
-#### Response Bias (Question Wording)
-
-Twisting the truth, framing the question in such manner so that it may result in bias towards specific response(s)
-
-## Experimental Studies
-
-### Experimental Design
-
-#### Terms
-
-Treatments: Experimental Conditions
-
-Explanatory Variable: Variable that is manipulated
-
-Response Variable: Variable which is affected
-
-Experimental Unit: Person/object receiving treatment
-
-Replication: Many experimental units
-
-Confounding Variable: Things that might affect the result
-
-#### Direct Control
-
-Make variables as much as the same as possible (will consist of variables you can control)
-
-Variables you cannot control would go to random assignment to treatments
-
-#### Methods for Assigning Treatments
-
-Completely Randomized Design: Everything is randomized
-
-Randomized Block Design: Assign treatments to units (random within each block) in each block
+- **Completely randomized design:** assign all units randomly to treatment groups.
+- **Randomized block design:** group similar units into blocks, then randomly assign treatments within each block. Blocks resemble strata, but they serve treatment assignment rather than sample selection.
+- **Placebo:** an inactive treatment designed to resemble the active treatment; may provide a control comparison and account for expectation effects.
+- **Single blind:** usually participants do not know which treatment they received; specify who is blinded.
+- **Double blind:** participants and the people interacting with or evaluating them do not know treatment assignments.
 
 > [!tip]
-> Blocks are groups that or homogeneous, like strata
+> Not every experiment can be blinded.
 
-#### Placebo
+## Study conclusions
 
-Treatment that looks real, but should do nothing. This is often, but not always, a form of control group, and is typically used within medicine
+Well-designed randomized experiments can support **cause and effect**. Observational studies establish **association**, with possible confounding.
 
-#### Blinding
+Random **sampling** supports generalization to the sampled population; random **assignment** supports causal comparisons. They answer different questions.
 
-Single Blind: People do not know which treatment they received
-
-Double Blind: People/person giving treatments do not know
-
-> [!tip]
-
-Not all experiments are able to be blind
-
-## Study Conclusions
-
-Experimental Study Conclusion: Cause and Effect relationship, otherwise known as causation
-
-Observational Study Conclusion: Association (correlation)
+Related: [[chapter-2|Displaying data]] · [[S1-Final-Project/s1-report|Typing project]] · [[S2-Final-Project/s2-report|Counting project]]

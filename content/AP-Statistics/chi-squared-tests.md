@@ -1,54 +1,52 @@
-# Chi-Squared Tests 
+# Chi-Squared Tests
 
-## Chi Squared Tests
-
-### Goodness of Fit
-Use when 1 variable, many categories, 1 sample
-
-#### Hypothesis
-
-$h_0:p_1=p_2=p_n...$ or $p_1=..., p_2=..., p_n=...$
-
-$h_a:$ At least $n$ proportions are wrong
-
-#### Conditions
-
-- Expected count $(E) \ge 5$
-- Random or representative
-
-#### Equations
+Chi-square tests compare observed and expected **counts**, not percentages.
 
 $$
-\large
-\chi^2=\Sigma{\frac{(O-E)^2}{E}}
+\chi^2=\sum\frac{(O-E)^2}{E}.
 $$
 
-### Independence
-Use when 2 variables and 1 sample
+Large statistics give evidence against $H_0$; use the upper-tail chi-square probability.
 
-#### Hypothesis
+## Goodness of fit
 
-$h_0:$ Variable 1 and variable two are independent
+Use for one categorical variable in one sample.
 
-$h_a:$ Variable 1 and variable two are dependent
+- $H_0$: category proportions equal the specified values $p_1,\ldots,p_k$, which sum to 1. Equal proportions are only one possible null model.
+- $H_a$: at least one category proportion differs from its specified value.
+- Expected counts: $E_i=np_i$.
+- Degrees of freedom: $k-1$ when the probabilities were specified beforehand and no parameters are fitted.
 
-#### Conditions
-Random or representative, and expected count $(E) \ge 5$
+> [!warning] Review correction
+> The original alternative said “at least $n$ proportions are wrong.” It should say **at least one** differs.
 
-#### Equations
+## Independence
+
+Use for two categorical variables measured on one sample.
+
+- $H_0$: the variables are independent in the population.
+- $H_a$: the variables are associated.
 
 $$
-E=\frac{(\text{row})(\text{column})}{\text{grand total}}
+E_{ij}=\frac{(\text{row total})(\text{column total})}{\text{grand total}},
+\qquad df=(r-1)(c-1).
 $$
 
-### Homogeneity
+## Homogeneity
 
-#### Descriptors
+Use to compare the distribution of one categorical variable across independent samples from multiple populations or treatment groups.
 
-Use when 1 variable, many categories, and multiple samples
+- $H_0$: category proportions are the same across populations/groups.
+- $H_a$: the distributions are not all the same.
 
-#### Hypothesis
+The expected-count formula and degrees of freedom are the same as for independence; the sampling design differs.
 
-$h_0:$ Category proportions are the same across each population
+## Conditions and conclusions
 
-$h_a:$ Category proportions are not the same across each population
+Require an appropriate random sample or randomized design and independent observations. For the AP course rule, all expected cell counts should be at least 5. When sampling without replacement, check the 10% condition for approximate independence.
+
+A convenience sample is not made random merely by calling it representative. At the chosen significance level, reject $H_0$ if $p<\alpha$; otherwise **fail to reject**, without claiming proof of independence or equal distributions.
+
+Method reference: [NIST chi-square independence test](https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/chistest.htm).
+
+Related: [[inference|Inference methods]] · [[S2-Final-Project/s2-report|Counting-project table corrections]]

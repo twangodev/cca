@@ -1,142 +1,121 @@
 # Statistical Inference Methods
 
-## Proportional
+Use a confidence interval to estimate a parameter and a hypothesis test to assess evidence against a specified null value. Random sampling, independence, and the relevant distribution conditions matter throughout.
 
-### Confidence Interval
+## Proportions
 
-#### One Sample z-interval
+### One-sample $z$ interval
 
-Conditions:
-
-- Random/Representative Sample
-- Independent Samples
-- Normality: $n\hat{p}\ge10$ and $n(1-\hat{p})\ge10$
+Conditions: random sample; approximately independent observations (10% condition when sampling without replacement); at least 10 successes and 10 failures, $n\hat p\ge10$ and $n(1-\hat p)\ge10$.
 
 $$
-\hat{p} \pm z^\star\sqrt{\frac{\hat{p}(1-\hat{p})}{n}}
-
+\hat p\pm z^\star\sqrt{\frac{\hat p(1-\hat p)}n}.
 $$
 
-Assuming the sample was selected in a reasonable manner, we are CLEVEL% confident that the actual proportion of VAR is between LOW and HIGH
+Interpretation: “We are [confidence level]% confident that the population proportion of [context] lies between [lower] and [upper].” The confidence level describes the long-run coverage of the procedure.
 
-#### Two Sample z-interval
+### Two-sample $z$ interval
 
-- Both random/representative samples
-- Both independent samples
-- Normality on both samples: $n\hat{p}\ge10$ and $n(1-\hat{p})\ge10$
+Require two independent random samples/groups, approximate independence within each, and at least 10 successes and failures in **each** sample.
 
 $$
-(\hat{p}_1 - \hat{p}_2) \pm z^\star\sqrt{\frac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \frac{\hat{p}_2(1-\hat{p}_2)}{n_2}}
+(\hat p_1-\hat p_2)\pm z^\star\sqrt{
+\frac{\hat p_1(1-\hat p_1)}{n_1}+
+\frac{\hat p_2(1-\hat p_2)}{n_2}}.
 $$
 
-Assuming the sample was selected in a reasonable manner, we are CLEVEL% confident that the difference of proportions of VAR is between LOW and HIGH
+Interpret the interval for $p_1-p_2$ in the specified group order.
 
-### Hypothesis Tests
-
-#### One Sample z-test
+### One-sample $z$ test
 
 $$
-h_0: p=p_0
-
-\\
-
-h_a:p>, \ne, < p_0
+H_0:p=p_0,\qquad H_a:p>p_0,\ p<p_0,\text{ or }p\ne p_0,
 $$
 
-Conditions
-
-- Random/representative samples
-- Independent samples
-- Normality: $n \ge 30$
-
 $$
-z = \frac{\hat{p} - p_0}{\sqrt{\frac{p_0(1-p_0)}{n}}}
+z=\frac{\hat p-p_0}{\sqrt{p_0(1-p_0)/n}}.
 $$
 
-Reject $h_0$ when the p-value is less than $\alpha$ (there is convincing evidence to support the alternative hypothesis), otherwise fail to reject (there lacks convincing evidence to support the alternative hypothesis).
+Use the appropriate one- or two-sided normal-tail probability. Check **null expected counts**, $np_0\ge10$ and $n(1-p_0)\ge10$, along with sampling and independence.
 
-#### Two Sample z-test
+### Two-sample $z$ test
 
-$$
-h_0: p_1=p_2
-
-\\
-
-h_a:p_1>, \ne, < p_2
-$$
-
-Conditions
-
-- Random/representative samples
-- Independent samples
-- Normality: $n \ge 30$
+For $H_0:p_1=p_2$, choose $H_a:p_1>p_2$, $p_1<p_2$, or $p_1\ne p_2$.
 
 $$
-\Large
-\hat{p_c}=\frac{n_1\hat{p_1}+n_2\hat{p_2}}{n_1+n_2}
-\\\\
-z = \frac{\hat{p}_1 - \hat{p}_2}{\sqrt{\frac{\hat{p}_c(1-\hat{p}_c)}{n_1} + \frac{\hat{p}_c(1-\hat{p}_c)}{n_2}}}
-
+\hat p_c=\frac{n_1\hat p_1+n_2\hat p_2}{n_1+n_2},
 $$
 
-Assuming the sample was selected in a reasonable manner, we are CLEVEL% confident that the difference of proportions of VAR is between LOW and HIGH
-
-## Mean
-
-### Confidence Interval
-
-#### One Sample t-interval
-
-Conditions:
-
-- Random/representative sample
-
 $$
-\bar{x} \pm t^\star\frac{s}{\sqrt{n}}
+z=\frac{\hat p_1-\hat p_2}
+{\sqrt{\hat p_c(1-\hat p_c)(1/n_1+1/n_2)}}.
 $$
 
-#### Two Sample t-interval (dependent & paired)
+Check success/failure counts under the pooled null probability in both groups, plus independence within and between groups. Pool for the equality test, **not** for the two-proportion interval.
+
+> [!warning] Review correction
+> The original proportion-test conditions used only $n\ge30$, which does not ensure enough expected successes and failures. The original two-sample test also copied an interval conclusion; a test conclusion concerns evidence against $H_0$, not a confidence interval.
+
+## Means
+
+### Conditions for $t$ procedures
+
+Use an appropriate random sample/design, approximately independent observations, and a nearly normal population or a sufficiently large sample without severe skew/outliers. For paired data, assess the **differences**, not the two sets separately. Independence between groups applies only to the independent two-sample method.
+
+### One-sample $t$ interval and test
 
 $$
-(\bar{x}_1 - \bar{x}_2) \pm t^\star \frac{s_d}{\sqrt{n}}
-
+\bar x\pm t^\star\frac{s}{\sqrt n},\qquad df=n-1,
 $$
 
-#### Two Sample t-interval (independent)
-
 $$
-(\bar{x}_1 - \bar{x}_2) \pm t^* \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}
-
+t=\frac{\bar x-\mu_0}{s/\sqrt n}.
 $$
 
-### Hypothesis Test
+### Paired $t$ interval and test
 
-#### One Sample t-test
-
-$$
-t = \frac{\bar{x} - \mu_0}{\frac{s}{\sqrt{n}}}
-$$
-
-#### Two Sample t-test (dependent)
+Define each paired difference consistently, $d_i=x_{1i}-x_{2i}$. Let $n$ be the number of **complete pairs**.
 
 $$
-t^\star = \frac{\bar{x_d}}{\frac{s_d}{\sqrt{n}}}
+\bar d\pm t^\star\frac{s_d}{\sqrt n},\qquad df=n-1,
 $$
 
-#### Two Sample t-test (independent)
-
 $$
-t^\star = \frac{\bar{x}_1 - \bar{x}_2}{\sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}
+t=\frac{\bar d-d_0}{s_d/\sqrt n}.
 $$
 
-## Power of Tests
+Typically $d_0=0$. This is a one-sample procedure on differences; do not use independent-group standard errors. See [NIST paired observations](https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm).
 
-P-Hat: Sample Proportion
+### Independent two-sample $t$ interval and test
 
-P-Naught: Hypothesized Proportion
+$$
+(\bar x_1-\bar x_2)\pm t^\star
+\sqrt{\frac{s_1^2}{n_1}+\frac{s_2^2}{n_2}},
+$$
 
-P: Population Proportion
+$$
+t=\frac{(\bar x_1-\bar x_2)-\Delta_0}
+{\sqrt{s_1^2/n_1+s_2^2/n_2}}.
+$$
 
-P-Vale: Probability that you would observe p-hat or something more extreme if p-naught were true
+Typically $\Delta_0=0$. Use Welch degrees of freedom, or a justified conservative course convention; an equal-variance pooled test needs an additional assumption.
 
-Power of a test: Probability of h0 rejection when it is false or should be rejected $1-\beta$. Higher power indicates smaller beta. To increase power: Increase n (increases SE - curve gets skinner), or increase alpha (increases rejection zone)
+## Decisions, $p$-values, and power
+
+A **$p$-value** is the probability, assuming $H_0$ and the model assumptions, of a test statistic at least as extreme in the alternative’s direction. It is not the probability that $H_0$ is true.
+
+Reject $H_0$ when $p<\alpha$; otherwise fail to reject. State whether there is convincing evidence for the alternative **in context**. Failing to reject does not prove the null.
+
+- $\hat p$: sample proportion.
+- $p_0$: null hypothesized proportion.
+- $p$: population proportion.
+- Type I error: reject a true null; probability controlled by $\alpha$ under the model.
+- Type II error: fail to reject a false null; probability $\beta$ at a specified alternative.
+- **Power:** probability of rejecting a false null, $1-\beta$, at that alternative.
+
+Increasing $n$ generally increases power by **decreasing** standard error. Increasing $\alpha$ enlarges the rejection region and increases power, while increasing Type I error risk. Larger true effects also increase power, other conditions held fixed.
+
+> [!warning] Review correction
+> The original power note said increasing $n$ increases SE. Standard errors generally shrink as $1/\sqrt n$. Test statistics use $t$; $t^\star$ denotes an interval’s critical value.
+
+Related: [[chapter-8|Sampling distributions]] · [[chi-squared-tests|Categorical-data tests]] · [[S2-Final-Project/s2-report|Paired-test reproducibility issue]]

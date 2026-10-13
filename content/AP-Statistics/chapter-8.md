@@ -1,25 +1,34 @@
 # 8: Sampling Variability and Sampling Distributions
 
-After asking a question, collecting data, analyzing, and probability, the next step would be inference
+After collecting and analyzing data, **inference** uses sample evidence to learn about populations, including proportions, means, or differences.
 
-## Inference
+## Parameters and estimates
 
-Typically consists of comparing populations (or different in proportions) and means (or difference in means).
+A population proportion is $p$; a sample estimate is $\hat p=x/n$. A complete, accurate census gives the population value.
 
-### Populations
+> [!warning] Review correction
+> The original notes stated $p\ne\hat p$. A sample proportion **can equal** the population proportion by chance. Sampling variability describes how estimates differ across random samples; bias is a separate systematic issue.
 
-Census will result in the true proportion, represented by $p$. The estimate proportion, from a sample, is denoted with $\hat{p}$
+## Sampling distribution
 
-> [!question]
-> $p\ne\hat{p}$, as the sampling procedure is not a census, the sample size is different, there could be response bias, and sampling variability
+A **sample distribution** describes the observations in one sample. A **sampling distribution** describes a statistic across repeated samples of the same size selected using the same sampling method.
 
-### Sampling Distribution
+Conceptually consider all possible samples or many simulated repetitions; trillions of actual samples are not necessary to define it.
 
-A random sample of size $n$, repeated every possibile combination of size $n$, will typically result in a trillions of sample.
+## Estimators
 
-> [!warning]
-> Sample distribution and sampling distributions are different. Sampling distributions are for multiple samples
+An **estimator** is a rule or formula for estimating a population parameter. An unbiased estimator has a sampling-distribution mean equal to the true parameter; individual estimates can still differ from it.
 
-### Estimators
+For an SRS with approximately independent observations:
 
-An estimator is a method or formula on some small data to determine the true value. It would be ideal to have it centered around the true value, which would be defined as an unbiased estimator.
+$$
+E(\hat p)=p,\qquad \sigma_{\hat p}=\sqrt{\frac{p(1-p)}n},
+$$
+
+$$
+E(\bar X)=\mu,\qquad \sigma_{\bar X}=\frac{\sigma}{\sqrt n}.
+$$
+
+The 10% condition ($n\le0.1N$) supports treating sampling without replacement as approximately independent. An approximately normal sampling distribution needs additional conditions; larger $n$ alone does not eliminate selection bias.
+
+Related: [[inference|Inference methods]] · [[chapter-1|Sampling design]]

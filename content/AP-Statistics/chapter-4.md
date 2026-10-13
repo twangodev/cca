@@ -1,63 +1,47 @@
 # 4: Describing Bivariate Numerical Data
 
-## Correlation Coefficient
+## Correlation coefficient
 
-Denoted with the variable $r$ (only for linear)
+The sample correlation $r$ measures the direction and strength of a **linear** relationship, with $-1\le r\le1$.
 
-- Must be between the interval $[-1,1]$
+- $r>0$: positive linear association.
+- $r<0$: negative linear association.
+- $r=0$: no linear correlation; a nonlinear relationship can still exist.
+- $r=1$ or $r=-1$: a perfect positive or negative linear relationship, assuming both variables vary.
 
-### Analysis
+Interpretation: “The correlation coefficient of [value] indicates a [weak/moderate/strong], [positive/negative] linear relationship between [variables].”
 
-#### Linear Relationship
+> [!warning] Review correction
+> The original notes called $r=0$ “perfectly random.” Zero correlation does not establish randomness, independence, or absence of all relationships. Correlation does not prove causation.
 
-When $r\ge0$, there is positive linear relationship
-
-When $r\le0$, there is negative linear relationship.
-
-When $r=0$, there is no linear relationship and is perfectly random
-
-#### Perfect Positive and Negative Correlation
-
-When $r=1$, there is perfect correlation
-
-When $r=-1$, there is perfect negative correlation.
-
-### Interpretation
-
-The correlation coefficient of (r-value) indicates a (strong/moderate/weak) (positive/negative) linear relationship between (y-var) and (x-var)
-
-## Best Line of Fit (Least Squares Regression Line)
-
-When $\Sigma\text{residual}^2$ is the least
-
-### Residuals
-
-A residual is defined as the $\text{actual}-\text{predicted}$
-
-#### Residual Plots
-
-Occurs after a regression, which can be used to determine whether a regression is fit for a specific model
-
-### Regressions
-
-#### Form
+## Least-squares regression line
 
 $$
-\hat{y}=a+bx
+\hat y=a+bx.
 $$
 
-#### Interpretation
+It minimizes the sum of squared residuals, $\sum(y_i-\hat y_i)^2$.
 
-The slope of the least squares regression line is (slope). This means for an increase in 1 (unit) in (x-var), there is an (increase/decrease) of (# with unit) in the predicted (y-var)
+A **residual** is observed minus predicted: $e=y-\hat y$. A residual plot helps assess whether a linear model is suitable; look for random scatter around zero rather than systematic curvature or changing spread.
 
-#### Influential Points
+Interpret the slope: “For each additional 1 [x-unit], predicted [y-variable] changes by [b y-units], on average.” The intercept predicts $y$ at $x=0$, which may have no practical meaning outside the observed range.
 
-High Leverage Points: Totally change and has a big effect on the regression line, typically a large x-value
+## Unusual and influential points
 
-Outlier: Extreme y-value (does not effect x-value)
+- **High leverage:** an unusual $x$ value relative to the other $x$ values, whether very large or very small.
+- **Regression outlier:** a large residual, not simply a large raw $y$ value.
+- **Influential point:** removing it substantially changes the fitted model. High leverage creates potential for influence, but does not guarantee it.
 
-#### Coefficient of Determination $r^2$
+## Coefficient of determination
 
-Answers how much a linear relationship can be explained by a variable, with $r^2 \in [0,1]$
+With a simple least-squares regression and an intercept, $r^2$ is the proportion of variability in $y$ explained by the fitted linear relationship with $x$.
 
-Approximately ($r^2$) of the variability of (y-var) can be explained by the linear relationship between (y-var) and (x-var)
+Interpretation: “Approximately [$100r^2$ percent] of the variability in [response] is explained by its linear relationship with [explanatory variable].”
+
+$$
+r=\operatorname{sign}(b)\sqrt{r^2}.
+$$
+
+A negative slope means negative $r$. Rounded $r^2=0$ does not necessarily mean the exact correlation is zero.
+
+Related: [[S1-Final-Project/s1-report|Hand size and typing]] · [[S2-Final-Project/s2-report|Counting project]]

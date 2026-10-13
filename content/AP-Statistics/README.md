@@ -17,5 +17,5 @@ Junior Year · California Crosspoint Academy
 - [[chapter-8|8: Sampling Variability and Sampling Distributions]]
 - [[chi-squared-tests|Chi-Squared Tests]]
 - [[inference|Statistical Inference Methods]]
-- [[S1-Final-Project/index|S1 Final Project]]
-- [[S2-Final-Project/index|S1 Final Project]]
+- [[S1-Final-Project/index|Semester 1: Hand Size and Typing Speed]]
+- [[S2-Final-Project/index|Semester 2: Counting Accuracy]]

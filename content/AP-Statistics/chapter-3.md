@@ -1,82 +1,85 @@
 # 3: Numerical Methods for Describing Data Distributions
 
-## Terms Definitions
+## Center and spread
 
-Sample mean $\bar{x}$: Average from sample
+| Quantity | Definition |
+| --- | --- |
+| Sample mean $\bar x$ | Average of the sample values |
+| Population mean $\mu$ | Average of the population values |
+| Median | Middle ordered value; average the middle two for an even number of observations |
+| IQR | $Q_3-Q_1$, the spread of the middle 50% |
+| Standard deviation | Typical distance from the mean, calculated from squared deviations |
+| Variance | Square of the standard deviation |
 
-Population mean $\mu$: Average from population
-
-Median: Middle number
-
-Interquartile Range: (3rd quartile - 1st quartile). Otherwise known as the range of the middle 50% of data
-
-Population Standard Deviation $\sigma$: The average deviation from the mean
-
-Population Variance is $\sigma^2$
-
-$$
-\sigma=\sqrt{\frac{\Sigma(x-\bar{x})^2}{n-1}}
-$$
-
-## Interpretations
-
-The mean value of (# with unit) represents the typical value of (variable name)
-
-The standard deviation (# with unit) is the amount on average, the values of (variable name with measurement) deviate from the mean. This indicates (high/low) variability
-
-The median values of (# with unit) indicates that 50% of the data is above (# with unit) and 50% of the data is below (# with unit)
-
-The IQR of (# with unit) is the range of the middle 50% of the data
-
-## Box Plots
-
-In statistics there are two types of centers that one may choose to use: sample mean $\bar{x}$, or median
-
-A box plot must describe the minimum value, quartile 1, median, quartile 3, and max.
-
-### Guessing Median Values
-
-When $\int_a^bB(x)dx=\int_b^cB(x)dx$, the median exists at $b$
-
-## Outliers
-
-An outlier $x$ will exist under the following conditions
+For a sample of size $n$:
 
 $$
-x>Q_3+1.5IQR \text{ or } x<Q_1+1.5IQR
+s=\sqrt{\frac{\sum_{i=1}^n(x_i-\bar x)^2}{n-1}}.
 $$
 
-> [!warning]
-> It is important to note that it is only greater or less than. Equal to does not constitute to an outlier
-
-## Normal Curves
-
-Normal curves are unimodal, symmetrical distributions, oftentimes referred to as a bell curve. The area under the curve is typically used to represent distributions.
-
-### Empirical Rule
+For a finite population of size $N$:
 
 $$
-(-\sigma, \sigma) \approx 68\%
-\\
-(-2\sigma, 2\sigma) \approx 95\%
-\\
-(-3\sigma, 3\sigma) \approx 99.7\%
+\sigma=\sqrt{\frac{\sum_{i=1}^N(x_i-\mu)^2}{N}}.
 $$
 
-### z-scores
+> [!warning] Review correction
+> The original formula labeled $\sqrt{\sum(x-\bar x)^2/(n-1)}$ as population $\sigma$. It is the **sample** standard deviation $s$. Standard deviation is not the arithmetic average of absolute deviations.
 
-Describes the number of standard deviations $\sigma$ a value is above or below a mean data point
+## Interpretation
+
+- Mean: “The mean of [value and unit] represents the average [variable].”
+- Standard deviation: “Values typically differ from the mean by about [value and unit].”
+- Median: about half the observations lie at or below it and half at or above it; ties prevent an exact strict split.
+- IQR: “The middle 50% span [value and unit].”
+
+## Box plots
+
+A basic box plot shows the minimum, $Q_1$, median, $Q_3$, and maximum. A **modified** box plot marks outliers separately and extends whiskers to the most extreme non-outliers.
+
+For a continuous density $f$, a median $m$ divides probability equally:
 
 $$
-z=\frac{x-\mu}{\sigma}
+\int_{-\infty}^{m}f(x)\,dx=\int_m^{\infty}f(x)\,dx=\frac12.
 $$
 
-#### Percentiles
+If the distribution is supported only on $[a,c]$, those limits can be replaced by $a,c$.
 
-The $n$th percentile is defined as the number where $n\%$ of the data is below. Keep in mind that high percentile isn’t always ideal
+## IQR outlier rule
 
-### Standard Normal Curve
+$$
+x<Q_1-1.5\,\mathrm{IQR}\quad\text{or}\quad x>Q_3+1.5\,\mathrm{IQR}.
+$$
 
-The standard normal curve is when $\mu=0$ and $\sigma = 1$
+> [!warning] Review correction
+> The lower fence uses **minus**, not the plus sign in the original notes. A point equal to a fence is not outside it. Quartile conventions can differ, so state the convention when borderline values matter.
 
-Normalizing data is using the same index of the standard normal curve to find percentile
+## Normal curves and the empirical rule
+
+A normal distribution is symmetric and bell shaped with total area 1. Approximately:
+
+$$
+P(\mu-\sigma<X<\mu+\sigma)\approx0.68,
+$$
+
+$$
+P(\mu-2\sigma<X<\mu+2\sigma)\approx0.95,
+$$
+
+$$
+P(\mu-3\sigma<X<\mu+3\sigma)\approx0.997.
+$$
+
+The intervals are centered at **$\mu$**, not necessarily at zero.
+
+## Standardization and percentiles
+
+$$
+z=\frac{x-\mu}{\sigma}.
+$$
+
+A $z$-score gives the number of standard deviations above or below the mean. The standard normal distribution has mean 0 and standard deviation 1. Standardizing data does not make a nonnormal distribution normal.
+
+The $k$th percentile is a cutoff with approximately $k\%$ at or below it. A high percentile is not always desirable, such as for a race time.
+
+Related: [[chapter-2|Graphical summaries]] · [[chapter-8|Sampling distributions]]
