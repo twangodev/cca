@@ -23,3 +23,12 @@ The present King of Great Britain has a history of establishing his tyranny thro
 ### Conclusion
 
 The people of the United States should be able to declare their independence from the tyrannical British
+
+## Review of the reasoning labels
+
+> [!warning] Correction: general principles are not inductive evidence
+> The equality and rights statements in the original “Inductive” section are general premises. The Declaration's **list of specific grievances** supplies evidence from which it infers a pattern of tyranny; that is the inductive part. It then applies its general principle about destructive governments to the alleged British tyranny to justify independence; that is the deductive structure.
+
+The major premise should include its condition: people may replace a government **when it becomes destructive of the rights it was instituted to secure**. The document also distinguishes sustained abuses from minor or temporary grievances. See the [National Archives transcription](https://www.archives.gov/founding-docs/declaration-transcript).
+
+Related: [[abdul-jabbar|Inductive and deductive reasoning practice]].

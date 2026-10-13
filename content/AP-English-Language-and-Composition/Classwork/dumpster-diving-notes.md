@@ -18,3 +18,9 @@ Overall, Eighner argues that dumpster diving is a practical and resourceful way 
 - Cultural Significance: "On Dumpster Diving" has become a widely read and studied text in American literature and culture, and it has influenced discussions and policies related to poverty, homelessness, and waste management. Examining the cultural significance of the essay can help us appreciate its broader impact and relevance.
 
 Claim of value: Dumpster diving is a unvaluable and unethical practice that is commonly associated with poverty and waste.
+
+> [!warning] Conflicting claim of value
+> The final sentence calls dumpster diving an “unvaluable and unethical practice,” which contradicts this note's preceding account of Eighner's argument. It could represent a view he challenges, but it should not be attributed as his own claim without passage evidence. A claim of value consistent with the analysis above would be that resourceful scavenging can have dignity and worth.
+
+> [!note] Source limits
+> The essay itself is not linked here. Specific assertions about publication history, policy influence, and a scavenging/diving distinction need support from the assigned edition. These remain classroom analysis, rather than instructions for judging discarded food safe.

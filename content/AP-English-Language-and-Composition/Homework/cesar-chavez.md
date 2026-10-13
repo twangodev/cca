@@ -24,6 +24,9 @@ Write down 3 claims that Chavez makes (1 Fact, 1 Value, 1 Policy).
 
 ### Claims of Fact, Value, and Policy
 
-- Fact: The Catholic Charities agencies of the Catholic Church has millions of dollars earmarked for the poor, but often the money is spent on food baskets instead of effective action to eradicate the causes of poverty.
+- Fact: The Catholic Charities agencies of the Catholic Church have millions of dollars earmarked for the poor, but often the money is spent on food baskets instead of effective action to eradicate the causes of poverty.
 - Value: It is the duty of Mexican-American groups to appeal to the Church to use its power effectively for the poor and to stand with those in the Church who are committed to truth and justice.
 - Policy: The Church should sacrifice with the people for social change, justice, and love of brother, and should be present with and serve the poor rather than just asking for donations or building bigger churches.
+
+> [!note] Claims versus verified facts
+> “Claim of fact” describes a statement that can be tested; it does not mean the statement has already been verified. The amount and use of Catholic Charities funding above are attributed to the assigned speech. The excerpt and its publication date are not included here, so these notes do not establish a current financial claim about the organization.

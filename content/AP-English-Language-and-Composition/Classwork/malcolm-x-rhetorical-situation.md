@@ -1,6 +1,6 @@
 # Malcolm X Rhetorical Situation
 
-# ASPECT
+## ASPECT
 
 - Audience: Movie watchers, the press, the crowd, other black people
 - Speaker: Malcolm X

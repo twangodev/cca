@@ -2,7 +2,7 @@
 
 ## Sarcasm
 
-Petri's depreciating sarcasm is portrayed through her self-effacing humor with choices such as "I on the other hand, still don't know what accessories are, other than things that a lot of people seem to use in committing murders" and "Barbie never looked like me."
+Petri's self-deprecating sarcasm is portrayed through her self-effacing humor with choices such as "I on the other hand, still don't know what accessories are, other than things that a lot of people seem to use in committing murders" and "Barbie never looked like me."
 
 ## Epithet
 
@@ -22,7 +22,7 @@ Baldwin's relentless use of allusions in "A Talk to Teachers" is evident in phra
 
 ## Antithesis
 
-Bloomberg uses compelling antithesis to display the contrasting sides of how people have been honoring the last lives of 9/11 as opposed to how their lives should be honored, when saying, "we do not honor their lives by denying the very constitutional rights they died protecting" and "we honor their lives by defending those rights...".
+Bloomberg uses compelling antithesis to display the contrasting sides of how people have been honoring the lost lives of 9/11 as opposed to how their lives should be honored, when saying, "we do not honor their lives by denying the very constitutional rights they died protecting" and "we honor their lives by defending those rights...".
 
 ## Appeal to Authority
 
@@ -55,3 +55,15 @@ Chavez's demonstration of simile ignites in the hearts of his audience by saying
 ## Metaphor
 
 In the essay "Love, Loss, and Kimchi," Zauner employs the use of metaphor to elevate her writing with vivid description with phrases such as, "A Korean woman uses kitchen scissors the way a warrior brandishes a weapon."
+
+## Review of device labels
+
+The original practice sentences are retained above. Several labels need revision:
+
+- **Apophasis:** The glass-ceiling passage directly discusses the topic and does not profess to leave it unmentioned. It supports metaphor and hopeful contrast instead. See [[apophasis-raps|the apophasis review]].
+- **Mythological allusion:** The “American dream” invokes a cultural ideal; the saved evidence does not identify a mythological figure or story.
+- **Metaphor:** The Zauner example compares scissors use to a warrior's action with “the way,” so **simile** is the more specific label for this sentence.
+- **Appeal to authority:** Calling the Church powerful describes its influence; an appeal to authority would use a credible authority's judgment as support for a claim. The saved quotations alone do not establish that device.
+- **Historical allusion:** Columbus is a historical reference; prehistoric monsters are not themselves evidence of a historical event.
+
+Other quoted excerpts and spellings of names are retained as recorded. Their full source texts are not supplied on this page, so fragmentary wording should not be treated as a verified transcription.

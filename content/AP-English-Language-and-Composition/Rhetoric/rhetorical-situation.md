@@ -1,23 +1,24 @@
 # Rhetorical Situation
 
-Comprised of the Rhetoric Triangle, Purpose, Context, and Motivation
+Includes the rhetorical triangle, purpose, context, and motivation.
 
 ## SOAPS
 
-Subject, Occasion, Audience, Purpose, Speaker
+Subject, Occasion, Audience, Purpose, Speaker.
 
 ## ASPECT
 
 - Audience
 - Speaker
-- Purpose (”to”)
-- Exigence (issue/problem/situation prompts writer to create text - motivation)
-    - Can be irrelevant if the writer is writing for monetary gain
+- Purpose (often expressed with “to”)
+- Exigence: the issue, problem, or situation that prompts the writer to create the text
+- Context: when and where the text was created; historical, social, and political circumstances matter
+- Thesis or message
 
-<aside>
-💡 Exigence is something highlighted on Collegeboard
+> [!note] AP emphasis
+> College Board highlights exigence as part of the rhetorical situation.
 
-</aside>
+> [!warning] Correction: exigence and payment
+> The original note said exigence “can be irrelevant if the writer is writing for monetary gain.” Payment does not make the circumstances prompting a text irrelevant; distinguish the writer's financial motive from the situation the text addresses. See [College Board's rhetorical-situation framework](https://apcentral.collegeboard.org/media/pdf/ap-english-language-and-composition-conceptual-framework.pdf).
 
-- Context (when + where text was created; historical social political contexts important)
-- Thesis (Message)
+Related: [[what-is-rhetoric|What is rhetoric?]]

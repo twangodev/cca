@@ -1,8 +1,8 @@
 # Rhetorical Strategies
 
-1. Sarcasm: A form of irony where the speaker uses a mocking tone or language to express the opposite of what they mean in order to ridicule or criticize.
+1. Sarcasm: Cutting or mocking language used to ridicule or criticize; it often uses verbal irony, but need not say the exact opposite of what is meant.
 2. Epithet: A descriptive word or phrase used to characterize or describe a person, place, or thing that emphasizes a particular quality or trait.
-3. Irony: A literary device that uses contradictory or opposite words or situations to convey a message or meaning that is often different from what is expected.
+3. Irony: A discrepancy between what is said and meant, or between expectation and outcome. Dramatic irony involves the audience knowing something a character does not.
 4. Antimetabole: A rhetorical device where words or phrases are repeated in reverse order to create emphasis or to express a contrast or opposition.
 5. Allusion: A reference to a person, place, event, or literary work that the speaker assumes the audience is familiar with in order to convey a message or meaning.
 6. Antithesis: A rhetorical device where two opposite ideas or concepts are put together in a sentence to create a contrasting effect.
@@ -31,3 +31,8 @@
 12. Satire: biting, scathing, critical, ironic, humorous, cynical
 13. Simile: vivid, evocative, memorable, powerful, contrasting, illustrative
 14. Metaphor: powerful, memorable, imaginative, impactful, evocative, illustrative
+
+> [!note] Review: terminology
+> The original sarcasm definition required saying the opposite of what one means. That requirement defines a common form of verbal irony more narrowly than sarcasm as a whole. The irony entry now distinguishes verbal, situational, and dramatic irony. An epithet can be descriptive rather than abusive; see [Silva Rhetoricae on epitheton](https://rhetoric.byu.edu/Figures/E/epitheton.htm).
+
+Related: [[AP-English-Language-and-Composition/Index-Cards/irony|Irony]] · [[AP-English-Language-and-Composition/Index-Cards/rhetorical|Rhetorical figures]]

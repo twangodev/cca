@@ -24,7 +24,7 @@ This speech was given in response to the Oklahoma bombing incident to address th
 
 ### Thesis
 
-Clinton’s sympathizes with victims of the Oklahoma bombing, and in response to the public, he provides comfort and reassurance victims and their families, as well as addressing America as a whole.
+Clinton sympathizes with victims of the Oklahoma bombing, and in response to the public, he provides comfort and reassurance to victims and their families, as well as addressing America as a whole.
 
 ## Ethos, Logos, and Pathos
 
@@ -49,6 +49,11 @@ Clinton’s sympathizes with victims of the Oklahoma bombing, and in response to
 
 ## RAPS
 
-1. In the Oklahoma Bombing Memorial Prayer Service Address, Clinton’s patriotic diction actively reassures victims, families, and American, acknowledging “forces that threaten our common peace, our freedom, and way of life” and to “stand against the forces of fear”
+1. In the Oklahoma Bombing Memorial Prayer Service Address, Clinton’s patriotic diction actively reassures victims, families, and Americans, acknowledging “forces that threaten our common peace, our freedom, and way of life” and to “stand against the forces of fear”
 2. Clinton employs anaphora in his speech addressing the Oklahoma bombings to promote a sense of unity among the audience, how “You say them at church… You know them in ways… your pain is unimaginable” and “Let us let our own children know that we will stand against forces of fear… let us stand up and talk against it…  let us honor life…”
 3. As a public response to the Oklahoma Bombing, Clinton’s religious allusion of God being in control provides reassurance to the victims and families affected, claiming how “We cannot undo it [the feelings of grief and pain]. That is God’s work” and how “Those who are lost now belong to God”
+
+> [!note] Review: casualty count and appeals
+> The original exigence gives 800 injured. The [FBI's account](https://www.fbi.gov/history/cases-and-criminals/oklahoma-city-bombing) confirms 168 deaths and describes the injuries as several hundred; the precise figure in the response is not established by that source. The bombing occurred on April 19, 1995.
+>
+> Several items placed under logos also appeal to grief and empathy, so they may function as pathos. Acknowledging an audience's pain is not automatically logical evidence. Appeals can overlap: explain the reasoning supplied by an example or analogy when classifying it as logos.

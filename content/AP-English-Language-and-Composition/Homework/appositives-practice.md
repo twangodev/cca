@@ -1,5 +1,7 @@
 # Appositives Practice
 
+## Original practice answers
+
 1. Several west African countries - Nigeria, Ghana, Benin, Cameroon, and Togo were at some time in their history under colonial rule
 2. No punctuation
 3. The surgeons reconstructed his hand - the most damaged part of his body
@@ -21,3 +23,16 @@
 12. The best public university in the U.S, U.C Berkeley, has a admissions rate of 17%
 13. Students should do their homework early - procrastination will typically lead to you pulling all-nighters
 14. Our lives as students have revolved around 3 core elements: academics, socializing, and extracurriculars.
+
+## Punctuation review
+
+These are proposed corrections to the saved answers; the original sentences above remain available for comparison.
+
+- **1:** The country list needs paired punctuation: “Several West African countries—Nigeria, Ghana, Benin, Cameroon, and Togo—were at some time in their history under colonial rule.”
+- **3:** A dash can introduce the final appositive: “The surgeons reconstructed his hand—the most damaged part of his body.”
+- **6:** If the team's name identifies the only team being discussed, use paired commas around the appositive. The baseball claim itself has no supporting source in these notes.
+- **7:** A comma is the ordinary choice for this appositive: “A major health problem for teenagers is bulimia, a potentially life-threatening eating disorder.”
+- **12:** “The best public university in the U.S., UC Berkeley, has an admissions rate of 17%.” The ranking is an opinion, and the numerical rate lacks an admission year and source; it is preserved as a practice sentence rather than a current statistic.
+- **13:** “Procrastination will typically lead to you pulling all-nighters” is an independent clause, not an appositive. A semicolon or an explanatory dash can connect it to the first clause.
+
+Answer 2 cannot be checked because its source sentence is missing. Items 8–11 are excerpt fragments with commentary; their full source sentences are not included.

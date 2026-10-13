@@ -1,5 +1,8 @@
 # AP Language Semester 1 Final
 
+> [!note] Original argument essay
+> The essay below preserves the student's position and personal school observations. Broad claims about attention, screen time, cybersecurity instruction, and cheating would need supporting sources in a researched revision; none were recorded here. Replacing phones with tablets or laptops also does not by itself establish that cheating will decrease.
+
 In our modern world, cell phones have seamlessly woven themselves into the fabric of our daily lives, from our morning alarms to late-night texts with friends. For many, it's challenging to envision existence without them. Given their ubiquitous presence in today's society, it's crucial to ponder whether allowing personal cell phones in the classroom serves as an asset or a hindrance to students' education. Therefore, it is imperative to explore the potential advantages and disadvantages of permitting cell phone usage in educational settings before reaching a definitive decision.
 
 Within a classroom environment, students frequently employ cell phones to take notes, engage in interactive activities such as Kahoot quizzes, and foster social connections with peers. While these devices offer students convenient tools to enhance their learning experience, their unrestricted use in the classroom must be curtailed due to the potential for distractions, the lack of cybersecurity awareness and resources for students, and the escalating issues related to academic integrity.

@@ -8,4 +8,8 @@ Analyze the verbs in the opening paragraph of “The Cruelest Sport.” How woul
 
 ## Response
 
-The verbs that Oats uses are extremely descriptive and prompt vivid imagery from the audience. For example, the verbs Oats decides to use, such as “deflected,” “bound,” “survives”. By using these strong verbs, it allows Oats to build an construct her sentences with diction such as “murderous, energies”, “coyly”, and “primitive and terrifying.” By doing so, Oats sets a dramatic, action-packed, and tense tone - something one would expect from boxing. The verb choice she uses is complex and would be considered academic - there typically isn’t as much vivid imagery used in casual sports writing.
+The verbs that Oates uses are extremely descriptive and prompt vivid imagery from the audience. For example, the verbs Oates decides to use, such as “deflected,” “bound,” “survives”. By using these strong verbs, it allows Oates to build and construct her sentences with diction such as “murderous, energies”, “coyly”, and “primitive and terrifying.” By doing so, Oates sets a dramatic, action-packed, and tense tone - something one would expect from boxing. The verb choice she uses is complex and would be considered academic - there typically isn’t as much vivid imagery used in casual sports writing.
+
+## Active and passive voice
+
+The descriptive force of a verb is distinct from its grammatical voice. In the excerpt, the energies **“are not coyly deflected”** is passive, while **“two men … fight”** and **“two men climb”** are active. **“Bound”** functions in a participial description, and **“survives”** is active. The original answer discusses diction and tone but does not explicitly make this distinction.

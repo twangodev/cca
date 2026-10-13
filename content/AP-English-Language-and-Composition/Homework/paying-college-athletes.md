@@ -2,7 +2,7 @@
 
 ## Prompt
 
-Read *Why NCAA Athletes Shouldn't Be Paid* & *A Way to Start Paying College Athletes* and complete the following tasks.
+Read *Why NCAA Athletes Shouldn't Be Paid* & *A Way to Start Paying College Athletes* and complete the following tasks.
 
 ### For Text #3
 
@@ -23,9 +23,9 @@ Then write at least 2 claims of policy for each major concern that Nocera discus
 #### Line of Reasoning
 
 1. College sports have an educational value that is more than simply the profession
-2. Paying athletes would erodes the association between athletes and university values
+2. Paying athletes would erode the association between athletes and university values
 3. College sports should not be simply seen as something monetary
-4. Solutions would include investing in minor league programs, have Congress promote a more just a landscape in college and professional sports, and adjusting the current age restrictions
+4. Solutions would include investing in minor league programs, having Congress promote a more just landscape in college and professional sports, and adjusting the current age restrictions
 
 #### Toulmin Model
 
@@ -33,7 +33,7 @@ Claim: NCAA athletes should not be paid
 
 Grounds: College sports have educational value and foster connections throughout the university, from athletes to the community.
 
-Warrant: Keeping the educational aspect of college sports ensures that individuals are able to experience the personal growth and development that colleges are able to all students
+Warrant: Keeping the educational aspect of college sports ensures that individuals are able to experience the personal growth and development that colleges are able to offer all students
 
 Qualifier: The argument does not address the exploitation of college athletes who generate revenue for the schools
 
@@ -58,3 +58,8 @@ Reservation: Argument does not address why education value outweigh exploitation
 
 1. Create a tiered salary cap system for different levels of collegiate sports to make it financially viable for smaller schools, ensuring that athletes at all levels have the opportunity to be fairly compensated.
 2. Develop a grant or financial assistance program for smaller schools to help them fund athlete salaries and maintain competitive athletic programs, ensuring that these institutions are not left behind in the push for fair compensation for college athletes.
+
+> [!note] Review: qualifier versus objection
+> The original “Qualifier” identifies an objection about exploitation; it does not limit the scope or strength of Yankah's claim. In a Toulmin analysis, a qualifier identifies circumstances or degrees of certainty under which the claim applies. The exploitation point fits better as a criticism or counterargument. See [Purdue OWL's Toulmin model](https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html).
+>
+> The ranked proposals and Title IX responses are classroom policy arguments about the assigned texts. The two proposed responses to Title IX are not a determination that those arrangements satisfy the law.

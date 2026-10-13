@@ -1,29 +1,24 @@
 # Bauerlein: The Dumbest Generation
 
-# Positives
+Classroom notes on the positive and negative traits discussed in the reading.
 
-More accessibility
+## Positives
 
-More tech creativity
+- More accessibility
+- More technological creativity
+- Energetic and ambitious
+- Relationship driven
+- Connected
+- Absorb digital tools and implement them
 
-Energetic Ambitious
+## Negatives
 
-Relational driven
+- Don’t read
+- Knowledge does not stick
+- Changed worldviews
+- More self-affirming knowledge
+- Plateaus at 18
+- Wasting time and opportunity
 
-Connected 
-
-Absorb digital tools and implement
-
-# Negatives
-
-Don’t read
-
-Knowledge does not stick
-
-Changed world views
-
-More self-affirmation knowledge
-
-Plateaus at 18
-
-Wasting time/opportunity
+> [!note] Interpretation
+> These are notes on the reading's characterization of a generation, rather than established facts about every young person. “Plateaus at 18” is a recorded fragment; what plateaus is not specified.

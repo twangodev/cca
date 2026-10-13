@@ -1,5 +1,8 @@
 # Dumpster Diving Claims and Counterargument Thesis
 
+> [!note] Evidence status
+> The statements below were saved in quotation marks, but no source locations or supporting text were provided. Treat them as practice claims, not verified quotations from Lars Eighner. Legal status, safety, and business practices depend on circumstances and are not established by these notes.
+
 ## Valid Means of Living
 
 - "Dumpster diving can be a viable means of survival for people living on the streets or those who are struggling to make ends meet."
@@ -21,3 +24,5 @@
 ## Counterargument
 
 Although dumpster diving may offer a means of survival for those in need, it is ultimately a dangerous and unsustainable lifestyle that poses health and social risks to individuals and communities.
+
+Related: [[dumpster-diving-word-association|Saved excerpts and word-association response]].

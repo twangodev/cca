@@ -6,7 +6,8 @@ Author’s attitude toward the topic and the audience
 
 - Playful
 - Ironic
-- Cynical Witty
+- Cynical
+- Witty
 - Solemn
 - Sarcastic
 - Informative
@@ -23,7 +24,10 @@ Author’s attitude toward the topic and the audience
 - Diction
 - Comic details
 - Facts
-- Symbols Irony
+- Symbols
+- Irony
 - Foreshadowing
 - Narration
 - Description
+
+Related: [[AP-English-Language-and-Composition/Index-Cards/diction|Diction]] · [[AP-English-Language-and-Composition/Index-Cards/syntax|Syntax]]

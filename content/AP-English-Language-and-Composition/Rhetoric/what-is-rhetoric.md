@@ -1,13 +1,21 @@
-# What is Rhetoric
+# What Is Rhetoric?
 
-## Rhetoric Simplified:
+## Rhetoric Simplified
 
-The use of language to persuade
+The use of language to persuade.
 
 ## Examples of Rhetoric
 
-- Similes, Metaphors, Hyperbola, Personification, Alliteration, Diction, Parallelism
+- Similes
+- Metaphors
+- Hyperbole
+- Personification
+- Alliteration
+- Diction
+- Parallelism
 
 ### Diction
 
-Word choice (single words)
+Word choice (single words).
+
+Related: [[rhetorical-situation|Rhetorical situation]]

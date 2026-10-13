@@ -9,3 +9,12 @@
 4. Use both Inductive & Deductive Reasoning to make claims about the state of college athletics.
     - Inductive Reasoning: College sports are a multi-billion dollar industry that generates significant revenue for universities, athletic departments, and the NCAA. Despite this, college athletes are not compensated for their name, image, and likeness and are subject to strict rules regarding amateurism. This has led to a history of exploitation and injustice towards college athletes, as shown by numerous lawsuits and scandals in recent years.
     - Deductive Reasoning: If college athletes were allowed to be compensated for their name, image, and likeness, it would lead to a more equitable and just system for college sports. This would allow college athletes to receive fair compensation for their skills and would help to address the exploitation and injustice that has been prevalent in college athletics for decades. Furthermore, allowing college athletes to organize and bargain collectively would provide them with more power and agency in the system, leading to a better overall experience for athletes and a more sustainable model for college sports.
+
+## Review of reasoning and historical context
+
+> [!warning] Correction: compensation is a historical claim
+> The original responses describe the restrictions discussed in the assigned essay. They should not be read as a statement of today's NCAA rules: the NCAA adopted an interim NIL policy effective July 1, 2021. NIL compensation and paying athletes directly for athletic participation are also distinct issues. See the [NCAA's June 2021 policy announcement](https://ncaaorg2.sidearmsports.com/news/2021/6/30/ncaa-adopts-interim-name-image-and-likeness-policy.aspx).
+
+The original “Inductive Reasoning” paragraph generalizes from examples, but it needs specific observations to support that generalization. The “Deductive Reasoning” paragraph is a prediction and policy argument, not a completed deduction. A deductive version would need explicit premises and a conclusion that follows necessarily from them; whether a premise is true remains a separate question. The assertions about scholarships and collective bargaining also need evidence from the assigned text or additional sources.
+
+Related: [[../Classwork/unpaid-college-athletes|Thelin response draft]] and [[declarative-of-independence|Inductive and deductive reasoning in the Declaration]].
