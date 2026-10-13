@@ -1,4 +1,4 @@
-# Structured Markdown Notes on Entrepreneurs and Business Organizations
+# Entrepreneurs and Business Organizations
 
 ## Entrepreneurs
 - **Definition**: Individuals who start businesses, assuming the risk for profit.
@@ -10,7 +10,7 @@
     - **Willingness to Take Risks**: Essential for starting a business.
     - **Energy and Self-Discipline**: Required for sustained effort.
 - **Risks**:
-    - **Failure Rate**: Up to 44% of new businesses don't surpass 4 years.
+    - **Business Survival**: The original class note stated that up to 44% of new businesses did not surpass four years. Its source, cohort, and definition of “business” were not recorded, so this percentage is unverified.
     - **Financial Insecurity**: Challenges in raising and managing capital.
     - **Employee Recruitment**: Difficulty in finding the right team.
     - **Long Hours**: Often with little to no initial pay.
@@ -28,9 +28,10 @@
     - **Easy Startup**: Minimal paperwork and restrictions.
     - **Decision-Making Power**: Complete control over decisions.
     - **Profit Retention**: Owner keeps all profits.
-    - **Tax Benefits**: Profits taxed as individual income.
+    - **Tax Treatment**: Business income is generally reported on the owner’s individual return; this is not automatically a tax advantage.
     - **Ease of Closure**: Simple to dissolve.
 - **Disadvantages**:
+    - **Unlimited Personal Liability**: The owner is personally responsible for business debts.
     - **Limited Growth Potential**: Due to individual resource constraints.
     - **Limited Lifespan**: Business often ends with owner.
 
@@ -38,7 +39,7 @@
 - **Types**:
     - **General Partnership**: Co-owners share unlimited liability.
     - **Limited Partnership**: Mix of general and limited liability partners.
-    - **Limited Liability Partnership (LLP)**: General partners with liability protection.
+    - **Limited Liability Partnership (LLP)**: A partnership offering specified liability protections under applicable state law; protection is not identical in every state or for every obligation.
 - **Advantages**:
     - **Specialization**: Partners bring diverse expertise.
     - **Shared Profits**: Individual taxation, shared according to partnership agreement.
@@ -63,14 +64,19 @@
     - **Complexity of Startup**: More regulations and requirements.
     - **Loss of Control**: Shareholders have limited influence.
     - **Government Regulations**: Higher level of scrutiny.
-    - **Double Taxation**: Corporate profits and shareholder dividends.
+    - **Double Taxation**: C-corporation profits may be taxed at the corporate level and again when distributed as shareholder dividends; S-corporation treatment differs.
 
 ### Multinational Corporations
 - **Definition**: Corporations operating in multiple countries.
 - **Characteristics**:
     - **Market Access**: Reach into various international markets.
-    - **Bankruptcy Protection**: Diversified risk.
+    - **Geographic Diversification**: Operations in several markets may spread some business risks; operating internationally does not by itself provide bankruptcy protection.
     - **Access to Resources**: Cheaper factors of production (FOPs) in different regions.
 - **Market Trends and Digital Transformation**: Modern entrepreneurs often leverage technology and digital platforms to innovate and disrupt traditional markets.
 - **Sustainability and Social Responsibility**: Increasing focus on sustainable business practices and corporate social responsibility, particularly among new startups.
 - **Globalization Effects**: Multinational corporations face unique challenges and opportunities due to globalization, including cultural adaptation and regulatory compliance across different countries.
+
+> [!note] Corrections: liability, taxes, and multinational risk
+> Unlimited personal liability was missing from the sole-proprietorship disadvantages. LLP protection depends on state law, double taxation is not a feature of every corporation, and geographic diversification is different from legal bankruptcy protection.
+>
+> [SBA: business structures](https://www.sba.gov/counseling/launch-your-business/).

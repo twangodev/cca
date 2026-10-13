@@ -17,7 +17,7 @@
 ### Types of Scarcity
 
 * Absolute scarcity means that there is not enough of a resource to meet everyone's needs.
-* For example, there is not enough water for everyone in the world to have enough to drink.
+* For example, a drought can leave a community with too little accessible fresh water to meet drinking-water needs.
 * Relative scarcity means that there is not enough of a resource to meet everyone's wants.
 * For example, there is not enough money for everyone in the world to have a private jet.
 
@@ -60,7 +60,7 @@ Human capital is the skills and knowledge that people have that can be used to p
 Money used in the production of goods & services
 
 ### Physical Capital
-Goods and services used in the production of other goods & services
+Produced goods, such as tools, machines, and buildings, used to produce other goods and services
 
 ## Entrepreneurship
 Ability to combine land, labor, and capital in new ways to produce goods & services
@@ -68,7 +68,7 @@ Ability to combine land, labor, and capital in new ways to produce goods & servi
 ### Types of Entrepreneurship
 
 #### Innovator
-Thinks of ways to use new inventions, technologies, or techniques to into goods & services
+Thinks of ways to use new inventions, technologies, or techniques to produce goods & services
 
 #### Strategist
 Supplies vision and key decisions to set direction for new businesses
@@ -90,24 +90,22 @@ graph TD
     Entrepreneurship --> G
 ```
 
-Producitivty Ratio
+### Productivity Ratio
 $$
 \frac{\text{Output}}{\text{Input}}
 $$
 
 > [!question] How can we increase productivity?
-> - Increase the amount of resources
-> - Increase the amount of output
-> - Increase the amount of output per unit of input
+> Increase output per unit of input, for example through better tools, skills, organization, or technology.
 
 ## Choices
 ### Utility
 Satisfaction one gains from the consumption of a good or service
 
 ### Marginal Utility
-Satisfaction from the consumption of one or more unit
+Additional satisfaction from consuming one more unit
 
-### Law of Diminished Marginal Utility
+### Law of Diminishing Marginal Utility
 As you consume more units of any good or service, the additional satisfaction from each additional unit will eventually start to decrease
 
 ## Opportunity Cost
@@ -116,7 +114,7 @@ Value of the next best alternative you could have chosen
 Knowing the cost or value of your choices can help you make a decision now
 
 ## Production Possibility Frontier
-An economic model that shows (at the moment) all combinations of how an economy might use its reousrces to produce two goods
+An economic model that shows (at the moment) all combinations of how an economy might use its resources to produce two goods
 
 ### Economic Efficiency
 Using resources to produce the maximum amount of goods and services
@@ -126,13 +124,20 @@ Using resources to produce the maximum amount of goods and services
 
 Represents the maximum amount of goods and services that can be produced using a fixed amount of resources
 
-- Any point along the curve that meets the needed demand is allocative efficient
-- Any point along the curve that minimizes costs is productive efficient
-- Anything inside the curve is economically inefficient
-- Anything outside the curve is unattainable 
+- Points on the frontier are **productively efficient**: more of one good requires less of the other.
+- **Allocative efficiency** concerns which mix of goods best matches society’s preferences; not every frontier point is allocatively efficient.
+- Points inside the frontier are productively inefficient in this model.
+- Points outside the frontier are unattainable with current resources and technology.
 
 ### Shifters of the PPC
 - Change in the quantity of resources
 - Change in the quality of resources
 - Change in technology
-- Change in trade
+- Trade can allow consumption beyond the domestic production frontier through specialization and exchange; trade alone does not shift the domestic production frontier.
+
+> [!note] Corrections: productivity and efficiency
+> The original productivity answers included “increase resources” and “increase output.” Neither alone guarantees higher output **per unit of input**. The original frontier definitions also conflated productive and allocative efficiency.
+>
+> The water example concerns local access to usable fresh water, not a claim that the planet contains too little total water.
+>
+> References: [OpenStax: productive and allocative efficiency](https://openstax.org/books/principles-economics-2e/pages/2-2-the-production-possibilities-frontier-and-social-choices); [St. Louis Fed: production possibilities and trade](https://www.stlouisfed.org/education/production-possibilities).

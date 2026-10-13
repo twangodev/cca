@@ -1,8 +1,8 @@
 # An Economic Way of Thinking
 
 ## Factors That Contribute To Wealth
-- Natural resources 
-- Labor 
+- Natural resources
+- Labor
 - Institutions
 
 ### Natural resources
@@ -43,7 +43,6 @@ The rules and regulations that govern a country's economy can also play a role i
 ### Microeconomics
 The study of economic decision making by individuals, households, and businesses.
 Focuses on how these individual units interact with each other and with the market.
-Macroeconomics
 
 ### Macroeconomics
 The study of the workings of an economy as a whole.
@@ -54,7 +53,7 @@ Focuses on topics such as economic growth, inflation, and unemployment.
 - When people cannot have everything they want, they must make choices about how to allocate their resources.
 - Economists study how people make these choices and how they are affected by the choices of others.
 
-## Seven Economical Principles
+## Seven Economic Principles
 ### Scarcity Forces Tradeoffs
 People have unlimited wants but limited resources, so they must make choices.
 ### Cost-Benefit Principle
@@ -64,9 +63,9 @@ Most decisions involve choices about a little more or a little less of something
 ### Incentives Matter
 People respond to incentives in generally predictable ways.
 ### Trade Makes People Better Off
-By focusing on what we do well and then trading with others, we can all get more of what we want.
+Specializing according to comparative advantage can increase total output and create mutual gains from voluntary trade.
 ### Markets Coordinate Trade
-Markets are usually the best way to coordinate exchanges between buyers and sellers.
+Prices help coordinate exchanges between buyers and sellers. Market failures can prevent an efficient allocation; see [[chapter-7|market structures and failures]].
 ### Future Consequences Count
 People take into account the future consequences of their choices.
 
@@ -92,3 +91,6 @@ Mathematical models, computer models, diagrammatic models, and verbal models
 ### Limitations
 - Models are an approximation of how people, in general, act. As such, models cannot accurately predict all behavior all of the time.
 - Economists who construct models must make assumptions. These assumptions can limit the applicability of the model.
+
+> [!note] Review clarification
+> The trade principle describes potential gains, rather than a guarantee that every person or industry gains. Specialization depends on lower opportunity cost, not simply being the best in absolute terms. See [[chapter-4|gains from trade]].

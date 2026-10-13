@@ -34,12 +34,12 @@
 - **Comparative Advantage**: Producing goods at a lower opportunity cost than others.
 
 ## Wealth and Mass Production
-- **Wealth**: Money and the things money can buy.
+- **Wealth**: The value of assets owned; net wealth subtracts liabilities.
 - **Mass Production**: Large-scale manufacturing, often leading to lower costs.
 
 ## Demand, Law of Demand, and Demand Schedules and Curves
-- **Demand**: Quantity of a good consumers are willing to buy at various prices.
-- **Law of Demand**: As price increases, quantity demanded decreases, and vice versa.
+- **Demand**: Quantities consumers are willing and able to buy at various prices during a given period.
+- **Law of Demand**: Other things equal, an increase in a good’s own price reduces quantity demanded in the standard model, and vice versa.
 - **Demand Schedule**: A table showing quantities demanded at different prices.
 - **Demand Curve**: A graph showing the relationship between price and quantity demanded.
 
@@ -48,8 +48,8 @@
 - **Complementary Good**: A product used in conjunction with another.
 
 ## Supply, Law of Supply, and Supply Schedules and Curves
-- **Supply**: Quantity of a good producers are willing to sell at various prices.
-- **Law of Supply**: As price increases, quantity supplied increases, and vice versa.
+- **Supply**: Quantities producers are willing and able to sell at various prices during a given period.
+- **Law of Supply**: Other things equal, an increase in a good’s own price raises quantity supplied in the standard model, and vice versa.
 - **Supply Schedule**: A table showing quantities supplied at different prices.
 - **Supply Curve**: A graph showing the relationship between price and quantity supplied.
 
@@ -58,12 +58,12 @@
 - **Change in Quantity Supplied**: Also primarily influenced by price changes.
 
 ## Income and Substitution Effects
-- **Income Effect**: Changes in quantity demanded due to changes in consumer income.
+- **Income Effect**: A price change alters the purchasing power of a given money income, affecting quantity demanded.
 - **Substitution Effect**: Changes in quantity demanded due to changes in relative prices of goods.
 
 ## Quantity Supplied, Market Supply, and Changes in Supply
 - **Quantity Supplied**: Amount of a good producers are willing to sell at a specific price.
-- **Market Supply**: Total quantity of a good available across all producers.
+- **Market Supply**: The sum of all producers’ quantities supplied at each price.
 - **Change in Supply**: Shifts in the supply curve due to various external factors.
 
 ## Government Intervention in Supply and Demand
@@ -77,7 +77,7 @@
 - **Market Equilibrium**: State where supply and demand are balanced.
 
 ## Shortages, Price Floors, and Price Ceilings
-- **Shortage**: Demand exceeds supply.
+- **Shortage**: Quantity demanded exceeds quantity supplied at a given price.
 - **Price Floor**: Minimum legal price, e.g., minimum wage.
 - **Price Ceiling**: Maximum legal price, e.g., rent control.
 
@@ -92,3 +92,6 @@
 ## Competition Types
 - **Perfect Competition**: Many firms, identical products.
 - **Imperfect Competition**: Market structures that lack the characteristics of perfect competition.
+
+> [!note] Corrections: movement, income effect, and shortage
+> An own-price change moves along a curve; a change in money income can shift demand. The income effect of a price change instead concerns purchasing power. Shortage compares quantities at a price, not whole curves. See [[../Notes/chapter-5|demand and supply]] and [[../Notes/chapter-6|equilibrium]].

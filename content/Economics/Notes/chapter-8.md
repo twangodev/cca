@@ -6,7 +6,7 @@
 - **Core Functions**:
     - **Medium of Exchange**: Streamlining trade by eliminating the need for a barter system.
     - **Standard of Value**: Providing a benchmark for valuing goods and services.
-    - **Store of Value**: Maintaining purchasing power for future use.
+    - **Store of Value**: Allowing value to be carried into the future, although inflation can reduce purchasing power.
 
 - **Critical Attributes**:
     - **Acceptability**: Wide acceptance in transactions.
@@ -45,15 +45,16 @@
 
 - **The Essence of Investing**:
     - Balancing risks and potential returns.
-    - Understanding compound interest (Rule of 72).
+    - Understanding compound interest: the Rule of 72 estimates doubling time as $72/r$ years when $r$ is a roughly constant annual percentage return. It is an approximation.
 
 - **Investment Options**:
-    - **Low Risk**: Government securities and insured accounts.
-    - **Medium Risk**: Corporate bonds.
-    - **High Risk/Return**: Stocks and market-driven investments.
+    - **Insured deposits**: Eligible bank deposits are covered within FDIC insurance rules and limits; securities are not deposits.
+    - **Government securities**: Risk depends on the issuer, maturity, inflation, and whether the security is sold before maturity.
+    - **Corporate bonds**: Credit quality and maturity affect default and interest-rate risk.
+    - **Stocks**: Prices and dividends are uncertain; higher potential returns do not guarantee higher realized returns.
 
 - **Diversification and Strategy**:
-    - Utilizing **Mutual Funds** for simplified diversity.
+    - Broadly diversified **mutual funds** can spread exposure across investments. A narrowly focused fund may provide little diversification.
     - Tailoring **Asset Allocation** for personalized risk management.
 
 ## Tools of the Trade: Cards and Credit
@@ -67,3 +68,8 @@
     - Earned on savings and investments.
 
 - **Principal**: The base amount in savings, investments, or loans.
+
+> [!note] Correction: investment categories
+> The original low/medium/high labels were too broad. Risk depends on the specific investment, issuer, maturity, and portfolio. Diversification can reduce some risk but cannot guarantee a profit.
+>
+> [SEC: asset allocation and diversification](https://www.investor.gov/introduction-investing/getting-started/asset-allocation); [FDIC: deposit coverage](https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance).

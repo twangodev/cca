@@ -10,6 +10,6 @@
 - [[chapter-6|Markets, Equilibrium, and Prices]]
 - [[chapter-7|Market Structures and Market Failures]]
 - [[chapter-8|Money, Banking, Saving, and Investing]]
-- [[chapter-9|Structured Markdown Notes on Entrepreneurs and Business Organizations]]
+- [[chapter-9|Entrepreneurs and Business Organizations]]
 - [[chapter-10|Human Capital and the Labor Market]]
 - [[chapter-15|The United States and the Global Economy]]

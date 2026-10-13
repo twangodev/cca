@@ -8,16 +8,16 @@
 - **Protectionism**: The policy of erecting trade barriers to shield domestic markets from foreign competition, limiting foreign trade.
 - **Protective Tariffs**: A tax on imported goods designed to protect domestic producers from foreign competition, a form of trade barrier.
 - **Foreign Exchange**: The trading of one national currency for another, a necessary element of global trade.
-- **Balance of Trade**: The difference between the value of a country's imports and exports. A trade surplus occurs when exports exceed imports, and a trade deficit when imports exceed exports.
+- **Balance of Trade**: The value of exports minus imports of goods and services. A trade surplus occurs when exports exceed imports, and a trade deficit when imports exceed exports.
 
 ## Introduction
 The United States plays a significant role in the global economy, engaging extensively in international trade, influencing global economic policies, and shaping the economic landscape worldwide.
 
 ## Why is Global Trade Growing in Importance?
 ### The Growth of Global Trade
-Global trade has seen exponential growth due to technological advancements, increased connectivity, and the liberalization of trade policies worldwide.
+Technological improvements, cheaper transport and communication, and reductions in some trade barriers have supported the expansion of global trade over time. Growth varies across periods; it is not necessarily exponential.
 ### Why Countries Trade: Absolute and Comparative Advantage
-Countries engage in trade to leverage their absolute and comparative advantages, allowing them to specialize in certain goods or services and trade for others, thus maximizing efficiency and economic gain.
+Countries can gain by specializing according to comparative advantage—lower opportunity cost—even when one country has an absolute advantage in producing all goods. See [[chapter-4|gains from trade]].
 ### Differentiated Products Promote Global Trade
 The rise in differentiated products, which are goods or services that are perceived by consumers as distinct in some way, has further stimulated global trade.
 
@@ -59,9 +59,9 @@ Global trade is underpinned by the foreign exchange market, where currencies are
 ### Exchange Rate Systems: Fixed and Floating
 Countries may adopt fixed or floating exchange rate systems, influencing their trade and monetary policies.
 ### Imports, Exports, and the Balance of Trade
-The balance of trade measures the difference between a country's imports and exports, impacting its economic health.
+The balance of trade is exports minus imports of goods and services. It is one component of international transactions and is not, by itself, a complete measure of economic health.
 ### Financing the US Trade Deficit
-The U.S. finances its trade deficit through borrowing and attracting foreign investment.
+A trade deficit can accompany net financial inflows, such as foreign purchases of domestic assets. The current account also includes income and transfers, so the goods-and-services trade balance alone is not identical to net borrowing.
 ### Growing Concerns About the US Trade Deficit
 Concerns about the U.S. trade deficit include its impact on domestic industries and long-term economic sustainability.
 
@@ -71,3 +71,8 @@ Concerns about the U.S. trade deficit include its impact on domestic industries 
 - The U.S. is a major player in global trade, both as an importer and an exporter, impacting its economy and global economic dynamics.
 - Trade regulations and barriers, while often politically motivated, have significant implications for global trade dynamics.
 - The financing of global trade and the U.S. trade deficit are central to understanding the complexities of international economics.
+
+> [!note] Corrections: trade balances and growth
+> The sign convention is exports **minus** imports. The original “exponential growth” description was too strong, and the financing explanation needed to distinguish the trade balance from the broader current account.
+>
+> [BEA: international transactions](https://www.bea.gov/data/intl-trade-investment/international-transactions).

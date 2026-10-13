@@ -1,4 +1,6 @@
-# Supply Demand Questions
+# Supply and Demand Questions
+
+Original textbook-page responses are preserved below. See [[../Notes/chapter-5|demand and supply]] for the reviewed definitions.
 
 1. What are the demand and supply, and what factors influence them. Include all factors and write on 3.
 
@@ -44,3 +46,16 @@
 7. Read page 96 answer questions then determine if Can you change the world?
 
     The collective efforts of individuals can influence the market, leading to positive or negative outcomes. Thus, by uniting and working towards a common goal, it's possible to bring about meaningful changes in the world.
+
+## Review of the responses
+
+> [!note] Demand and supply shifters
+> **Question 1:** “Market demand” and “supplied amount of taco” are quantities/relationships, rather than causes of curve shifts. Demand shifters include income (with different effects for normal and inferior goods), tastes, the number of buyers, expectations, and prices of substitutes and complements. Supply shifters include input costs, technology/productivity, the number of sellers, expectations, taxes/subsidies, and production conditions such as weather. The good’s own price causes movement along a curve.
+>
+> **Question 3:** An upward-sloping supply curve means that a higher price is associated with a greater **quantity supplied**, other things held constant. The plotted relationship alone does not establish that an increase in quantity caused price to rise.
+>
+> **Questions 5–6:** The original answers record elasticities of 1.6 and 3, but include neither the underlying price/quantity pairs nor the requested new plots. Those calculations cannot be checked from this archive. Demand elasticity is interpreted by its magnitude, with quantity normally moving in the opposite direction to price. The values are preserved, not recast as verified calculations.
+>
+> **Question 7:** The actual page-96 questions are absent, so the final paragraph is a personal response rather than a recoverable answer to each textbook question.
+
+Related practice: [[supply-and-demand-worksheet|Supply and demand worksheet]].

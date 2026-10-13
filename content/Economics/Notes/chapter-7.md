@@ -1,101 +1,73 @@
 # Market Structures and Market Failures
 
-- **Market Configuration**: This encompasses the arrangement and functionality of a market, predominantly influenced by the level of competition present. Four primary types of market configurations exist.
+A **market structure** describes the number of producers, the similarity of products, barriers to entry, and firms’ pricing power.
 
-## Absolute Competition
+## Four market structures
 
-- **Absolute Competition**: Characterized by a plethora of producers offering an identical commodity. It is considered the pinnacle of efficiency in market structures, with prices determined by supply and demand.
+| Structure | Producers and products | Entry and pricing power |
+| --- | --- | --- |
+| Perfect competition | Many buyers and sellers; identical products | Free entry and exit in the model; individual firms are price takers |
+| Monopoly | One seller with no close substitutes | Entry barriers protect the seller; substantial pricing power |
+| Oligopoly | A few large firms offering similar or differentiated products | Significant entry barriers; firms’ decisions affect one another |
+| Monopolistic competition | Many firms selling similar but differentiated products | Relatively easy entry; differentiation gives some pricing power |
 
-## Single-Producer Dominance
+> [!note] Correction: standard vocabulary
+> The original notes called these “absolute competition,” “single-producer dominance,” “few-firm dominance,” and “varied product competition.” The standard terms appear above. A monopoly can choose a price, but faces demand: raising its price generally reduces sales. It cannot choose both any price and any quantity independently.
 
-- **Single-Producer Dominance**: A unique market scenario where one producer monopolizes the supply of a distinctive product without any close alternatives. In such a scenario, the producer has the autonomy to dictate prices, especially if it remains unregulated.
+## What determines competition?
 
-## Few-Firm Dominance
+- **Number of producers:** Many sellers generally limit an individual firm’s influence.
+- **Product similarity:** Homogeneous products make it easier to switch between sellers; differentiation can give a firm pricing power.
+- **Entry barriers:** The cost and difficulty of entering or leaving affect competitive pressure.
+- **Pricing power:** The ability to influence price, rather than taking the market price as given.
+- **Information:** Buyers’ and sellers’ access to product and price information affects market choices and transaction costs.
 
-- **Few-Firm Dominance**: A market scenario where a limited number of firms hold sway, supplying similar or the same products. This structure introduces more competition than a single-producer dominance but is still less competitive than absolute competition.
+### Perfect competition
 
-## Varied Product Competition
+The model assumes many buyers and sellers, homogeneous products, easy entry and exit, and adequate information. No single producer controls the market price.
 
-- **Varied Product Competition**: In this market structure, numerous producers offer products that are similar yet distinct. This type of market is closely aligned with absolute competition.
+The original dairy-industry example illustrates a homogeneous commodity. Raw milk is closer to this assumption than differentiated retail brands; the example does not establish that the whole dairy industry is perfectly competitive.
 
-# Inefficiencies in Market Allocation
+Under its assumptions, competition encourages efficient production and limits individual pricing power. Social efficiency also requires the absence of externalities and other market failures.
 
-- **Inefficiencies in Resource Allocation**: Occurrences where the market fails to distribute resources optimally.
+### Monopoly and barriers to entry
 
-## Impact on Third Parties
+The original notes list three sources of monopoly power:
 
-- **Impact on Third Parties**: The unintended costs or benefits incurred during the production or consumption of a good or service, affecting individuals other than the direct producer or consumer.
+- **Resource control:** Exclusive control of a resource needed for production.
+- **Legal protection:** Patents, copyrights, or government franchises can restrict certain forms of competition. Their scope is limited; a legal right over one product or invention does not necessarily eliminate all substitutes.
+- **Natural monopoly:** Economies of scale can make one supplier cheaper than several suppliers over the relevant range of demand.
 
-## Community Resources
+A monopoly may charge a higher price and produce less than a comparable competitive market. Limited competition can also weaken incentives to innovate, although actual innovation depends on the market and incentives.
 
-- **Community Resources**: Resources and services meant for collective usage, from which individuals cannot be barred. Markets typically do not provide these resources. Examples encompass national defense and pollution control.
+The original notes identify **Microsoft’s market dominance and legal challenges** as a case-analysis topic, but record no facts or completed analysis of that case.
 
-# Overview and Classifications
+[OpenStax: barriers to entry](https://openstax.org/books/principles-economics-3e/pages/9-1-how-monopolies-form-barriers-to-entry).
 
-The market can be categorized into four principal structures, each with distinct features. Given that absolute competition is the sole perfectly competitive structure, the remaining three are considered examples of imperfect competition and thus potential sources of market inefficiencies.
+### Oligopoly
 
-# The Essence of Absolute Competition and Its Appeal
+A few firms dominate a market, with substantial entry barriers and some pricing influence. Products may be similar or differentiated. Competition depends on how the firms respond to one another; counting firms alone does not establish a fixed ranking of how aggressively they compete.
 
-## Determinants of Market Configuration
+### Monopolistic competition
 
-- Producer Quantity: Influences the competitiveness of the market.
-- Product Homogeneity: Greater similarity among products enhances competition.
-- Market Entry Ease:
-    - Relates to the number of producers and the simplicity of joining the market.
-- Pricing Power:
-    - Extent of control producers have over pricing.
-    - Market Dominance: The ability to manipulate prices through supply adjustments.
-    - Competitive markets dilute individual producer’s influence on prices.
+Many firms supply similar but distinct products. Differentiation gives a firm some pricing power, while substitutes and entry limit that power.
 
-## Absolute Competition: Characteristics and Examples
+## Market failures
 
-- Numerous market participants on both supply and demand sides.
-- Homogeneous products.
-- Unrestricted market entry, preventing market dominance.
-- Absence of pricing power, establishing producers as price acceptors.
+A **market failure** occurs when market choices do not allocate resources efficiently from society’s perspective. Monopoly, oligopoly, and monopolistic competition are imperfectly competitive structures. Perfectly competitive markets can also fail when externalities, public goods, or other problems are present.
 
-## Case Study: Dairy Industry
+### Externalities
 
-- Homogeneity of product regardless of origin.
+An **externality** is a cost or benefit of production or consumption affecting someone outside the transaction that is not fully reflected in the market price. Pollution is a negative externality; cleaner air from pollution control can benefit people beyond those paying for it.
 
-## Entry Barriers and Competitive Dynamics
+### Public goods and common resources
 
-- The epitome of competitive markets with abundant, homogeneous products.
-- Market equilibrium pricing.
-- Accessibility of product information, minimizing transaction costs.
+- **Public goods** are **nonexcludable** and **nonrival**: it is hard to exclude nonpayers, and one person’s benefit does not reduce another’s. National defense is an example. Free riding can lead to underprovision by private markets.
+- **Common resources** are nonexcludable but **rival**: one person’s use leaves less for others. They can be overused.
 
-## Advantages of Absolute Competition
+> [!note] Correction: two different categories
+> The original “community resources” entry described only nonexcludability and mixed it with public goods. Nonrivalry is also required for a public good. A service is not automatically a public good because government provides it.
+>
+> [OpenStax: public goods and common resources](https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods).
 
-- Enforces optimal efficiency among producers.
-- Ensures consumers aren't overcharged.
-
-# Unraveling Single-Producer Dominance and Its Legitimacy
-
-## Single-Producer Dominance: Characteristics and Ramifications
-
-- Sole producer offering a unique product, devoid of close substitutes.
-- Market control and significant pricing power.
-- High entry barriers sustaining dominance.
-
-## Legalized Forms of Single-Producer Dominance
-
-- Resource control monopolies.
-- Government-endorsed monopolies through patents, copyrights, and franchises.
-- Natural monopolies benefiting from economies of scale.
-
-## Case Analysis: Microsoft Corporation
-
-- Examining Microsoft’s market dominance and legal challenges.
-
-## Consumer Implications in a Single-Producer Dominance
-
-- Risks of inflated prices and limited innovation due to lack of competition.
-
-# Deciphering Few-Firm Dominance and its Competitive Limitations
-
-## Few-Firm Dominance: Overview and Characteristics
-
-- A market with a handful of dominating firms supplying similar or identical products.
-- Elevated entry barriers and some degree of pricing influence.
-
-Understanding these market structures provides insights into the dynamics of competition and its implications on resource allocation, pricing, and consumer choice.
+Related: [[chapter-3|Economic systems and government services]], [[chapter-5|Demand and supply]], and [[chapter-6|Equilibrium and prices]].

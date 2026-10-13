@@ -16,7 +16,7 @@ Specialization is the concentration of productive capabilities in a particular a
 Opportunity cost refers to the value of the next best alternative that is foregone when a choice is made.
 
 #### Application to Specialization
-When an entity specializes, it may give up the opportunity to produce something else, aiming to produce what it's best at.
+When an entity specializes, it may give up the opportunity to produce something else, aiming to produce what it can produce at a lower opportunity cost.
 
 #### Comparative Advantage
 Comparative advantage is a principle that suggests that entities gain more from trade if they specialize in the production of goods and services in which they are relatively more efficient.
@@ -40,10 +40,10 @@ Economists use various models to predict and explain how entities interact in a 
 ### Countries
 
 #### USA and China
-The USA specializes in high-tech and service sectors, whereas China specializes in manufacturing.
+Classroom example: high-tech and service exports from the United States and manufacturing exports from China illustrate specialization; neither economy produces only those things.
 
 #### Japan and Brazil
-Japan is specialized in high-tech industries, while Brazil is specialized in agricultural exports.
+Classroom example: high-tech exports from Japan and agricultural exports from Brazil illustrate specialization, without describing all production in either country.
 
 ### Individual Specialization
 
@@ -81,7 +81,7 @@ Pirate Jack has a lower opportunity cost for gathering turnips, giving him a com
 ## Specialization and Trade
 
 > [!success] Theoretical and Practical Gains
-> According to Ricardo's theory, both would benefit from specializing in what they have a comparative advantage in, and then trading. By trading 17 clams for 25 turnips, both men end up with more food than they would have had if they worked alone.
+> According to Ricardo's theory, both would benefit from specializing in what they have a comparative advantage in, and then trading. By trading 17 clams for 25 turnips, the terms of trade fall between their opportunity costs: $25/17\approx1.47$ turnips per clam is between $1$ and $2$. This permits a gain for each trader compared with producing the traded quantity alone.
 
 ## The Principle of Comparative Advantage
 - Definition: Specializing in what one is comparatively better at for mutual benefits.
@@ -113,13 +113,13 @@ Pirate Jack has a lower opportunity cost for gathering turnips, giving him a com
 > - Lowers the cost of goods.
 
 ## Wealth in Economic Terms
-Wealth is defined more broadly than just money; it includes the total value of all things a person owns. Wealth increases when we trade for things we value.
+Wealth includes assets, not just cash. **Net wealth** (net worth) is assets minus liabilities. A voluntary exchange can increase satisfaction without necessarily increasing the market value of net wealth.
 
 ## Impact of Trade on Goods and Services
 
 ### Evolution of Cell Phones
 - First cellular phone in 1983: weighed 2 pounds, cost $3,995, only made phone calls
-- Modern cell phones: weigh <5 ounces, cost <$200, multi-functional
+- Historical classroom comparison: some later cell phones weighed under 5 ounces, cost under $200, and had multiple functions. These figures are not a description of all current phones.
 
 ### Variety of Goods Available
 - In the U.S.: wide range of goods including multiple types of cheese
@@ -141,7 +141,12 @@ Wealth is defined more broadly than just money; it includes the total value of a
 Tim Harford believes that it is not possible for trade to destroy all jobs and argues that there must be some level of export to sustain imports.
 
 ### Creation and Destruction of Jobs
-Old jobs may be lost, but new ones are created. More winners than losers in the long run.
+Trade can create jobs in some industries and eliminate jobs in others. Aggregate gains do not establish that every worker gains or that there are numerically more winners than losers.
 
 ## Personal Implications
 Focus on what you're good at for better life prospects.
+
+> [!note] Correction: comparative advantage and gains
+> The trade example’s opportunity costs support its terms of trade, but the original production schedules are absent, so total output and each person’s final bundle cannot be reconstructed. Comparative advantage means a **lower opportunity cost**, even when another producer has an absolute advantage.
+>
+> [WTO: comparative advantage](https://www.wto.org/english/res_e/reser_e/cadv_e.htm).

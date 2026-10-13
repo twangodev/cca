@@ -16,19 +16,19 @@ The government or central authority makes all economic decisions. Example: Sovie
 Combines elements of both the market and command economic systems. Example: Modern China, Sweden.
 
 ### Market
-Economic decisions are made by individuals in the marketplace. Example: Capitalist countries like the USA.
+Economic decisions are made by individuals in the marketplace. The United States is market-oriented but is a mixed economy, rather than a pure market economy.
 
 ## Factor Payments
 Payments to the factors of production, e.g., wages, rent, interest, and profits.
 
 ## Free Enterprise
-An economic system where private businesses operate with little to no interference from the government.
+A system in which private individuals and businesses own resources and make production decisions within a legal framework.
 
 ## Factors of Production
 Resources used in the production of goods and services. Categories include Land, Labor, Capital, Entrepreneurship.
 
 ## Economic Stability
-A scenario where goods, services, and wealth are distributed uniformly across a society's members.
+Relatively stable prices and employment, with fewer disruptive fluctuations in economic activity.
 
 ## Free Market
 A type of market where prices are determined by unrestricted competition between privately owned businesses.
@@ -65,3 +65,6 @@ The ability of an entity to produce a good or service at a lower opportunity cos
 
 ## Mass Production
 The production of large quantities of goods using machinery and often an assembly line.
+
+> [!note] Correction: stability is not equality
+> The original definition described equal distribution. Economic stability concerns predictable prices, employment, and economic activity; equality and equity concern distribution and fairness. See [[../Notes/chapter-3|economic goals and systems]].

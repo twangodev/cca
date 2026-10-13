@@ -2,16 +2,14 @@
 
 ## Vocab
 
-- **Labor force:** The portion of the population that has paid work or is seeking work. Active members of the military are not considered part of the labor force.
+- **Labor force (U.S. civilian measure):** Employed plus unemployed people in the civilian noninstitutional population age 16 or older. Unemployment generally requires being available for work and actively seeking it; temporary-layoff rules also apply. Active-duty military personnel are excluded.
 - **Offshoring:** Relocating work and jobs to another country.
 - **Equilibrium wage:** The rate of pay that results in neither a surplus nor a shortage of labor. If the wage for a job is set above equilibrium level, too many workers will apply. If it is set below, too few will apply.
 - **Fringe benefits:** Nonwage compensation offered to workers in addition to pay. Examples include health insurance plans and paid vacations.
 - **Wage gap:** A difference in the wages earned by various groups in society.
 - **Affirmative action:** Policies designed to promote the hiring of individuals from groups that have historically faced job discrimination. Such groups include minorities, women, and people with disabilities.
 - **Collective bargaining:** Negotiations between an employer and a group of employees, usually represented by a labor union, to determine the conditions of employment.
-- **Right-to-work law:** A law that prohibits employers from making union membership a requirement for getting or keeping a job. Twenty-two states have right-to-work laws.
-
-## Introduction
+- **Right-to-work law:** A state law prohibiting union-security arrangements that require represented workers to pay union dues or fees as a condition of employment. Such laws do not guarantee a job.
 
 ## What Trends Are Shaping Today's Labor Market?
 
@@ -64,7 +62,12 @@
 - This period marked the peak influence of unions in shaping labor policies and advocating for workers' benefits.
 
 ### The Modern Union Movement
-- Today's union movement focuses on adapting to the changing labor market, addressing modern workforce challenges.
+- Modern union movements focus on adapting to the changing labor market, addressing modern workforce challenges.
 
 ### Bread-and-Butter Unionism Today: Wages, Benefits, and Job Security
 - Contemporary unions primarily concentrate on fundamental issues such as fair wages, comprehensive benefits, and job security for their members.
+
+> [!note] Corrections: labor-force and union definitions
+> The original labor-force definition was incomplete. “Right to work” concerns required dues or fees under union-security agreements, not just formal union membership. The original count of 22 states was an undated historical figure and has been removed rather than presented as current.
+>
+> [BLS: labor-force definitions](https://www.bls.gov/cps/definitions.htm); [NLRB: union-security agreements](https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/employer-union-rights-and-obligations).

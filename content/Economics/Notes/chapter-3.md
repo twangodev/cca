@@ -2,7 +2,7 @@
 
 ## Contrast in Economic Systems
 
-Boris Yeltsin's visit to a U.S. supermarket to highlight the stark differences between the capitalist economy of the United States and the state-run economy of the Soviet Union.
+Boris Yeltsin’s visit to a U.S. supermarket highlighted the stark differences between the capitalist economy of the United States and the state-run economy of the Soviet Union.
 
 ### Impact of Economic Policies
 
@@ -23,7 +23,7 @@ Societies must choose which goods and services are most needed.
 In any economy, there are countless potential goods and services that could be produced given limited resources. This prompts the question: which wants will be satisfied and which will go unmet?
 
 > [!example]
-> In America, agribusinesses may cultivate wheat on large scales. In contrast, in France, smaller family farms are more prevalent for wheat production. This demonstrates how different societies answer this question differently.
+> In America, agribusinesses may cultivate wheat on large scales. In contrast, in France, smaller family farms are more prevalent for wheat production. This illustrates different ways of organizing **how** wheat is produced, rather than choosing **what** to produce.
 
 ### How to Produce?
 How do we address the combination of land, labor, and capital used in production?
@@ -59,7 +59,7 @@ Goods and services are allocated through various approaches:
 Most common in capitalist economies.
 
 ### Equal Distribution
-Practiced historically by economies like the Soviet Union, but often leads to inefficiency.
+Each person receives the same allocation under this rule. This is an idealized allocation method; Soviet central planning did not mean that everyone received equal goods or income.
 
 ### First-Come, First-Served
 Used for scarce goods, like concert tickets.
@@ -68,7 +68,7 @@ Used for scarce goods, like concert tickets.
 Employed by soup kitchens or public schools providing for special education students.
 
 > [!warning]
-> No method is perfect, and each has its own set of drawbacks. For instance, equal distribution might result in long waiting lines and unintended favoritism.
+> No method is perfect, and each has its own set of drawbacks. For instance, first-come, first-served allocation can impose waiting costs; equal distribution may not match different needs.
 
 ## Economic Goals and Society's Answers
 A society’s responses to the three economic questions depend on its aspirations and values. Here are some economic goals that a society may aim for:
@@ -127,12 +127,12 @@ The oldest type of economic system is the traditional economy, which is governed
 In a command economy, decisions about what, how, and for whom to produce are made by a centralized authority, usually the government.
 
 > [!warning]
-> While this system can achieve goals like equity or security more readily, it often lacks the efficiency and innovation driven by competition in market economies.
+> A central authority may pursue equity or security, but achieving these goals is not guaranteed. Weak price signals and limited competition can create inefficiency.
 >
 > Command economies are often associated with socialism or communism, where the government owns the means of production and controls economic activities.
 
 > [!example]- Opportunity Cost for high school students waiting for Food
-> For example, let's say that a high school student is waiting in line for food. The opportunity cost of waiting in line is the time that could have been spent studying or playing sports. The opportunity cost of studying is the time that could have been spent waiting in line for food.
+> For example, let's say that a high school student is waiting in line for food. The opportunity cost of waiting in line is the value of the next-best use of that time, such as studying or playing sports. If studying is chosen instead, its opportunity cost is the value of the best alternative forgone.
 
 ### Market Economies: Driven by Supply and Demand
 Market economies are primarily driven by individual choices and market forces.
@@ -143,9 +143,9 @@ Market economies are primarily driven by individual choices and market forces.
 ### Balancing Goals in Different Economic Systems
 Different economic systems emphasize different goals.
 
-#### Traditional Economies 
+#### Traditional Economies
 Emphasize stability and community well-being.
-- Strengths: Stability, community focus, and sustainable practices.
+- Possible strengths: Stability and community focus. Sustainability depends on the practices and resources involved.
 - Weaknesses: Resistance to innovation, risk from external economic forces.
 
 Command Economies often prioritize economic security and equity but might lack in efficiency.
@@ -168,7 +168,7 @@ Market Economies focus on efficiency and economic freedom but can fall short in 
 - Circularity:
     - Households receive money in the factor market and use it to buy goods from firms in the product market.
     - Firms receive money in the product market and use it to buy factors of production from households in the factor market.
-- Factor Payments: Money paid to households, either as rent, wages, interest, or dividends.
+- Factor Payments: Rent to land, wages to labor, interest to capital, and profit to entrepreneurship in the simplified model. Dividends distribute some corporate profits to shareholders.
 - Self-Interest: Market transactions are driven by each participant acting in their self-interest, as articulated by Adam Smith.
 
 ## Capitalism, Socialism, and Communism
@@ -177,7 +177,7 @@ Market Economies focus on efficiency and economic freedom but can fall short in 
 Capitalism is a free-market economic system where property and means of production are privately owned.
 
 #### Historical Context:
-- Originated in Europe in the 1700s.
+- Developed over time in Europe; the 1700s and Industrial Revolution were important periods in its expansion, rather than a single origin date.
 - Fueled by the Industrial Revolution in the 1800s.
 - Industrial Revolution:
     - New inventions and manufacturing processes led to industrial growth.
@@ -193,7 +193,7 @@ An economic system where property and means of production are owned by society f
 - Goal: Redistribution of wealth and more equal societal outcomes.
 
 ### Communism
-An advanced stage of socialism where all property is communally owned, and social classes disappear.
+In Marx’s theoretical description, a classless society with common ownership of the means of production. This does not mean abolishing all personal possessions. [Marx and Engels, *Communist Manifesto*, chapter 2](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm).
 
 - Slogan: "From each according to his ability, to each according to his needs."
 - Revolution: Marx and Engels called for workers to revolt and seize control of the means of production.
@@ -212,19 +212,19 @@ Contradiction: Despite socialist ideals, the imposition of state control often r
 
 ## Flow of Goods and Money in Mixed Economies
 ### Employment
-The government is often the largest employer, hiring people in various sectors.
+Government employs people in many sectors. Its size relative to private employers depends on the country and on whether agencies are counted together.
 
 ### Purchasing Power
-It is also often the largest customer, spending large amounts on goods and services from firms.
+Government is a major purchaser of goods and services from firms.
 
 ### Public Services
-Governments use resources to produce public goods like libraries, schools, and public transportation.
+Governments provide public services such as libraries, schools, and public transportation. Government provision does not by itself make a service a **public good** in the technical sense; see [[chapter-7|nonrivalry and nonexcludability]].
 
 ### Taxes and Transfers
 Governments collect taxes from households and firms and use these funds to provide public goods and services. They may also redistribute wealth via transfer payments like Social Security or unemployment benefits.
 
 ## Mixed Economy Continuum
-Indices: Tools like the Heritage Foundation's Index of Economic Freedom measure the degree of market freedom and government control in economies around the world.
+Indices: Tools like the Heritage Foundation’s Index of Economic Freedom compare economies using a chosen set of criteria. An index reflects its methodology and viewpoint, rather than an objective measure of every aspect of an economic system.
 
 > [!example]
 > Australia: High degree of economic freedom, easy to start businesses, secure private property.
@@ -232,3 +232,7 @@ Indices: Tools like the Heritage Foundation's Index of Economic Freedom measure 
 > Intermediate Cases (e.g., Japan, South Africa, France): Balanced mix of free markets and government controls, higher taxes to fund public services.
 > China: Transitioning from a command economy but remains under significant state control.
 
+> [!note] Review clarification
+> Traditional, command, and market economies are simplified models. Actual economies, including the United States, combine market decisions with government rules and services. The examples above are classroom illustrations, not current country rankings. The original communism definition also said “all property”; the revised wording distinguishes ownership of production from personal possessions.
+>
+> [OpenStax: economic systems](https://openstax.org/books/principles-economics-3e/pages/1-4-how-to-organize-economies-an-overview-of-economic-systems).

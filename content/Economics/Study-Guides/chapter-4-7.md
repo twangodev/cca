@@ -17,7 +17,7 @@
 
 ## Demand and the Law of Demand
 - **Demand**: The quantity of a good or service consumers are willing and able to purchase at various prices.
-- **Law of Demand**: The principle that, with other factors constant, an increase in price leads to a decrease in demand, and vice versa.
+- **Law of Demand**: The principle that, with other factors constant, an increase in a good’s own price leads to a decrease in **quantity demanded**, and vice versa.
 
 ## Substitute Good and Complementary Good
 - **Substitute Good**: A good that can be used in place of another.
@@ -25,7 +25,7 @@
 
 ## Supply and Law of Supply
 - **Supply**: The quantity of a good or service producers are willing and able to offer at various prices.
-- **Law of Supply**: The principle that, with other factors constant, an increase in price leads to an increase in supply, and vice versa.
+- **Law of Supply**: The principle that, with other factors constant, an increase in a good’s own price leads to an increase in **quantity supplied**, and vice versa.
 
 ## Revenue
 - The income generated from selling goods and services, calculated as price per unit times the number of units sold.
@@ -56,7 +56,7 @@
 
 ## Quantity Supplied and Market Supply
 - **Quantity Supplied**: The amount of a good producers are willing and able to sell at a specific price.
-- **Market Supply**: The total quantity of a good available for purchase across all producers.
+- **Market Supply**: The sum of all producers’ quantities supplied at each price.
 
 ## Change in Supply
 - A shift in the supply curve, caused by factors such as changes in production costs, technology, or producer expectations.
@@ -66,10 +66,10 @@
 
 ## Equilibrium Price and Market Equilibrium
 - **Equilibrium Price**: The price at which quantity demanded equals quantity supplied.
-- **Market Equilibrium**: A situation where market supply and demand balance each other, resulting in stable prices.
+- **Market Equilibrium**: A situation where quantity demanded equals quantity supplied at the prevailing price. Equilibrium can change when either curve shifts.
 
 ## Shortage
-- A situation where the demand for a good or service exceeds its supply.
+- A situation where quantity demanded exceeds quantity supplied at a given price.
 
 ## Price Floor and Price Ceiling
 - **Price Floor**: A legally established minimum price for a good or service, e.g., minimum wage.
@@ -86,3 +86,6 @@
 
 ## Market Failure
 - A situation where the allocation of goods and services is not efficient, leading to a net social welfare loss.
+
+> [!note] Corrections: quantities and curve shifts
+> The original law-of-demand and law-of-supply entries referred to changing “demand” and “supply.” An own-price change instead changes **quantity demanded** or **quantity supplied** along the curve. Equilibrium need not remain stable over time. See [[../Notes/chapter-5|demand and supply]] and [[../Notes/chapter-6|equilibrium]].
