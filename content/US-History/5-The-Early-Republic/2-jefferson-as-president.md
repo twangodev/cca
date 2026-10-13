@@ -12,13 +12,13 @@ Jefferson encourages Congress to abandon the Alien and Sedition Acts  and other 
 
 Federalists believed that expensive displays taught the public to respect leaders, while Republicans disliked the Federalist displays of wealth as it was an aristocratic threat to the republic
 
-## John Marshal Shapes the Supreme Court
+## John Marshall Shapes the Supreme Court
 
-John Marshall becomes Chief Justice of the Supreme Court, however though Jefferson (Republican) and Marshall (Federalist) were cousins, there was a fierce rivalry.
+John Marshalll becomes Chief Justice of the Supreme Court, however though Jefferson (Republican) and Marshall (Federalist) were cousins, there was a fierce rivalry.
 
 ### The Power of the Judicial Branch
 
-Marshal applied 4 of Hamilton’s principles
+Marshall applied 4 of Hamilton’s principles
 
 - Judicial Review: Supreme Court claimed the power to review the acts of Congress and President and determine whether they were constitutional
 - Federal laws were superior to state laws
@@ -62,3 +62,8 @@ The Barbary States of North Africa (Morocco, Algiers, Tunis, and Tripoli) were p
 ### Britain Impresses American Sailors
 
 ### Jefferson’s Embargo Fails
+
+## Review notes
+
+- **Marbury v. Madison (1803):** the original later sentence “Marshall never rules a federal law unconstitutional” contradicts this case. The Court invalidated the statutory expansion of its original jurisdiction and could not issue Marbury's requested writ; it did not simply rule that his appointment was invalid. See the [U.S. Courts explanation](https://www.uscourts.gov/about-federal-courts/educational-resources/supreme-court-landmarks).
+- The final three headings contain no notes in the original. The missing account of impressment and the embargo has not been invented.

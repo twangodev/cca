@@ -1,5 +1,8 @@
 # Topic 13 Readings
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Lesson 1: Causes of the Depression
 
 ### Objective 1
@@ -140,7 +143,7 @@ Analyze ways that the New Deal promoted social and economic reform and its long-
 
 #### Summary
 
-\During the New Deal, Roosevelt introduced a second wave of legislation aimed at addressing long-term problems. The WPA employed 8 million people and spent $11 billion on infrastructure improvements, but faced criticism for being too expensive and perceived as the Democratic Party buying supporters. The Social Security Act created a pension system, unemployment insurance, insurance for work-related accidents, and aid for those in poverty and with disabilities, and was funded by payroll taxes. The Rural Electrification Administration brought electricity to rural areas and created subsidies for agriculture and water systems. These programs reduced poverty, provided economic security, and improved infrastructure, but also increased government intervention in people's lives. Social Security remains a major component of the US social safety net, and the New Deal's public works programs set a precedent for later government initiatives aimed at job creation and economic stimulus.
+During the New Deal, Roosevelt introduced a second wave of legislation aimed at addressing long-term problems. The WPA employed 8 million people and spent $11 billion on infrastructure improvements, but faced criticism for being too expensive and perceived as the Democratic Party buying supporters. The Social Security Act created a pension system, unemployment insurance, insurance for work-related accidents, and aid for those in poverty and with disabilities, and was funded by payroll taxes. The Rural Electrification Administration brought electricity to rural areas and created subsidies for agriculture and water systems. These programs reduced poverty, provided economic security, and improved infrastructure, but also increased government intervention in people's lives. Social Security remains a major component of the US social safety net, and the New Deal's public works programs set a precedent for later government initiatives aimed at job creation and economic stimulus.
 
 ### Objective 2
 
@@ -273,3 +276,13 @@ Describe the major themes of literature in the Depression era
 #### Summary
 
 Depression-era literature focused on the struggles of working-class heroes and the issues of the time, with John Steinbeck's The Grapes of Wrath becoming the most famous novel of the era. African American writers and playwrights such as Lillian Hellman and Clifford Odets also addressed socially conscious issues.
+
+## Review notes
+
+- **Lesson 2, unemployment:** “below 3.7% between 1921 and 1929” is not a reliable description of the entire decade, which included an early-1920s recession. The Great Depression's unemployment peak was about 25% in 1933. The downturn also involved banking and monetary failures, not underconsumption alone. See [Federal Reserve History](https://www.federalreservehistory.org/essays/great-depression).
+- **Lesson 3, agency dates:** the FDIC was created in 1933, but deposit coverage began in January 1934 at **$2,500**, rising to $5,000 in July. See the [FDIC timeline](https://www.fdic.gov/90years). References to all agencies being established in the first hundred days conflate several phases of the New Deal.
+- **Lesson 3, opposition:** the late-1800s Populist Party discussion is background, not a description of a party opposing the New Deal in the 1930s. Named New Deal opponents and the original textbook passages are absent.
+- **Lesson 4, Social Security:** the 1935 act included old-age benefits, unemployment arrangements, and specified aid programs. It did not create modern disability insurance or general workplace-accident insurance. Cash disability benefits were added in 1956. See the [1935 act](https://www.archives.gov/milestone-documents/social-security-act) and [SSA legislative history](https://www.ssa.gov/history/law.html).
+- **Lesson 4, REA:** the statement that only 80% of farms had electricity by 1960 conflicts with USDA's account that more than 90% had it by the 1950s. The note also mixes rural electric lending with other agricultural and water programs. See [USDA's electrification history](https://www.rd.usda.gov/newsroom/news-release/usda-celebrates-90th-anniversary-rural-electrification-act-billions-invested-electric-infrastructure).
+- **Lesson 5:** objectives 3 and 4 have no original objective statements. The notes and summaries remain, without inventing the missing prompts.
+- **Lesson 6:** “first time in American history” is broader than the evidence supplied. The important claim supported by these notes is the expansion of federal employment programs for artists during the New Deal, not proof that no earlier federal arts support existed.

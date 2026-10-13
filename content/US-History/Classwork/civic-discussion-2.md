@@ -1,5 +1,8 @@
 # Civic Discussion #2
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Prompt
 
 Did Andrew Carnegie have a positive influence on America?
@@ -101,3 +104,9 @@ Yes, this article paints Carnegie in a positive light by explaining his accompli
    No
 4. What did you learn from participating in this civic discussion about…
    The amount of money that Carnegie donated towards America, as well as how he shaped the American steel industry.
+
+## Review notes
+
+- The “billions” and “$5.4B as of today” figures refer to an inflation-adjusted estimate from an assigned reading, not nominal dollars donated during Carnegie's lifetime. The inflation comparison needs the reading's date; it should not be updated implicitly whenever this page is opened.
+- Source E says Carnegie “wasn't even in Scotland during the strike,” which conflicts with the historical account of his absence in Scotland. See the [Library of Congress account of Carnegie and Homestead](https://blogs.loc.gov/inside_adams/2012/12/andrew-carnegie-man-of-steel/).
+- The student's conclusion about Carnegie's overall influence is retained as their judgment.

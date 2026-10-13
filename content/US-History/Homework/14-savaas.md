@@ -1,5 +1,8 @@
 # Lesson 14 Savaas
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos.
+
 ## Analyze Images
 
 These posters became very popular and the government successfully used them to encourage the purchase of war bonds, vital to the war effort. Why do you think these paintings had such an appeal to Americans?

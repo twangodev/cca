@@ -4,10 +4,8 @@
 
 Patriots feared the creation of another tyrannical or abusive government, so they did not give the Union much power
 
-<aside>
-💡 Republic: A form of government in which officials are elected by people
-
-</aside>
+> [!note]
+> Republic: A form of government in which officials are elected by people
 
 ### A Preference for Democracy
 
@@ -17,10 +15,8 @@ More democratic patriots wanted strong legislature and weak governors, and prefe
 
 States wanted to create a more conservative state constitutions, and had bicameral legislature
 
-<aside>
-💡 Bicameral legislature: A lawmaking body with two houses Senate and House of Representatives)
-
-</aside>
+> [!note]
+> Bicameral legislature: A lawmaking body with two houses Senate and House of Representatives)
 
 ### Accountability to the People
 
@@ -46,14 +42,12 @@ National government was comprised of a congress of delegates chosen by state leg
 
 Congress was allowed to manage external affairs during this period, including: declaring and conducting war to negotiate peace, foreign affair regulation, as well as American Indian relations
 
-<aside>
-💡 Congress did not have power to raise money through taxes, and therefore relied on the state (unreliable)
-
-</aside>
+> [!note]
+> Congress did not have power to raise money through taxes, and therefore relied on the state (unreliable)
 
 ## The Northwest Territory
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0bde1ad3-1816-473b-a639-b56ca098e22a/Untitled.png)
+[Original externally hosted Northwest Territory map](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0bde1ad3-1816-473b-a639-b56ca098e22a/Untitled.png)
 
 Congress hoped to raise revenue by selling this land to American settlers
 
@@ -74,3 +68,8 @@ Western settlement threatened to escape government control, and hundreds of sett
 ### Economic Weaknesses
 
 ### Shay’s Rebellion
+
+## Review notes
+
+- The Land Ordinance paragraph ends mid-sentence. The subsequent Northwest Ordinance, foreign-relations, economic-weaknesses, and Shays' Rebellion sections contain headings only in the original.
+- The Northwest Territory map was linked to an external Notion attachment; no local copy exists in this course archive. Its original link is retained below rather than presenting a missing image as available.

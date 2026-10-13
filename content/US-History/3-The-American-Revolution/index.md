@@ -7,3 +7,5 @@
 - [[3-colonists-declare-independence|The Colonists Declare Independence]]
 - [[4-americans-win-the-revolution|Americans Win the Revolution]]
 - [[review|Review]]
+
+Related: [[../Classwork/civic-discussion-1|Civic discussion on British taxation]].

@@ -4,7 +4,7 @@
 
 The British population was 4x larger than the 2.5 million people in the colonies (including the 1/5 that were Loyalists, 1/5 that were slaves)
 
-Britain seemed to have the advantages: they were leaders in manufacturing (ships & weapons), had an established government, and lacked money (inflated the dollar, which damaged economy).
+Britain seemed to have the advantages: it led in manufacturing (ships and weapons) and had an established government. The Patriots lacked money, and depreciation of Continental currency damaged their economy.
 
 ### The British Underestimate Patriot Resistance
 
@@ -40,7 +40,7 @@ The British decide to attack New York City in early 1776, after their loss in Bo
 
 ### The Patriots See Military Success
 
-Washington inflicts heavy casualties on General Charles Cornwallis’s troops at the Battle of Princeton. However,, during the rest of 1777, Washington suffered more losses
+Washington inflicts heavy casualties on General Charles Cornwallis’s troops at the Battle of Princeton. However, during the rest of 1777, Washington suffered more losses
 
 The British begin to invade New York’s Hudson Valley, where they meet the Patriots trap at Saratoga.
 
@@ -66,9 +66,9 @@ American Indians sided with the British, causing the Indians to attack colonial 
 
 ### The War in the West
 
-Colonel George Rogers Clark led the militia in the fight against the British in the Northwest, taking settlements of Kaskaskia and Cahokia in the spring of 1778m where Clark’s 175 soldiers and his allies captured all British posts in modern day Indiana and Illinois
+Colonel George Rogers Clark led the militia in the fight against the British in the Northwest, taking settlements of Kaskaskia and Cahokia in the spring of 1778, where Clark’s 175 soldiers and his allies captured all British posts in modern day Indiana and Illinois
 
-British and Indians responded a few months later, causing Clark’s men to quicky rally. In late February 1779, they convinced many Indians to abandon their British allies, allowing for the British to retake the fort
+British and Indians responded a few months later, causing Clark’s men to quickly rally. In late February 1779, they convinced many Indians to abandon their British allies, allowing Clark’s force to retake British Fort Sackville at Vincennes
 
 Indians and British attacked frontier outposts in 1779, and the Patriots burned 40 Iroquois towns, destroying the power of the Iroquois Federation in response. Indians continued to attack settlers with deadly effect, forcing them to return east
 
@@ -99,3 +99,9 @@ As unlikely as it seemed, Washington led the Patriots to victory
 Washington marches to Yorktown, where he traps Cornwallis’s army. He needed the French to trap the British into the Chesapeake Bay. This caused Cornwallis to surrender his army of 8,000 at Yorktown.
 
 ### The Treaty of Paris
+
+## Review notes
+
+- **Financial weakness:** the original opening accidentally assigned the shortage of money and depreciating Continental currency to Britain. These were Patriot disadvantages; the sentence has been clarified.
+- **Vincennes:** the original said Clark's February 1779 campaign allowed “the British to retake the fort.” Clark's force captured British Fort Sackville on February 25, 1779. The sentence has been corrected. See [George Rogers Clark National Historical Park](https://www.nps.gov/gero/).
+- The Treaty of Paris heading is present but has no original notes. Do not mistake it for a completed account of the 1783 settlement.

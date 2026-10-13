@@ -1,5 +1,8 @@
 # Civic Discussion #1
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Prompt
 
 Was the British Tax Policy in America justified after the French and Indian War?
@@ -12,9 +15,9 @@ Was the British Tax Policy in America justified after the French and Indian War?
    Salutary neglect
 3. As a group, come to agreement about the major points on both sides of the question
 
-| Major Points: “Yes” | Major Points: “No” |
-| --- | --- |
-| British gave land and they would owe them
+### Major Points: “Yes”
+
+British gave land and they would owe them
 
 Taxes for protection
 
@@ -22,13 +25,17 @@ The colonies didn’t pay share in the beginning, as their tax rates were pretty
 
 The author’s perspective is that the British were justified to tax the Americans after the French and Indian War. The author says that the American colonists were both paid more and taxed less than the British. He then provides statistical evidence to prove his point. For example, “By 1714, British citizens in Great Britain were paying on a per capita bases 10 times as much as the average ‘American’ in the 13 colonies” This taxation, along with the Stamp Act, the Townshend Acts, lead to the American colonists opposition British taxation and control, which eventually lead to the revolution.
 
-The colonies were taxing themselves | Townshend Acts, Stamp Act, Intolerable Acts were unjustifiable
+The colonies were taxing themselves
+
+### Major Points: “No”
+
+Townshend Acts, Stamp Act, Intolerable Acts were unjustifiable
 
 Gipson presents a hypothetical: What if France had won the war? Would the colonists resist a tax Parliament imposed? The author claims that it is not reasonable to believe that there would be no powerful movement in the future, not to mention American independence.
 
 Taxation without representation
 
-Salutary neglect: For the previous 150 years, colonists were able to self-govern. This was called salutary neglect. When Parliament wanted greater control over the colonies, they resisted because they were used to salutary neglect. Parliament re-established its sovereignty using force. |
+Salutary neglect: For the previous 150 years, colonists were able to self-govern. This was called salutary neglect. When Parliament wanted greater control over the colonies, they resisted because they were used to salutary neglect. Parliament re-established its sovereignty using force.
 
 ## Step 2: Apply Disciplinary Concepts and Tools
 
@@ -147,3 +154,8 @@ Tax difference between the average British citizen versus the colonial
    Nothing really, just be respectful to other peoples ideas
    Yourself?
    Nothing much
+
+## Review notes
+
+- Several sentences end at “each British citizen” in the original. They are incomplete answers, not conversion omissions.
+- The seven assigned readings are named but not attached. Their quotations and the student's interpretations of each author's position have been preserved; those readings would be needed to verify the quotations and attributions.

@@ -1,5 +1,8 @@
 # Reconstruction WebQuest
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Directions
 
 Use the links provided to answer the following questions
@@ -98,3 +101,10 @@ Use the links provided to answer the following questions
 
 1. Why do you think artists used the phrase “worse than slavery” in this political cartoon?
    The artists used the phrase to emphasize how the issue of discrimination and racism were still unsolved even after the abolishment of slavery, and how the formation of these groups of terror, such as the KKK, lead to a worse environment.
+
+## Review notes
+
+- **Fourteenth Amendment:** citizenship applies to persons born **or** naturalized in the United States and subject to its jurisdiction. Formerly enslaved Americans born in the United States did not first need to be naturalized. See the [amendment](https://www.archives.gov/milestone-documents/14th-amendment).
+- “Military Construction Acts” in the question is a draft typo for the **Reconstruction Acts**.
+- “Carpetbagger” and “scalawag” were hostile political labels; the original definitions assume motives shared by all members of diverse groups.
+- The “Southern Justice” cartoon and the other assigned images/links are not included. The North/South interpretation cannot be verified from this archive. The “Error 404” response is preserved as a documented unanswered item, not replaced with a made-up reading.

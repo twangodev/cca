@@ -1,5 +1,8 @@
 # Vietnam War Webquest
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 1. What was the timeframe of the Vietnam War?
 
    U.S. involvement began in 1954 and ended with the withdrawal of U.S. troops in 1973. The war between North and South Vietnam continued until 1975.
@@ -85,3 +88,10 @@
     In the United States, the effects of the Vietnam War lingered long after the last troops returned home in 1973. The nation spent more than $120 billion on the conflict in Vietnam from 1965-73.
 
 25. In 1982, the Vietnam Veterans Memorial was unveiled in Washington, D.C. On it were inscribed the names 57,939 American armed forces killed or missing during the war; later additions brought that total to 58,200.
+
+## Review notes
+
+- **Question 4:** the temporary 1954 division persisted until the North's victory and reunification, rather than becoming literally permanent.
+- **Question 8:** the August 2, 1964 engagement was real; the reported August 4 attack was not. See the [NSA's declassified history](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-histories/spartans_in_darkness.pdf).
+- **Question 12:** “The U.S assisted them” is incorrect. North Vietnam received material assistance from the Soviet Union and China, including aid relevant to its air defenses. The Viet Cong were supplied through communist networks; these are not interchangeable descriptions of the same force. See the [contemporary CIA study of Sino-Soviet aid](https://www.cia.gov/readingroom/docs/esau-37.pdf).
+- The Webquest's original links are absent. Its exact casualty, expenditure, protest-size, and memorial-name figures remain attributed to the assigned website, not independently verified statistics.

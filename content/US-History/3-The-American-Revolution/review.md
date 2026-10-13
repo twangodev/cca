@@ -1,5 +1,8 @@
 # Review
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 1. How did the Second Continental Congress respond to the fighting that broke out in Lexington and Concord?
    They assumed responsibility for the war and named George Washington commander of the Continental Army
 2. Why was New Orleans important to the French colony of Louisiana?
@@ -45,3 +48,10 @@
     Allow the American colonists to avoid paying taxes on imports
 22. Which result of the Treaty of Paris does this map show?
     It approximately doubled the territory controlled by the Patriots.
+
+## Review notes
+
+- **Question 6:** the “2% to 10%” numbers are a hypothetical illustration in the student answer, not established colonial tax statistics.
+- **Question 11:** Native nations had varied systems of land use and ownership; “could be used by anyone” is an oversimplification.
+- **Question 15:** Congress adopted the Declaration on July 4, 1776; most delegates signed the engrossed copy on August 2, with some signing later. See the [National Archives timeline](https://www.archives.gov/founding-docs/timeline).
+- **Questions 5, 9, 10, 12, 18, 20, 21, and 22:** the referenced quotations, choices, table, or map are absent. Answers are preserved, but their fit to the original source cannot be checked. Question 19 also overgeneralizes: Pennsylvania had a unicameral assembly.

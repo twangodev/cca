@@ -55,3 +55,8 @@ Foreign policy: A government’s strategy in dealing with other nation
 ### First U.S Foreign Policy
 
 George Washington’s Neutrality
+
+## Review notes
+
+- The description of democracy as unlimited majority rule is a class-note contrast, not a definition of every democracy. Representative constitutional democracy can include protections for minorities; “republic” and “democracy” are not necessarily mutually exclusive. Compare the representation and rights provisions in the [Constitution](https://www.archives.gov/founding-docs/constitution-transcript).
+- “Republicans” here means Jefferson's Democratic-Republicans, not the later Republican Party.

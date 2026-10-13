@@ -1,5 +1,8 @@
 # Review
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Confederal vs. Federal
 
 ### Vocabulary Clarification
@@ -105,3 +108,10 @@ Electoral College: Indirect way of voting for president using state electors
 How will the president be prevented from being a tyrant?
 
 Separation of Powers, Checks and Balances, and Bill of Rights
+
+## Review notes
+
+- **Federalism:** state and national governments have different constitutional responsibilities, rather than necessarily “the same power.”
+- **Appointments and treaties:** the Senate gives advice and consent for covered appointments and treaties; Congress may authorize other arrangements for inferior officers. A veto override requires two-thirds of **each** house. The House impeaches and the Senate tries impeachments.
+- **Three-Fifths Compromise:** the fraction governed representation and direct taxation, not a definition of human worth. The original Constitution did not grant enslaved people voting rights. See the [Constitution's text](https://www.archives.gov/founding-docs/constitution-transcript).
+- The Bill of Rights was ratified in 1791, after the 1787 Constitution. Empty Who/When/Why headings in the original are not completed answers.

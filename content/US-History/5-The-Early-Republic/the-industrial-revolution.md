@@ -54,3 +54,9 @@ Domestic System → Factory System
 
 - Harsh conditions
 - Unions & Reforms
+
+## Review notes
+
+- This is an incomplete classroom outline. “Better Quality of Life” and “Spreading Outward” contain headings only.
+- The religion and “No Government” entries are proposed explanations in the original outline, not demonstrated sole causes. The note also records harsh working conditions and reform; improvements in living standards were not uniform or immediate.
+- The period boundaries are approximate classroom conventions, rather than precise dates when industrialization began or ended everywhere.

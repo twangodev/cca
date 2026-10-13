@@ -28,7 +28,7 @@ To discourage British colonists from moving onto the Ohio Country (western Penns
 
 The British were not initially too successful in North America. British and colonial forces were able to overwhelm French forts near Nova Scotia, but suffered defeat when Edward Braddock marched into a French and Indian ambush near Fort Duquesne. Braddock dies, but Washington saves half the army
 
-The war shifts in favor of the British when they managed to cut off French shipping to the Americas, resulting int he Indians deserting the French for the better supplied British.
+The war shifts in favor of the British when they managed to cut off French shipping to the Americas, resulting in the Indians deserting the French for the better supplied British.
 
 In 1760, the British captured Montreal and forced the French governor general to surrender the rest of Canada, including forts around the Great Lakes. The British had succeeded
 
@@ -53,3 +53,8 @@ Settlers began to have tensions with the British. Colonists invested blood and m
 The Albany Plan of Union was introduced by Benjamin Franklin to unite under British rule and cooperate with on another in war. An American continental assembly would include delegates from each colony, however this was not accepted as the colonies feared loss of power. The British also did not like the plan unifying the colonies could make them more difficult to manage
 
 In the 1760s, the British imposed new taxes and regulations on colonial trade, angering many colonists who wanted to preserve the original state of the colonies.
+
+## Review notes
+
+- “The French had been driven out of America” is too broad. The 1763 settlement largely ended France's mainland North American empire, but France retained Caribbean possessions and fishing rights. See the [State Department account of the 1763 Treaty of Paris](https://history.state.gov/milestones/1750-1775/treaty-of-paris).
+- Native nations made different alliances according to their own interests. The contrasts between “the French,” “the British,” and “the Indians” in these class notes should not be read as universal descriptions of every community.

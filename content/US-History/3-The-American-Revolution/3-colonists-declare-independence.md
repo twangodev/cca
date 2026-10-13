@@ -39,3 +39,7 @@ Slaves sought freedom by joining the British forces
 Paine produced the course of action for colonies: Independence from Britain, republican state governments, and a union of new states
 
 Paine also denounced ideas of kings and aristocrats and wanted the commoners to elect all of their governments. He painted the king as the greatest enemy of American liberty and disliked the rigid class structure of Britain.
+
+## Review notes
+
+- The discussion ends with *Common Sense*. The actual text and adoption of the Declaration are not covered in the original note. Related dates appear in [[review|the chapter review]].

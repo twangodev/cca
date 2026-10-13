@@ -1,5 +1,8 @@
 # Final Writing Portion
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Prompt
 
 What is America's role in the world?
@@ -25,3 +28,11 @@ Another important topic to bring up is the innovation which America has done for
 Finally, I think it would be suitable to mention when exactly I would consider America to have established it’s economic dominance - after WWII, when America dropped two nuclear bombs on Japan. While the attacks were devastating for Japan, it allowed for America to establish itself as a world power - as we pretty much brought the end to WWII.
 
 Overall, I think that America’s role in the world is to provide global economic stability and innovation with it’s economic superpower status. With examples such as the Marshall Plan assisting the European reconstruction efforts, innovation from Henry Ford to Silicon Valley, and America establishing itself as a world power, America proves itself to have role in the world as a major economic influencer globally.
+
+## Review notes
+
+- **Marshall Plan:** Congress appropriated about **$13.3 billion** over four years, rather than the draft's roughly $10 billion. See the [National Archives account](https://www.archives.gov/milestone-documents/marshall-plan).
+- **Internet origins:** the first ARPANET host-to-host message was sent from **UCLA to Stanford Research Institute on October 29, 1969**. ARPANET was a predecessor of today's Internet; this was not a transmission between MIT/Harvard and Stanford. See [UCLA's contemporary historical account](https://samueli.ucla.edu/internet50-press/).
+- The discussion of how the United States became an economic power is the essay's argument. The atomic bombings alone do not establish when economic dominance began; the claim needs economic evidence distinct from military events. The cotton gin and Ford examples also precede the prompt's 1945–present scope.
+- The original five-paragraph response and its personal voice are preserved.
+- **Ford:** he did not invent the automobile. The useful distinction is his company’s development of moving assembly-line production for cars in 1913. See [Ford’s account of the production method](https://corporate.ford.com/articles/history/moving-assembly-line.html).

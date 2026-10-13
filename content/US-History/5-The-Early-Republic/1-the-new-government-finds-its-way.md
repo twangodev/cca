@@ -39,11 +39,11 @@ Hamilton, a true Federalist, believed that a strong, centralized government was 
 
 ### Hamilton’s Plan
 
-Despised the nations agricultural economy and wanted to quicky develop a commercial and industrial economy that would support a federal government along with a strong army and navy. Regarded the debt of 52M and 25M in debts owed by the individual states as assets
+Despised the nations agricultural economy and wanted to quickly develop a commercial and industrial economy that would support a federal government along with a strong army and navy. Regarded the debt of 52M and 25M in debts owed by the individual states as assets
 
 Using government bonds, investors could purchase them to reap an annual interest to holders
 
-To pay interest on the bonds, Hamilton proposed to charge taxes and high tariffs to raise revenue for the government and protect American manufacturers from foreign competition. A Bank of the United States was also created to strengthen the national go8u88ijvernment, ensuring that business interests were aligned with the government
+To pay interest on the bonds, Hamilton proposed to charge taxes and high tariffs to raise revenue for the government and protect American manufacturers from foreign competition. A Bank of the United States was also created to strengthen the national government, ensuring that business interests were aligned with the government
 
 ### Promoting Commerce and Industrial Growth
 
@@ -76,7 +76,7 @@ Whiskey Rebellion highlighted growing division in American politics
 
 ### The Whiskey Rebellion Stirs Debate
 
-Federalists blamed the rebellion in part on a set of political clubs known as the Democratic Societies - formed to oppos ethe Federalists
+Federalists blamed the rebellion in part on a set of political clubs known as the Democratic Societies - formed to oppose the Federalists
 
 Jefferson and Madison defended these societies, fearing that aristocracy would triumph if leaders were immune from constant public scrutiny and criticism, and were alarmed when Federalists sent many troops to suppress popular dissent.
 
@@ -98,7 +98,7 @@ British had kept forts on the American side of the Great Lakes, despite the Trea
 
 American Indians led the war chief Little Turtle defeated a small force sent by President Washington
 
-Tide turns when federal troops led by General Anthony Wayne defeated the American confederacy at the Battle of Fallen Timbers (named after the fallen trees that covered the battle site)
+Tide turns when federal troops led by General Anthony Wayne defeated the American Indian confederacy at the Battle of Fallen Timbers (named after the fallen trees that covered the battle site)
 
 ### Americans and the French Revolution
 
@@ -132,7 +132,7 @@ Booming foreign trade boosted tariffs, funding the government and national debt.
 
 ## Foreign Policy Affects Domestic Politics
 
-John Adam narrowly defeated Thomas Jefferson in the 1796 presidential election, and therefore Jefferson became Vice President
+John Adams narrowly defeated Thomas Jefferson in the 1796 presidential election, and therefore Jefferson became Vice President
 
 ### Adams Confronts France
 
@@ -157,3 +157,11 @@ Two republican states passed controversial resolves in response to the acts. The
 The Sedition Act and new federal taxes became unpopular by 1800, and as a result Adams suspended expansion of the army and sent new diplomats to France to seek peace, angering Federalists including Hamilton. Adams ultimately lost the heated election to Jefferson
 
 Jefferson and Aaron Burr tied, and because of this, the House of Representatives had to decide between the two. Ultimately, Jefferson became president, and the Constitution was amended to require electors to vote separately for President and Vice President
+
+## Review notes
+
+- **Courts:** the 1789 act created 13 districts, not one for each state: Maine and Kentucky were separate districts while still parts of Massachusetts and Virginia. See the [Judiciary Act](https://www.archives.gov/milestone-documents/federal-judiciary-act).
+- **Cabinet:** State, Treasury, and War were departments; the attorney general was an office, not a fourth executive department in 1789. See the [National Archives account](https://prologue.blogs.archives.gov/2014/09/16/on-exhibit-the-judiciary-act-of-1789/).
+- **Sedition Act:** the law criminalized specified false and malicious writings against the government, Congress, or president; the original statement that all public criticism was criminal is too broad. Federalists used prosecutions against political opponents. A truth defense does not itself establish that the legal presumption of innocence was reversed. See the [National Archives lesson and statute](https://www.archives.gov/education/lessons/sedition.html).
+- The draft's garbled “go8u88ijvernment” and “John Adam” have been repaired as “government” and “John Adams.”
+- The Battle of Fallen Timbers passage refers to a confederacy of **Native nations**, rather than to the United States under the Articles of Confederation. The wording has been clarified.

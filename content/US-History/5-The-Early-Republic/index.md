@@ -8,3 +8,5 @@
 - [[financing-the-government|Financing the Government]]
 - [[nationalism-vs-globalism|Nationalism vs. Globalism]]
 - [[the-industrial-revolution|The Industrial Revolution]]
+
+Related: [[../Worksheets/5.6-nationalism-influences-policies|Nationalism and policy]] · [[../Worksheets/5.7-jacksonian-democracy|Jacksonian democracy]].

@@ -1,5 +1,8 @@
 # Causes of the Civil War
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Prompt
 
 Each Team has the following events
@@ -55,4 +58,10 @@ Lecompton Constitution proposed
 ### Annotated Bibliography
 Compromise of 1850 - Summary, Significance &amp; Facts - History. www.history.com/topics/abolitionist-movement/compromise-of-1850
 
-Lapsansky-Werner, Emma J., et al. US History Interactive. Savvas Learning, 2022. 
+Lapsansky-Werner, Emma J., et al. US History Interactive. Savvas Learning, 2022.
+
+## Review notes
+
+- **Compromise of 1850:** popular sovereignty concerned the Utah and New Mexico territories. Kansas and Nebraska were organized under the separate **Kansas–Nebraska Act of 1854**. Compare the [Compromise of 1850](https://www.archives.gov/milestone-documents/compromise-of-1850) and [Kansas–Nebraska Act](https://www.archives.gov/milestone-documents/kansas-nebraska-act).
+- **Lecompton Constitution:** the draft was written in **1857**, with votes in 1857–1858, not first proposed in 1859. See the [Kansas State Archives document](https://www.kansashistory.gov/archives/207409).
+- The required group timeline and annotated bibliography were external classroom deliverables. The original bibliography and rough response are preserved here.

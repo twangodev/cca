@@ -6,7 +6,7 @@ American colonists enjoyed British protection during the French and Indian War w
 
 When taxes were raised by Parliament, the colonists protested, which became a rebellion, and finally war
 
-Colonists originally believed that Great Britain was the best government (process of common law, trail by jury, freedom of press)
+Colonists originally believed that Great Britain was the best government (process of common law, trial by jury, freedom of press)
 
 Most importantly, colonists believed that they had no right to pay tax unless it was levied by their representatives (no taxation without representation). Colonial protests in 1760s revealed the differences in Great Britain’s government and colonial governments
 
@@ -91,4 +91,11 @@ Riots and hatred towards stamp collectors lead to their resignment, leaving no o
 
 ## Protests Lead to Violence
 
-## The First Constitutional Congress
+## The First Continental Congress
+
+## Review notes
+
+- The original heading “First Constitutional Congress” meant the **First Continental Congress**. The heading has been corrected.
+- Britain is described as having “3 branches,” but only executive and legislative institutions are listed. The original outline does not supply the judicial discussion.
+- The last two headings are unfinished in the original notes; no missing lecture material has been supplied.
+- The original phrase “no right to pay tax” is shorthand for the colonial argument that Parliament lacked the right to impose taxes without colonial representation. It should not be read as a claim that paying any tax was itself forbidden.

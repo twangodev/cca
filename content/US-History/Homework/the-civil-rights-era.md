@@ -1,5 +1,8 @@
 # The Civil Rights Era
 
+> [!note] Original student work
+> The responses below are preserved as written, apart from formatting and obvious typos. See the review notes at the end for corrections and source limits.
+
 ## Crash Course
 
 1. How	was segregation happening in the North and South?
@@ -246,3 +249,14 @@
 3. Currently, which groups do not have access to fair housing?
     1. While progress has been made, there are still groups that face barriers to fair housing. This includes individuals and families experiencing discrimination based on their race, color, religion, sex, national origin, disability, familial status, or other protected characteristics under fair housing laws. Marginalized communities, low-income individuals, racial and ethnic minorities, people with disabilities, and others facing systemic inequalities often encounter challenges in accessing fair and affordable housing.
     2. It is important to note that fair housing laws aim to protect all individuals from discrimination and ensure equal access to housing opportunities. However, despite legal protections, discriminatory practices and disparities persist, making it essential to continue working towards fair and equitable housing for all.
+
+## Review notes
+
+- **Source limits:** the assigned videos and timeline articles are not attached. Answers describing specific images, quotations, incidents, or “what happened next” cannot all be checked against their classroom sources. In particular, the Russell answer explicitly says “could have” and “might have”; these are hypothetical examples, not documented policies. The diary/recorded-confession claim about Beckwith is also unsupported by the supplied material.
+- **Wilmington:** the 1898 event was a white-supremacist massacre and coup that displaced the elected government; “race riots” obscures the attack's organized political purpose. See the [UNC Wilmington historical collection](https://libguides.uncw.edu/wilmington_coup_detat_1898/home).
+- **Brown litigation:** Chief Justice **Earl Warren**, not “Early Warren,” wrote the opinion. John W. Davis argued the South Carolina *Briggs* case within the combined litigation, not as attorney for Topeka. See the [oral-argument transcript](https://www.nps.gov/brvb/learn/historyculture/briggs-and-davis-reargument-transcript.htm).
+- **Carolyn Bryant:** Timothy Tyson reported a recantation, but the Justice Department's investigation could not corroborate it. The original answer states the claim too categorically. See the [DOJ closing memorandum](https://www.justice.gov/crt/case-document/emmett-till-notice-close-file-0).
+- **Medgar Evers:** the FBI's account attributes the renewed prosecution to witnesses willing to testify, including people who heard Beckwith boast. It does not substantiate the original answer's diary-entry and recorded-conversation details. See the [FBI case history](https://www.fbi.gov/history/cases-and-criminals/medgar-evers).
+- **Civil Rights Act titles:** Title I concerns voting; Title III addresses public facilities. Title IX is intervention and procedure after removal in civil-rights cases, not a title confined to discrimination in public education. See the [1964 statute](https://www.archives.gov/milestone-documents/civil-rights-act).
+- Executive orders and court rulings established legal duties; implementation of military and school desegregation took time. Answers saying they instantly “ended” segregation compress that process.
+- **Fair Housing Act:** the answer lists protections under the law as it developed over time; it does not distinguish the 1968 enactment from later amendments. The final question’s “currently” refers to the period of this assignment. See [HUD’s historical chronology](https://www.hud.gov/aboutus/history).
