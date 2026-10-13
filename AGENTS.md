@@ -34,7 +34,14 @@ engine. This repository owns content and site configuration, not a Svelte app.
 - Place new material in `homework/`, `exams/`, or a descriptive subject folder.
   Keep existing course paths stable. Separate assignment questions from student
   solutions; preserve original answers and label substantive corrections.
-- Rename referenced figure crops descriptively under the note's `assets/`.
+- Write readable problem text, tables, equations, and solution steps directly in
+  Markdown and LaTeX. Reconstruct graphs and mathematical diagrams as linked SVGs
+  from stated functions, exact source data, or clearly labeled qualitative
+  schematics; preserve labels, units, marked points, and original answer errors.
+  Label corrections explicitly. Keep generators and preview renders in `/tmp/`.
+  Use source crops only when their information cannot be recovered faithfully or
+  the original image itself matters, such as photographs and artwork.
+- Name referenced figures descriptively under the note's `assets/`.
   Use Obsidian wikilinks, link from the course README and the relevant hub, and
   connect related notes. Merge with existing material instead of duplicating it.
 - Do not delete originals during extraction. Review content and all links before
