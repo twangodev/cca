@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="318.474419pt" height="286.8pt" viewBox="0 0 318.474419 286.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 286.8 
+L 318.474419 286.8 
+L 318.474419 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 57.87907 235.255814 
+L 57.87907 45.209302 
+" clip-path="url(#p8840db7484)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 57.87907 45.209302 
+L 247.925581 235.255814 
+" clip-path="url(#p8840db7484)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 247.925581 235.255814 
+L 57.87907 235.255814 
+" clip-path="url(#p8840db7484)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 57.87907 222.586047 
+L 70.548837 222.586047 
+" clip-path="url(#p8840db7484)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 70.548837 222.586047 
+L 70.548837 235.255814 
+" clip-path="url(#p8840db7484)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <!-- $x$ -->
+    <g style="fill: #263238" transform="translate(31.806977 143.609511)">
+     <text>
+      <tspan x="0" y="-0.890625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #263238">x</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- $x$ -->
+    <g style="fill: #263238" transform="translate(149.002326 257.637418)">
+     <text>
+      <tspan x="0" y="-0.890625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #263238">x</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- $x\sqrt{2}$ -->
+    <g style="fill: #2676ad" transform="translate(177.326628 133.281267)">
+     <text>
+      <tspan x="0" y="-0.516875" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">x</tspan>
+      <tspan x="7.693359" y="-2.704375" style="font-size: 7.43099px; font-family: 'STIXSizeOneSym'; fill: #2676ad">√</tspan>
+      <tspan x="17.163376" y="-0.53125" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">2</tspan>
+     </text>
+     <rect x="15.538376" y="-15.1875" width="11.520996" height="0.8125"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- $45^\circ$ -->
+    <g style="fill: #2676ad" transform="translate(73.191047 96.097883)">
+     <text>
+      <tspan x="0" y="-0.354437" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">4</tspan>
+      <tspan x="8.270996" y="-0.354437" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">5</tspan>
+      <tspan x="18.439307" y="-5.723437" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #2676ad">∘</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- $45^\circ$ -->
+    <g style="fill: #2676ad" transform="translate(180.88407 216.460674)">
+     <text>
+      <tspan x="0" y="-0.354437" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">4</tspan>
+      <tspan x="8.270996" y="-0.354437" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">5</tspan>
+      <tspan x="18.439307" y="-5.723437" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #2676ad">∘</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8840db7484">
+   <rect x="7.2" y="7.2" width="304.074419" height="272.4"/>
+  </clipPath>
+ </defs>
+</svg>

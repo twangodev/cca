@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="430.8pt" height="286.216667pt" viewBox="0 0 430.8 286.216667" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 286.216667 
+L 430.8 286.216667 
+L 430.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 41.9 215.4 
+L 273.233333 51.822631 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 273.233333 51.822631 
+L 388.9 215.4 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 388.9 215.4 
+L 41.9 215.4 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #263238; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 273.233333 51.822631 
+L 273.233333 215.4 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 261.666667 215.4 
+L 261.666667 203.833333 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 261.666667 203.833333 
+L 273.233333 203.833333 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 263.78919 58.500649 
+L 270.467208 67.944793 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 270.467208 67.944793 
+L 279.911351 61.266775 
+" clip-path="url(#pea8f7d6487)" style="fill: none; stroke: #c53a35; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <!-- $A$ -->
+    <g style="fill: #263238" transform="translate(25.848333 230.34362)">
+     <text>
+      <tspan x="0" y="-0.515625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #263238">A</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- $B$ -->
+    <g style="fill: #263238" transform="translate(395.981667 230.34362)">
+     <text>
+      <tspan x="0" y="-0.515625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #263238">B</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- $C$ -->
+    <g style="fill: #263238" transform="translate(268.683333 39.584584)">
+     <text>
+      <tspan x="0" y="-0.34375" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #263238">C</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- $D$ -->
+    <g style="fill: #263238" transform="translate(268.163333 236.126953)">
+     <text>
+      <tspan x="0" y="-0.515625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #263238">D</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- $CD^2=AD\cdot DB$ -->
+    <g style="fill: #2676ad" transform="translate(170.81 266.215143)">
+     <text>
+      <tspan x="0" y="-0.871625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">C</tspan>
+      <tspan x="9.077148" y="-0.871625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">D</tspan>
+      <tspan x="42.103675" y="-0.871625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">A</tspan>
+      <tspan x="50.996742" y="-0.871625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">D</tspan>
+      <tspan x="70.204749" y="-0.871625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">D</tspan>
+      <tspan x="80.215003" y="-0.871625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">B</tspan>
+      <tspan x="20.000501" y="-6.240625" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #2676ad">2</tspan>
+      <tspan x="28.678382" y="-0.871625" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">=</tspan>
+      <tspan x="63.53971" y="-0.871625" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2676ad">⋅</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pea8f7d6487">
+   <rect x="7.2" y="7.2" width="416.4" height="271.816667"/>
+  </clipPath>
+ </defs>
+</svg>

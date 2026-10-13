@@ -4,7 +4,7 @@ title: "Geometry Cheat Sheet: Chapters 6–10"
 
 # Geometry Cheat Sheet: Chapters 6–10
 
-A readable version of the one-page reference, with its original diagrams and substantive corrections labeled. Related: [[finals-1-study-guide|Finals 1 Study Guide: Chapters 1–5]].
+A readable version of the one-page reference, with editable formulas, reconstructed vector diagrams, and substantive corrections labeled. Diagrams illustrate the stated relationships; their drawing coordinates are not additional problem data. Related: [[finals-1-study-guide|Finals 1 Study Guide: Chapters 1–5]].
 
 [Original one-page PDF for printing](cheat-sheet.pdf)
 
@@ -12,11 +12,15 @@ A readable version of the one-page reference, with its original diagrams and sub
 
 **Perpendicular Bisector Theorem:** a point on the perpendicular bisector of a segment is equidistant from its endpoints. In the source diagram, $CA=CB$. The converse also holds: a point equidistant from the endpoints lies on their perpendicular bisector.
 
-![[assets/perpendicular-bisector.png]]
+![[assets/geometry_2-perpendicular-bisector.svg|Perpendicular bisector]]
+
+Reconstructed diagram: $P$ is the midpoint of $AB$, and $CP$ is perpendicular to $AB$.
 
 **Angle-bisector distance theorem:** a point inside an angle and on its bisector is equidistant from the angle's sides. Distances are measured by perpendicular segments. In the source, $AD$ bisects $\angle BAC$, $BD\perp AB$, and $CD\perp AC$, so $BD=CD$. Conversely, an interior point equidistant from the sides lies on the angle bisector.
 
-![[assets/angle-bisector-distance.png]]
+![[assets/geometry_2-angle-bisector-distance.svg|Angle bisector distance]]
+
+Reconstructed diagram: the perpendicular distances $BD$ and $CD$ are equal when $AD$ bisects the angle.
 
 This distance theorem differs from the **Triangle Angle Bisector Theorem** in section 8.4, which compares the segments into which an angle bisector divides the opposite side.
 
@@ -24,11 +28,15 @@ This distance theorem differs from the **Triangle Angle Bisector Theorem** in se
 
 **Circumcenter Theorem:** a triangle's perpendicular bisectors meet at the **circumcenter**, which is equidistant from all three vertices. The source's blue lines are perpendicular bisectors; its red distances to the vertices are equal.
 
-![[assets/circumcenter.png]]
+![[assets/geometry_2-circumcenter.svg|Circumcenter]]
+
+Reconstructed diagram: $D,E,F$ are side midpoints, and $P$ is the circumcenter; $PA=PB=PC$.
 
 **Incenter Theorem:** a triangle's angle bisectors meet at the **incenter**, which is equidistant from all three sides. The source's red lines are angle bisectors; the blue perpendicular distances to the sides are equal.
 
-![[assets/incenter.png]]
+![[assets/geometry_2-incenter.svg|Incenter]]
+
+Reconstructed diagram: the angle bisectors meet at $P$, with equal perpendicular distances $PD=PE=PF$.
 
 ## 6.3 Medians and altitudes
 
@@ -42,7 +50,9 @@ $$
 \text{centroid-to-midpoint distance}=\frac13\text{(median length)}.
 $$
 
-![[assets/centroid.png]]
+![[assets/geometry_2-centroid.svg|Centroid]]
+
+Reconstructed diagram: $D,E,F$ are side midpoints, and the three medians meet at $P$.
 
 > [!correction] Centroid wording
 > The original says $P$ is “$\frac23$ the way from the longer side” and “$\frac13$ away from the shorter side.” The distances are measured **along a median**, from the vertex and the opposite side's midpoint; triangle side lengths do not define this ratio. See the publisher's [Relationships Within Triangles chapter](https://static.bigideasmath.com/protected/content/pe/hs/hscc_geom_pe_06.pdf).
@@ -59,17 +69,23 @@ An **altitude** is a perpendicular segment from a vertex to the line containing 
 | Medians | Centroid | Each median is divided in a $2:1$ ratio, with the longer part adjacent to the vertex |
 | Altitudes | Orthocenter | The three altitude lines concur |
 
-![[assets/triangle-centers-summary.png]]
+![[assets/geometry_2-triangle-centers-summary.svg|Triangle centers summary]]
+
+Reconstructed examples of the four triangle centers, retaining the summary’s center labels $P,I,R,O$.
 
 ## 6.4 Triangle Midsegment Theorem
 
 A **midsegment** joins the midpoints of two triangle sides. The source marks the three midsegments in red.
 
-![[assets/triangle-midsegments.png]]
+![[assets/geometry_2-triangle-midsegments.svg|Triangle midsegments]]
+
+Reconstructed diagram: $M,P,N$ are side midpoints; the three red segments are midsegments.
 
 A midsegment is **parallel to the third side** and **half its length**.
 
-![[assets/midsegment-half-length.png]]
+![[assets/geometry_2-midsegment-half-length.svg|Midsegment half length]]
+
+Reconstructed diagram: $D$ and $E$ are midpoints, so $DE\parallel AC$ and $DE=\frac12AC$.
 
 > [!correction] Which side is halved?
 > The source calls it “the longer side.” The relevant side is the **third side**, regardless of which side of the triangle is longest.
@@ -240,11 +256,15 @@ For any triangle, let $c$ be its **longest side**:
 
 **$45^\circ$–$45^\circ$–$90^\circ$ triangle:** legs $x,x$ and hypotenuse $x\sqrt2$.
 
-![[assets/special-right-triangle-45-45-90.png]]
+![[assets/geometry_2-special-right-triangle-45-45-90.svg|Special right triangle 45 45 90]]
+
+Reconstructed diagram with the exact $1:1:\sqrt2$ side ratio.
 
 **$30^\circ$–$60^\circ$–$90^\circ$ triangle:** short leg $x$, long leg $x\sqrt3$, hypotenuse $2x$.
 
-![[assets/special-right-triangle-30-60-90.png]]
+![[assets/geometry_2-special-right-triangle-30-60-90.svg|Special right triangle 30 60 90]]
+
+Reconstructed diagram with the exact $1:\sqrt3:2$ side ratio.
 
 ## 9.3 Similar right triangles and geometric means
 
@@ -256,7 +276,9 @@ $$
 CD^2=AD\cdot DB.
 $$
 
-![[assets/right-triangle-altitude-mean.png]]
+![[assets/geometry_2-right-triangle-altitude-mean.svg|Right triangle altitude mean]]
+
+Reconstructed diagram: $\angle ACB=90^\circ$, and $CD$ is perpendicular to hypotenuse $AB$.
 
 **Geometric Mean (Leg):** each leg squared equals the hypotenuse times the adjacent hypotenuse segment:
 
@@ -264,7 +286,9 @@ $$
 AC^2=AD\cdot AB,\qquad CB^2=DB\cdot AB.
 $$
 
-![[assets/right-triangle-leg-mean.png]]
+![[assets/geometry_2-right-triangle-leg-mean.svg|Right triangle leg mean]]
+
+Reconstructed diagram: each leg pairs with its adjacent segment on the hypotenuse.
 
 ## 9.4 Tangent ratio
 
@@ -296,8 +320,6 @@ $$
 K=\frac12bc\sin A=\frac12ac\sin B=\frac12ab\sin C.
 $$
 
-![[assets/triangle-area-formulas.png]]
-
 **Law of Sines:**
 
 $$
@@ -305,8 +327,6 @@ $$
 \qquad
 \frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}.
 $$
-
-![[assets/law-of-sines-formulas.png]]
 
 **Law of Cosines:**
 
@@ -318,8 +338,6 @@ c^2&=a^2+b^2-2ab\cos C.
 \end{aligned}
 $$
 
-![[assets/law-of-cosines-formulas.png]]
-
 ## 10.1 Lines and segments associated with circles
 
 The original sheet ends with these core definitions:
@@ -328,6 +346,5 @@ The original sheet ends with these core definitions:
 - **Diameter:** a chord containing the center of the circle.
 - **Secant:** a line intersecting a circle at two points.
 - **Tangent:** a line in the circle's plane intersecting the circle at exactly one point, the **point of tangency**.
+- **Tangent rays and segments:** the tangent ray $\overrightarrow{AB}$ and tangent segment $\overline{AB}$ are also called tangents.
 - **Tangent segments:** segments joining a point outside a circle to its points of tangency.
-
-![[assets/circle-lines-and-segments.png]]
