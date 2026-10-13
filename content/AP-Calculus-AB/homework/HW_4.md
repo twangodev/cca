@@ -46,7 +46,9 @@ Original entries: $x=-4$ (undefined at $a(-4)$); $x=-2,2,4$ (left and right limi
 
 ### 7 and 18. Constructed graphs
 
-![[../assets/diagrams/HW_4-continuity-sketches.png|Original sketches for questions 7 and 18]]
+![[../assets/diagrams/ab_home_1-hw-4-continuity-schematics.svg|Reconstructed continuity sketches]]
+
+Qualitative redraws preserving the hole at $x=3$, the open and closed branches at $x=5$, and the two-sided divergence plus isolated value at $x=-2$. Unlabeled heights and curve shapes are schematic; no missing formula is supplied.
 
 For 18 the written explanation identifies a discontinuity at $x=-2$ because the one-sided behavior differs from the function value. The full question and conditions for the constructed graph are absent.
 
@@ -71,7 +73,9 @@ $$
 
 Original answer: “4, left.”
 
-![[../assets/diagrams/HW_4-one-sided-continuity.png|Original sketch for question 42]]
+![[../assets/diagrams/ab_home_1-hw-4-one-sided-continuity.svg|Left-continuity schematic at x equals 4]]
+
+Schematic redraw retaining a closed left-branch endpoint and open right-branch endpoint at $x=4$. The branch heights are not specified by the source.
 
 ### 46. Piecewise continuity — conflicting signs in the source
 
@@ -146,10 +150,14 @@ If the limits of $f$ and $f+g$ exist, the limit of $-g$ exists, and therefore th
 
 Original answer: False. The sketches show separate functions with opposite jumps near $a$, while their product approaches $-b^2$.
 
-![[../assets/diagrams/HW_4-product-counterexample.png|Original functions and product sketch]]
+![[../assets/diagrams/ab_home_1-hw-4-product-counterexample.svg|Opposite jumps and product limit schematic]]
+
+Qualitative redraw of the opposite jumps and product sketch. The one-sided values approach $\pm b$ in opposite orders, so the product approaches $-b^2$ from both sides. The isolated product value is retained schematically; its exact height and the values of $f(a)$ and $g(a)$ are not supplied.
 
 ### 4. Continuity is required for the intermediate value theorem
 
 Original answer: False. “Function needs to be continuous for this to be true, according to IVT.” The student draws a sample where an intermediate height is attained and a discontinuous sample where it is skipped.
 
-![[../assets/diagrams/HW_4-IVT-counterexamples.png|Original true and false samples]]
+![[../assets/diagrams/ab_home_1-hw-4-ivt-schematics.svg|Reconstructed intermediate-height examples]]
+
+Qualitative redraws of the student’s “sample true” and “sample false”: an intermediate height is attained on the left and skipped on the right. Both source sketches include a discontinuity; the left drawing is an example of attaining a height, not an application of the continuity hypothesis of IVT. Unreadable axis-height labels are not assigned numerical values.

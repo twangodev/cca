@@ -70,9 +70,11 @@ The known intersection is $(-1,1)$; the other is $\boxed{(1,-1)}$.
 > $$y'=\frac{y-2x}{2y-x}.$$
 > It still equals $1$ at $(-1,1)$, so the normal line and other intersection written in the source are correct despite the copied derivative.
 
-**Original sketch:**
+**Reconstructed curve:**
 
-![[../assets/diagrams/hw2-6b-58-normal-line.jpg|Curve and normal line]]
+![[../assets/diagrams/ab_home_1-hw2-6b-normal-line.svg|Curve and normal line]]
+
+Exact plot of $x^2-xy+y^2=3$ and its normal $y=-x$, with both intersections marked.
 
 ## 60. Tangents to $x^2+4y^2=36$ through $(12,3)$
 

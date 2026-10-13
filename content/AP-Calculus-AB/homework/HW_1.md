@@ -37,7 +37,7 @@ James Ding's handwritten “Math N/A: Alg & Precal Review.” [Original three-pa
 
 - **(a)** $\cos225^\circ=-\cos45^\circ=-\sqrt2/2$.
 - **(b)** $\tan(-3\pi/2)$: DNE, since cosine vanishes.
-- **(c)** $\sin(49\pi/6)=\sin(\pi/6)=1/2$ after subtracting full rotations.
+- **(c)** $\sin(17\pi/6)=\sin(5\pi/6)=\sin(\pi/6)=1/2$ after subtracting $2\pi$ and using the reference angle.
 - **(d)** $\cos^{-1}(-1/\sqrt2)=3\pi/4$.
 
 ### 7 — answers without prompts
@@ -155,13 +155,22 @@ $$(-\infty,-3)\cup(-3,0)\cup(3,\infty).$$
 
 The canceled factor still leaves a hole at $-3$; the original answer correctly excludes it.
 
-## Original sketches and visual work
+## Unit-circle constructions
 
-These crops preserve the source diagrams and any visual annotations that accompany the transcribed work. The printable PDF remains linked above.
+The unit circles below are generated from the written angle expressions. The printable PDF remains linked above.
 
-![[../assets/diagrams/hw-1-problem-6a-unit-circle.jpg|problem 6a unit circle]]
+![[../assets/diagrams/ab_home_1-hw-1-6a-unit-circle.svg|Unit circle for 225 degrees]]
 
-![[../assets/diagrams/hw-1-problem-6c-unit-circle.jpg|problem 6c unit circle]]
+Unit-circle construction for $225^\circ$, consistent with the written cosine answer.
 
-![[../assets/diagrams/hw-1-problem-6d-unit-circle.jpg|problem 6d unit circle]]
+![[../assets/diagrams/ab_home_1-hw-1-6c-unit-circle.svg|Unit circle for 17 pi over 6]]
 
+Unit-circle construction for $17\pi/6$, whose terminal angle is $5\pi/6$ after subtracting one full turn.
+
+![[../assets/diagrams/ab_home_1-hw-1-6d-unit-circle.svg|Unit circle for 3 pi over 4]]
+
+Unit-circle construction for the principal inverse-cosine answer $3\pi/4$.
+
+
+> [!correction] Question 6c — transcription
+> The earlier Markdown transcribed the handwritten numerator $17$ as $49$. The source gives $17\pi/6$, with terminal angle $5\pi/6$ in quadrant II, matching the original sketch. The corrected transcription and generated construction preserve the student's sine answer $1/2$.

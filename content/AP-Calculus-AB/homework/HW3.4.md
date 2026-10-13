@@ -119,7 +119,9 @@ $$
 
 The second derivative vanishes at $x=\pm1/\sqrt3$. Concave up on $(-1/\sqrt3,1/\sqrt3)$; concave down on $(-\infty,-1/\sqrt3)\cup(1/\sqrt3,\infty)$.
 
-![[../assets/diagrams/hw3-4-48-rational-curve.jpg|Original rational-function sketch]]
+![[../assets/diagrams/ab_home_1-hw3-4-48-rational.svg|Rational function with horizontal asymptote]]
+
+Exact plot of the written function, including its minimum $(0,1)$ and horizontal asymptote $y=2$.
 
 ## 50. $y=x/\sqrt{x^2+1}$
 
@@ -137,25 +139,34 @@ $$
 
 so the function is concave up on $(-\infty,0)$ and concave down on $(0,\infty)$.
 
-![[../assets/diagrams/hw3-4-50-radical-curve.jpg|Original radical-function sketch]]
+![[../assets/diagrams/ab_home_1-hw3-4-50-radical.svg|Radical function with horizontal asymptotes]]
+
+Exact plot of $x/\sqrt{x^2+1}$ with horizontal asymptotes $y=\pm1$.
 
 ## 56. $y=x^2(x^2-1)(x+2)$
 
 **Student work:** Leading degree is $5$ with positive coefficient, so $y\to\infty$ as $x\to\infty$ and $y\to-\infty$ as $x\to-\infty$. The $x$-intercepts are $0,\pm1,-2$; the $y$-intercept is $0$.
 
-![[../assets/diagrams/hw3-4-56-polynomial.jpg|Original polynomial sketch]]
+![[../assets/diagrams/ab_home_1-hw3-4-56-polynomial.svg|Polynomial plot with correct root multiplicities]]
 
-The source sketch is preserved. The root at $0$ has even multiplicity, so the graph touches the axis there rather than crossing.
+Exact plot of the written polynomial; the correction below explains its difference from the original sketch.
+
+> [!correction] Root multiplicities in the sketch
+> The original sketch crosses at $0$ and appears to touch at $1$. For the written polynomial, the double root at $0$ touches the axis, while the simple root at $1$ crosses. The regenerated plot follows the polynomial; the original sketch remains in the linked PDF.
 
 ## 58. Original graph answer
 
-![[../assets/diagrams/hw3-4-58-curve.jpg|Problem 58 curve sketch]]
+![[../assets/diagrams/ab_home_1-hw3-4-58-schematic.svg|Qualitative curve and marked inflection]]
+
+Qualitative redraw of the source curve, retaining its origin crossing, local turns, end directions, and marked right-branch inflection. Curve control points and vertical heights are schematic, not measured data or an inferred function.
 
 The drawing labels an inflection location on the right branch. No formula or full prompt is provided.
 
 ## 60. Original graph answer
 
-![[../assets/diagrams/hw3-4-60-curve.jpg|Problem 60 curve with corner at origin]]
+![[../assets/diagrams/ab_home_1-hw3-4-60-schematic.svg|Qualitative curve with corner at the origin]]
+
+Qualitative redraw preserving the sharp origin corner, descending left branch, and right-hand rise and fall. No equation or numerical vertical scale is asserted.
 
 No formula or full prompt is provided.
 

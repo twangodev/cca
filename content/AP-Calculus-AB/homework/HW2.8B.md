@@ -4,7 +4,9 @@ Reviewed handwritten work, pages 1–3. Full textbook questions are missing; the
 
 ## 22. Right-triangle rate
 
-![[../assets/diagrams/hw2-8b-22-triangle.jpg|Triangle with legs 8 and 1]]
+![[../assets/diagrams/ab_home_1-hw2-8b-22-triangle.svg|Right triangle with legs 8 and 1]]
+
+Reconstructed from the labeled sides $8$, $1$, and $\sqrt{65}$; the unresolved rate sign is discussed below.
 
 **Student work:** $a^2+b^2=c^2$ implies $a a'+b b'=c c'$. At $a=8$, $b=1$, $c=\sqrt{65}$, the sheet writes $8a'+0=\sqrt{65}(1)$, then boxes
 
@@ -17,7 +19,9 @@ $$
 
 ## 23. Separation rate
 
-![[../assets/diagrams/hw2-8b-23-motion.jpg|Two moving objects and their separation]]
+![[../assets/diagrams/ab_home_1-hw2-8b-23-motion.svg|Separation geometry]]
+
+Schematic redraw of the source geometry: the vertical separation is $100+140=240$ and the horizontal separation is $100$. Dashed lines show the separation and its right-triangle construction.
 
 **Student work:** $a a'+b b'=c c'$. At the shown instant, $a=240$, $a'=25+35=60$, $b'=0$, $c=260$:
 
@@ -27,9 +31,15 @@ $$
 
 ## 27. Filling a trapezoidal trough
 
-![[../assets/diagrams/hw2-8b-27-trough.jpg|Trough cross-section]]
-![[../assets/diagrams/hw2-8b-27-water.jpg|Water cross-section]]
-![[../assets/diagrams/hw2-8b-27-similarity.jpg|Similar-triangle dimensions]]
+![[../assets/diagrams/ab_home_1-hw2-8b-27-trough.svg|Trapezoidal trough cross-section]]
+
+Full trough cross-section, with source dimensions in centimeters.
+![[../assets/diagrams/ab_home_1-hw2-8b-27-water.svg|Water cross-section]]
+
+Schematic water cross-section showing the two extra widths $b$ and depth $h$. The calculation below converts lengths to meters.
+![[../assets/diagrams/ab_home_1-hw2-8b-27-similarity.svg|Similar triangles in the trough]]
+
+Similar-triangle construction giving $b/h=25/50=1/2$.
 
 **Student work:** The full cross-section has top width $80$, bottom width $30$, height $50$, so $80-2a=30$ gives $a=25$. Similarity gives $25/50=b/h$, hence $b=h/2$.
 
@@ -51,7 +61,9 @@ $$
 
 ## 29. Filling a cone
 
-![[../assets/diagrams/hw2-8b-29-cone.jpg|Cone cross-section with r equal to h over 2]]
+![[../assets/diagrams/ab_home_1-hw2-8b-29-cone.svg|Cone radius and height]]
+
+Cone geometry reconstructed from the written relation $r=h/2$; the perspective drawing is schematic.
 
 **Student work:** $r=h/2$ gives
 
@@ -67,7 +79,9 @@ $$
 
 ## 30. Angle of elevation
 
-![[../assets/diagrams/hw2-8b-30-elevation.jpg|Angle of elevation geometry]]
+![[../assets/diagrams/ab_home_1-hw2-8b-30-elevation.svg|Angle of elevation triangle]]
+
+Reconstructed elevation triangle with the source lengths and horizontal motion of $8$ ft/s.
 
 **Student work:** $x^2+100^2=200^2$, so $x=100\sqrt3$. Also $\sin\theta=1/2$, hence $\theta=\pi/6$.
 
@@ -88,7 +102,9 @@ The source labels the answer $-1/50\text{ ft/s}$.
 
 ## 31. Equilateral triangle area
 
-![[../assets/diagrams/hw2-8b-31-equilateral.jpg|Equilateral triangle and altitude]]
+![[../assets/diagrams/ab_home_1-hw2-8b-31-equilateral.svg|Equilateral triangle with altitude]]
+
+Equilateral triangle with side $s$, altitude $h$, and half-base $s/2$.
 
 **Student work:**
 
@@ -102,7 +118,9 @@ $$
 
 ## 33. Right-triangle dimensions when $c'=0$
 
-![[../assets/diagrams/hw2-8b-33-triangle.jpg|Triangle with changing legs]]
+![[../assets/diagrams/ab_home_1-hw2-8b-33-triangle.svg|Triangle with changing legs]]
+
+Source geometry and rates, with the leftward motion increasing the horizontal leg $a$ and downward motion decreasing $b$; $c$ is fixed.
 
 **Student work:** $a a'+b b'=c c'$. With $a=3$, $a'=0.2$, $b'=-0.15$, $c'=0$:
 
@@ -151,7 +169,9 @@ The original result is retained; the expanded calculation makes its arithmetic e
 
 ## 45. Changing viewing angle
 
-![[../assets/diagrams/hw2-8b-45-viewing.jpg|Right-triangle viewing geometry]]
+![[../assets/diagrams/ab_home_1-hw2-8b-45-viewing.svg|Viewing angle geometry]]
+
+Right-triangle construction for $\tan\theta=5/a$.
 
 **Student work:** $\sin(\pi/3)/5=\sin(\pi/6)/a$, so $a=5/\sqrt3$. With $\tan\theta=5/a$,
 
@@ -167,7 +187,9 @@ $$
 
 ## 46. Circular motion
 
-![[../assets/diagrams/hw2-8b-46-circle.jpg|Circle and right triangle]]
+![[../assets/diagrams/ab_home_1-hw2-8b-46-circle.svg|Circular motion and 6-8-10 triangle]]
+
+Schematic circle construction and the source $6$–$8$–$10$ triangle at the given instant.
 
 **Student work:** $\sin\theta=h/10$, so $h=10\sin\theta$ and $h'=10\cos\theta\,\theta'$. Using $\cos\theta=8/10$, $\theta'=\pi$:
 
@@ -177,7 +199,9 @@ $$
 
 ## 48. Law of cosines with changing sides
 
-![[../assets/diagrams/hw2-8b-48-sides.jpg|Triangle with 45-degree included angle]]
+![[../assets/diagrams/ab_home_1-hw2-8b-48-sides.svg|Triangle with 45-degree included angle]]
+
+Reconstructed triangle with source side labels $a=3/4$, $b=1/2$, and included angle $45^\circ$; these labels alone do not determine the missing side rates.
 
 **Student work:** $c=\sqrt{a^2+b^2-2ab\cos\theta}$. Holding $\theta=\pi/4$ constant,
 

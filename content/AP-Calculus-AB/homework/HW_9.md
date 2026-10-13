@@ -130,9 +130,11 @@ Student remark: “I prefer 1st derivative.”
 
 (d) Inflection $x$-coordinates: 2, 3, 5, 7.
 
-(e) Original sketch:
+(e) Reconstructed sketch:
 
-![[../assets/diagrams/HW_9-curve-sketch.png|Student's curve for question 36]]
+![[../assets/diagrams/ab_home_1-hw-9-curve-schematic.svg|Reconstructed qualitative student curve]]
+
+Qualitative reconstruction of the student’s curve, using the stated turning locations $x=1,6,8$ and preserving the shoulder and open right endpoint. Vertical heights and the curve between landmarks are schematic, not measured data or an inferred function.
 
 The reference graph needed to verify (a)–(d) is absent.
 
