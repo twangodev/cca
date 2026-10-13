@@ -2,7 +2,7 @@
 
 James Ding, Ellie Ku, Hannah Li · Semester 1 final project
 
-The 13 original slides are transcribed below. Figures retain the original plotted results; the [[s1-report|report]] discusses statistical corrections and limitations.
+The 13 original slides are transcribed below. Population and method figures have been rebuilt as vectors. Typing scatter plots now show a **separate check of the archived CSV data**, with the historical slide charts linked beside them; the [[s1-report|report]] explains the sample mismatch and preserves the original reported results.
 
 ## Slide 1: Title
 
@@ -31,9 +31,13 @@ Hypothesis: People with larger hands tend to type faster.
 - Convenience sample, mainly juniors and seniors.
 - Randomized surveyors to minimize response bias.
 
-![[assets/presentation-grade-gender-population.jpg|CCA high-school population by grade and gender]]
+![[assets/statistics-s1-population.svg|High-school population composition from reported percentages]]
 
-![[assets/presentation-stratified-sampling.jpg|Stratified random sampling illustration]]
+Rebuilt from the report’s stated population shares, without inferring counts. F and M retain the original gender labels.
+
+![[assets/statistics-s1-stratified.svg|Stratified sampling: selected people ringed]]
+
+Illustrative strata reproduce the original diagram: two of six red individuals and three of nine blue individuals selected. These are demonstration counts, not this project’s actual allocation.
 
 > [!warning] Review correction
 > The initial stratified selection and the convenience supplement are distinct sampling methods. Combining them does not yield a random representative sample; nonresponse and replacements matter.
@@ -59,7 +63,9 @@ Monkeytype, using a 30-second timed test.
 
 Measure hand length, hand span, and thumb length in centimeters; collect typing performance with Monkeytype.
 
-![[assets/presentation-hand-measurements.jpg|Hand length, span and thumb measurements]]
+![[assets/statistics-s1-hand-measurements.svg|Schematic of hand length, span and thumb length]]
+
+Measurement schematic, not to scale: wrist crease to middle-finger tip (length), pinky tip to thumb tip (span), and thumb crease to thumb tip (thumb length). [[assets/presentation-hand-measurements.jpg|Original annotated hand photograph]].
 
 ## Slide 8: Unexpected difficulties
 
@@ -73,13 +79,17 @@ Measure hand length, hand span, and thumb length in centimeters; collect typing 
 
 ## Slide 9: Hand length and WPM
 
-![[assets/presentation-hand-length-wpm.jpg|Average WPM versus average hand length]]
+![[assets/statistics-s1-csv-length-wpm-combined.svg|Average WPM versus hand length, archived CSV]]
+
+**Archived-data check:** this vector plot uses 44 complete participants (29 stratified-selection records plus 15 convenience records). Its fitted line is recomputed from the archived fields and differs from the historical slide. [[assets/presentation-hand-length-wpm.jpg|Historical slide chart]]. The equation below is the **original slide’s reported fit**, not the fit in the rebuilt plot.
 
 The chart displays $\widehat{\mathrm{WPM}}=-0.8(\text{average hand length})+89.4$ and $r^2=0.002$.
 
 ## Slide 10: Hand length and accuracy
 
-![[assets/presentation-hand-length-accuracy.jpg|Average accuracy versus average hand length]]
+![[assets/statistics-s1-csv-length-accuracy-combined.svg|Average accuracy versus hand length, archived CSV]]
+
+**Archived-data check:** this vector plot uses 44 complete participants (29 stratified-selection records plus 15 convenience records). Its fitted line is recomputed from the archived fields and differs from the historical slide. [[assets/presentation-hand-length-accuracy.jpg|Historical slide chart]]. The equation below is the **original slide’s reported fit**, not the fit in the rebuilt plot.
 
 The chart displays $\widehat{\mathrm{accuracy}}=-0.76(\text{average hand length})+104.7$ and $r^2=0.025$.
 
@@ -93,7 +103,9 @@ Original slide statements:
 - As expected, people did better on their personal laptops.
 - The line $y=x$ is graphed.
 
-![[assets/presentation-personal-control-comparison.jpg|Personal versus control accuracy, consistency and WPM, with identity lines]]
+![[assets/statistics-s1-csv-control-personal-composite.svg|Archived-CSV personal versus control accuracy, consistency and WPM]]
+
+**Archived-data check:** 44 complete participants; $y=x$ is the identity line in each panel. [[assets/presentation-personal-control-comparison.jpg|Historical three-panel slide chart]]. The slide’s original statements above are retained; sample membership is not assumed identical.
 
 > [!note] Reading the plots
 > The horizontal axis is the control score and the vertical axis is the personal score. Points above $y=x$ have higher personal scores. These plots alone do not establish a statistically significant or causal advantage.

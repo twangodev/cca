@@ -3,6 +3,12 @@
 > [!warning] Review correction
 > The original student report is preserved below with source charts and labeled review corrections. Its hand-size comparison is **observational**: hand size was measured, not assigned. The laptop comparison uses paired measurements, but inconsistent test order, replacements, nonresponse, and a convenience supplement limit causal and population claims. The report’s planned and final sample counts are inconsistent with some charts and archived data; its displayed summaries remain historical reported values.
 
+
+> [!note] Rebuilt figures and archived-data checks
+> Historical histograms below reproduce the **visible original bin counts**, not a fresh CSV calculation. They total 30 cases for the random-sample charts and 45 for most combined charts; the combined **Personal WPM** chart totals 44. The archived CSV files contain 29 complete stratified-selection records and 15 complete convenience records (44 combined), plus a “No Response” row in the random-sample file. The discrepancy cannot be reconciled from the archive.
+>
+> Scatter plots are therefore shown as **separate archived-data checks**, with visible links to the historical charts and the report’s original analysis preserved beneath them. They use the archived Avg WPM, Avg Acc, Avg Hand Length and Average Hand Span columns as recorded; laptop comparisons use the raw personal/control columns. They do not reconstruct missing participants or silently replace historical regressions. See [[stratified-random-sample.csv.html|Stratified-selection CSV]] and [[convenience-sample.csv.html|Convenience CSV]].
+
 Semester 1 project data report
 
 By: James Ding, Ellie Ku, Hannah Li
@@ -48,7 +54,9 @@ These numbers were divided by the total number of high school students to get th
 | 11 | 6 (11.52%) | 4 (7.83%) |
 | 12 | 8 (15.67%) | 11 (21.66%) |
 
-![[assets/s1-report-3-1-sample-space-1.jpg|3 1 sample space]]
+![[assets/statistics-s1-population.svg|High-school population composition from reported percentages]]
+
+Rebuilt from the report’s stated population shares, without inferring counts. F and M retain the original gender labels.
 
 Figure 1
 
@@ -70,7 +78,9 @@ Because we believe keyboard familiarity may be a factor in determining typing sp
 
 When measuring hand size, we used centimeters. Most people’s right and left hands are approximately equal in size, but we measured both to account for any discrepancies. After they finished typing on both laptops, we instructed people to hold out their hands and spread them apart. We took three different measurements of each hand: length, span, and thumb length. Hand length was measured from the tip of the middle finger to the first crease when the wrist bends. Hand span was measured from the tip of the thumb to the tip of the pinky when the hand was spread out. Thumb length was measured from the tip of the thumb to the crease where the thumb bends towards the palm (See Fig. 2). We chose these measurements because they seemed most likely to be attributed to typing speed. Typing relies on extending fingers vertically and horizontally on the keyboard, so we measured hand length and span respectively. Thumb length was measured to also study mobile typing (texting) speed.
 
-![[assets/s1-report-3-4-measuring-hand-size-1.jpg|3 4 measuring hand size]]
+![[assets/statistics-s1-hand-measurements.svg|Schematic of the three hand measurements]]
+
+Measurement schematic, not to scale: wrist crease to middle-finger tip (length), pinky tip to thumb tip (span), and thumb crease to thumb tip (thumb length). [[assets/s1-report-3-4-measuring-hand-size-1.jpg|Original annotated hand photograph]].
 
 Figure 2
 
@@ -89,60 +99,80 @@ To simplify data analysis and determine correlation, we used data from each test
 ### 4.1 Data Distribution And Statistics
 
 ### 4.1.1 Average WPM Distribution (Random Sample)  
-![[assets/s1-report-4-1-1-average-wpm-distribution-random-sample-1.jpg|4 1 1 average wpm distribution random sample]]
+![[assets/statistics-s1-wpm-random.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (30 visible cases); [[assets/s1-report-4-1-1-average-wpm-distribution-random-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the bar chart by CODAP, the average WPM is mound shaped, with most of the random sample achieving speeds between 60-70 WPM. There is one outlier who achieved 118.56 WPM. The data from the random sample had a median of 67.3 WPM, with an mean of 71.2 WPM, with a moderate standard deviation of 23.9 WPM.
 
 ### 4.1.2 Average WPM Distribution (Random and Convenience Sample)  
-![[assets/s1-report-4-1-2-average-wpm-distribution-random-and-convenience-sample-1.jpg|4 1 2 average wpm distribution random and convenience sample]]
+![[assets/statistics-s1-wpm-combined.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (44 visible cases); [[assets/s1-report-4-1-2-average-wpm-distribution-random-and-convenience-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary. The horizontal axis remains **Personal WPM**, as in the source, despite the subsection’s “Average WPM” heading.
 
 As shown in the bar chart above, most of our random sample and convenience sample achieving speeds between 100-110WPM. There are no outliers within this set of data. Additionally, the data has a median of 81.4 WPM, with a mean of 81.8 WPM, and a standard deviation of 23.9 WPM. The increase in WPM is most likely because the convenience sample primary comprises of acquaintances of James, or people who typically spend a greater amount of time with technology.
 
 #### 4.1.3 Monkeytype Time 60 Distribution
 
-![[assets/s1-report-4-1-3-monkeytype-time-60-distribution-1.jpg|4 1 3 monkeytype time 60 distribution]]
+![[assets/s1-report-4-1-3-monkeytype-time-60-distribution-2.jpg|Historical Monkeytype Time 60 distribution]]
 
-![[assets/s1-report-4-1-3-monkeytype-time-60-distribution-2.jpg|4 1 3 monkeytype time 60 distribution]]
+Historical external chart retained: exact per-bin counts are not supplied in the archive, so regenerating its bars would require estimating observations. The snapshot also reports 579 million started tests, 343 years of typing, and 198 million completed tests; these are historical site totals, distinct from the leaderboard distribution discussed below.
 
 While the test our group decided to use the time 30 test, Monkeytype does publish it’s time 60 WPM distributions. The data is shown to be skewed right, however when the WPM range is narrowed to 20-120 WPM, it is mound shaped. Most of Monkeytype’s users achieved a WPM between the 70-79 range, which is close to our random sample. Additionally, it is shown that approximately at least 142.5K out of 161.4K (88.2%) Monkeytype users have average a WPM between from 30 to 130, with the data from https://monkeytype.com/about
 
 ### 4.1.4 Average Accuracy (Random Sample)  
-![[assets/s1-report-4-1-4-average-accuracy-random-sample-1.jpg|4 1 4 average accuracy random sample]]
+![[assets/statistics-s1-accuracy-random.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (30 visible cases); [[assets/s1-report-4-1-4-average-accuracy-random-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the bar chart above, the average accuracy is skewed left, with most of the random sample achieving accuracies between 95-100%. There was one outlier, who achieved a 62% accuracy. The data from the random sample had a median of 92.34%, a mean of 91.22%, and a standard deviation of 7.13%. If we remove the outlier the mean will increase, the standard deviation will decrease. Note that no one scored a perfect 100%, with the highest being a 98.18%
 
 ### 4.1.5 Average Accuracy (Random and Convenience Sample)  
-![[assets/s1-report-4-1-5-average-accuracy-random-and-convenience-sample-1.jpg|4 1 5 average accuracy random and convenience sample]]
+![[assets/statistics-s1-accuracy-combined.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (45 visible cases); [[assets/s1-report-4-1-5-average-accuracy-random-and-convenience-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the bar chart, the average accuracy is skewed left, with most of the random sample achieving accuracies between 95-100%. There were two outliers at 62% and 78.305%. The data from the random and convenience sample had a median of 92.28%, a mean of 91.31%, and a standard deviation of 6.67%. If we remove the outlier the mean will increase, the standard deviation will decrease. Note that again, no one scored a perfect 100%. Additionally, with the inclusion of the convenience sample, there was a noticeable increase in accuracy in the 90%-95% range, but without much effect to the median and mean.
 
 ### 4.1.6 Average Consistency Distribution (Random Sample)  
-![[assets/s1-report-4-1-6-average-consistency-distribution-random-sample-1.jpg|4 1 6 average consistency distribution random sample]]
+![[assets/statistics-s1-consistency-random.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (30 visible cases); [[assets/s1-report-4-1-6-average-consistency-distribution-random-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the bar chart, the average consistency is slightly skewed left, with most of the random sample achieving consistencies between 65%-70%. There are no outliers. The data from the random sample had a median of 65.81%, a mean of 65.94%, and a small standard deviation of 6.54%.
 
 ### 4.1.7 Average Consistency Distribution (Random Sample and Convenience Sample)  
-![[assets/s1-report-4-1-7-average-consistency-distribution-random-sample-and-convenience-sample-1.jpg|4 1 7 average consistency distribution random sample and convenience sample]]
+![[assets/statistics-s1-consistency-combined.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (45 visible cases); [[assets/s1-report-4-1-7-average-consistency-distribution-random-sample-and-convenience-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the bar chart, the average consistency is skewed left, with most of the random sample and convenience sample between 65%-70%. There are no outliers. The data from the random and convenience sample has a median of 66.95%, a mean of 67.01%, and a small standard deviation of 6.68%. With the addition of the convenience sample, there is a noticeable increase in consistency within the 70%-75% range, most likely because of the same reason mentioned in 4.1.2
 
 ### 4.1.8 Average Hand Length Distribution (Random Sample)  
-![[assets/s1-report-4-1-8-average-hand-length-distribution-random-sample-1.jpg|4 1 8 average hand length distribution random sample]]
+![[assets/statistics-s1-length-random.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (30 visible cases); [[assets/s1-report-4-1-8-average-hand-length-distribution-random-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the bar chart above, the average hand length is bimodal, with most of the random sample having hand lengths between 16cm-17cm and 18cm-19cm. There is one outlier at 21.59cm. Additionally, the median is 18cm, the mean is 17.61cm, and a small standard deviation of 1.57cm. If we remove the outlier, the mean and standard deviation will decrease.
 
 ### 4.1.9 Average Hand Length Distribution (Random and Convenience Sample)  
-![[assets/s1-report-4-1-9-average-hand-length-distribution-random-and-convenience-sample-1.jpg|4 1 9 average hand length distribution random and convenience sample]]
+![[assets/statistics-s1-length-combined.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (45 visible cases); [[assets/s1-report-4-1-9-average-hand-length-distribution-random-and-convenience-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the bar chart, most of the random sample and convenience sample have hand lengths between 18cm-19cm. There are two outliers at 14cm and 21.59cm. Additionally, the median is 17.73cm, with a mean of 17.73, and the standard deviation is a small 1.38cm.
 
 ### 4.1.10 Hand Span Distribution (Random Sample)  
-![[assets/s1-report-4-1-10-hand-span-distribution-random-sample-1.jpg|4 1 10 hand span distribution random sample]]
+![[assets/statistics-s1-span-random.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (30 visible cases); [[assets/s1-report-4-1-10-hand-span-distribution-random-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the chart above, the average hand span is right skew, with most of the random sample having hand spans between 16cm-18cm. There are no outliers, the median is 18.25cm, the mean is 18.6cm, and the standard deviation is a moderate 2.24cm.
 
 ### 4.1.11 Hand Span Distribution (Random and Convenience Sample)  
-![[assets/s1-report-4-1-11-hand-span-distribution-random-and-convenience-sample-1.jpg|4 1 11 hand span distribution random and convenience sample]]
+![[assets/statistics-s1-span-combined.svg|Historical histogram redrawn from visible bar counts]]
+
+Vector redraw of the historical chart (45 visible cases); [[assets/s1-report-4-1-11-hand-span-distribution-random-and-convenience-sample-1.jpg|original chart]]. The following paragraph preserves the original reported summary.
 
 As shown in the chart above, the average hand span is unimodal, with most of the random and convenience sample having hand spans between 18cm-20cm. There are no outliers, the median is 19cm, the mean is 18.76cm, and the standard deviation is a moderate 2.01cm. Compared to the shape of the random sample, there was a noticeable increase in hand spans within the 18cm-22cm range.
 
@@ -152,27 +182,67 @@ As shown in the chart above, the average hand span is unimodal, with most of the
 ### 4.2 Hand Attributes Vs. Typing Characteristics
 
 ### 4.2.1 Average Hand Length vs. Average WPM (Random Sample)  
-![[assets/s1-report-4-2-1-average-hand-length-vs-average-wpm-random-sample-1.jpg|4 2 1 average hand length vs average wpm random sample]]
+![[assets/statistics-s1-csv-length-wpm-random.svg|Separate archived-CSV scatter plot and least-squares fit]]
+
+**Archived-data check (29 complete participants):** the fitted line uses the archived CSV fields.
+
+$$
+\widehat{\mathrm{WPM}}=-0.743L+85.683,\qquad r^2=0.0026
+$$
+
+**Historical chart and reported analysis:** [[assets/s1-report-4-2-1-average-hand-length-vs-average-wpm-random-sample-1.jpg|Original plotted observations and fit]]. Its displayed equation was $\widehat{\mathrm{WPM}}=-0.23L+75$, $r^2=0$, where $L$ is average hand length in cm. The paragraph below refers to that historical chart, whose exact participant set is unresolved.
 
 For the random sample, CODAP calculated r² to be equal to 0, meaning approximately 0% of variability in average WPM can be explained by the linear relationship between average hand length and average WPM. This means the correlation coefficient (r) of 0 indicates perfectly random relationship between the average hand length and average WPM.
 
 ### 4.2.2 Average Hand Length vs. Average WPM (Random and Convenience Sample)  
-![[assets/s1-report-4-2-2-average-hand-length-vs-average-wpm-random-and-convenience-sample-1.jpg|4 2 2 average hand length vs average wpm random and convenience sample]]
+![[assets/statistics-s1-csv-length-wpm-combined.svg|Separate archived-CSV scatter plot and least-squares fit]]
+
+**Archived-data check (44 complete participants):** the fitted line uses the archived CSV fields.
+
+$$
+\widehat{\mathrm{WPM}}=-1.335L+99.994,\qquad r^2=0.0064
+$$
+
+**Historical chart and reported analysis:** [[assets/s1-report-4-2-2-average-hand-length-vs-average-wpm-random-and-convenience-sample-1.jpg|Original plotted observations and fit]]. Its displayed equation was $\widehat{\mathrm{WPM}}=-0.8L+89.4$, $r^2=0.002$, where $L$ is average hand length in cm. The paragraph below refers to that historical chart, whose exact participant set is unresolved.
 
 For the random sample and convenience sample, CODAP calculated r² to be equal to 0.002, meaning approximately 0.2% of variability in average WPM can be explained by the linear relationship between average hand length and average WPM. This means the correlation coefficient (r) of approximately 0.044 indicates a negligible negative linear relationship between the average hand length and average WPM.
 
 ### 4.2.3 Average Hand Length vs. Average Accuracy (Random Sample)  
-![[assets/s1-report-4-2-3-average-hand-length-vs-average-accuracy-random-sample-1.jpg|4 2 3 average hand length vs average accuracy random sample]]
+![[assets/statistics-s1-csv-length-accuracy-random.svg|Separate archived-CSV scatter plot and least-squares fit]]
+
+**Archived-data check (29 complete participants):** the fitted line uses the archived CSV fields.
+
+$$
+\widehat{\mathrm{accuracy}}=-0.782L+105.057,\qquad r^2=0.0293
+$$
+
+**Historical chart and reported analysis:** [[assets/s1-report-4-2-3-average-hand-length-vs-average-accuracy-random-sample-1.jpg|Original plotted observations and fit]]. Its displayed equation was $\widehat{\mathrm{accuracy}}=-0.76L+104.6$, $r^2=0.028$, where $L$ is average hand length in cm. The paragraph below refers to that historical chart, whose exact participant set is unresolved.
 
 For the random sample, CODAP calculated r² to be equal to 0.028, meaning approximately 2.8% of variability in average WPM can be explained by the linear relationship between average accuracy and average hand length. This means the correlation coefficient (r) of approximately 0.167 indicates a negligible negative relationship between the WPM and average hand length. There is one outlier at (19,62) If we remove it, r² will decrease to 0.004. meaning approximately 0.4% of variability in average WPM can be explained by the linear relationship between average accuracy and average hand length. It won’t change the model we chose because the out conclusion we got remain the same. Hand Length has no correlation with accuracy.
 
 ### 4.2.4 Average Hand Length vs. Average Accuracy (Random and Convenience Sample)  
-![[assets/s1-report-4-2-4-average-hand-length-vs-average-accuracy-random-and-convenience-sample-1.jpg|4 2 4 average hand length vs average accuracy random and convenience sample]]
+![[assets/statistics-s1-csv-length-accuracy-combined.svg|Separate archived-CSV scatter plot and least-squares fit]]
+
+**Archived-data check (44 complete participants):** the fitted line uses the archived CSV fields.
+
+$$
+\widehat{\mathrm{accuracy}}=-0.779L+105.156,\qquad r^2=0.0259
+$$
+
+**Historical chart and reported analysis:** [[assets/s1-report-4-2-4-average-hand-length-vs-average-accuracy-random-and-convenience-sample-1.jpg|Original plotted observations and fit]]. Its displayed equation was $\widehat{\mathrm{accuracy}}=-0.76L+104.7$, $r^2=0.025$, where $L$ is average hand length in cm. The paragraph below refers to that historical chart, whose exact participant set is unresolved.
 
 For the random sample and convenience sample, CODAP calculated r² to be equal to 0.025, meaning approximately 2.5% of variability in average accuracy can be explained by the linear relationship between average accuracy and average hand length. This means the correlation coefficient (r) of approximately 0.159 indicates a negligible negative relationship between the average accuracy and average hand length. There is one outlier at (19,62) If we remove it, r² will decrease to 0.007. meaning approximately 074% of variability in average WPM can be explained by the linear relationship between average accuracy and average hand length. It won’t change the model we chose because the out conclusion we got remain the same. Hand Length has no correlation with accuracy.
 
 ### 4.2.5 Average Hand Span vs. Average WPM  
-![[assets/s1-report-4-2-5-average-hand-span-vs-average-wpm-1.jpg|4 2 5 average hand span vs average wpm]]
+![[assets/statistics-s1-csv-span-wpm-random.svg|Separate archived-CSV scatter plot and least-squares fit]]
+
+**Archived-data check (29 complete participants):** the fitted line uses the archived CSV fields.
+
+$$
+\widehat{\mathrm{WPM}}=1.274S+48.874,\qquad r^2=0.0158
+$$
+
+**Historical chart and reported analysis:** [[assets/s1-report-4-2-5-average-hand-span-vs-average-wpm-1.jpg|Original plotted observations and fit]]. Its displayed equation was $\widehat{\mathrm{WPM}}=1.37S+46$, $r^2=0.017$, where $S$ is average hand span in cm. The paragraph below refers to that historical chart, whose exact participant set is unresolved.
 
 For the random sample, CODAP calculated r² to be equal to 0.017, meaning approximately 1.7% of variability in average WPM can be explained by the linear relationship between average WPM and average hand span. This means the correlation coefficient (r) of approximately 0.13 indicates a negligible positive relationship between the WPM and average hand length.
 
@@ -182,37 +252,49 @@ For the random sample, CODAP calculated r² to be equal to 0.017, meaning approx
 ### 4.3 Control Typing Characteristics Vs. Personal Typing Characteristics
 
 ### 4.3.1 Control WPM vs. Personal WPM (Random)  
-![[assets/s1-report-4-3-1-control-wpm-vs-personal-wpm-random-1.jpg|4 3 1 control wpm vs personal wpm random]]
+![[assets/statistics-s1-csv-control-personal-wpm-random.svg|Separate archived-CSV paired laptop comparison]]
+
+**Archived-data check:** 29 complete paired personal/control records, with the identity line $y=x$. [[assets/s1-report-4-3-1-control-wpm-vs-personal-wpm-random-1.jpg|Historical source plot]]. The following paragraph preserves the original report’s interpretation; its participant set is not assumed identical to the CSV.
 
 The equation of the line is y=x has been displayed. The graph very clearly shows that there are more points are above the line, indicating that our random sample tend to have higher WPM on their personal laptop.
 
 #### 4.3.2 Control WPM vs. Personal WPM (Random and Convenience Sample)
 
-![[assets/s1-report-4-3-2-control-wpm-vs-personal-wpm-random-and-convenience-sample-1.jpg|4 3 2 control wpm vs personal wpm random and convenience sample]]
+![[assets/statistics-s1-csv-control-personal-wpm-combined.svg|Separate archived-CSV paired laptop comparison]]
+
+**Archived-data check:** 44 complete paired personal/control records, with the identity line $y=x$. [[assets/s1-report-4-3-2-control-wpm-vs-personal-wpm-random-and-convenience-sample-1.jpg|Historical source plot]]. The following paragraph preserves the original report’s interpretation; its participant set is not assumed identical to the CSV.
 
 The equation of the line is y=x has been displayed. The graph very clearly shows that there are more points are above the line, indicating that our random sample and convenience sample tend to have higher WPM on their personal laptop.
 
 #### 4.3.3 Control Accuracy vs. Personal Accuracy (Random)
 
-![[assets/s1-report-4-3-3-control-accuracy-vs-personal-accuracy-random-1.jpg|4 3 3 control accuracy vs personal accuracy random]]
+![[assets/statistics-s1-csv-control-personal-accuracy-random.svg|Separate archived-CSV paired laptop comparison]]
+
+**Archived-data check:** 29 complete paired personal/control records, with the identity line $y=x$. [[assets/s1-report-4-3-3-control-accuracy-vs-personal-accuracy-random-1.jpg|Historical source plot]]. The following paragraph preserves the original report’s interpretation; its participant set is not assumed identical to the CSV.
 
 The equation of the line is y=x has been displayed. The graph shows that there are slightly more points are above the line, indicating that our random sample tend to be more accurate on their personal laptop. There are some cases where the accuracy on the personal laptop is significantly higher than the control laptop.
 
 #### 4.3.4 Control Accuracy vs. Personal Accuracy (Random and Convenience Sample)
 
-![[assets/s1-report-4-3-4-control-accuracy-vs-personal-accuracy-random-and-convenience-sample-1.jpg|4 3 4 control accuracy vs personal accuracy random and convenience sample]]
+![[assets/statistics-s1-csv-control-personal-accuracy-combined.svg|Separate archived-CSV paired laptop comparison]]
+
+**Archived-data check:** 44 complete paired personal/control records, with the identity line $y=x$. [[assets/s1-report-4-3-4-control-accuracy-vs-personal-accuracy-random-and-convenience-sample-1.jpg|Historical source plot]]. The following paragraph preserves the original report’s interpretation; its participant set is not assumed identical to the CSV.
 
 The equation of the line is y=x has been displayed. The graph shows that there are slightly more points are above the line, indicating that our random sample and convenience sample tend to be more accurate on their personal laptop. There are some cases where the accuracy on the personal laptop is significantly higher than the control laptop.
 
 #### 4.3.5 Control Consistency vs. Personal Consistency (Random)
 
-![[assets/s1-report-4-3-5-control-consistency-vs-personal-consistency-random-1.jpg|4 3 5 control consistency vs personal consistency random]]
+![[assets/statistics-s1-csv-control-personal-consistency-random.svg|Separate archived-CSV paired laptop comparison]]
+
+**Archived-data check:** 29 complete paired personal/control records, with the identity line $y=x$. [[assets/s1-report-4-3-5-control-consistency-vs-personal-consistency-random-1.jpg|Historical source plot]]. The following paragraph preserves the original report’s interpretation; its participant set is not assumed identical to the CSV.
 
 The equation of the line y=x has been displayed. While there are slightly more points above the line, it is shown that in a couple cases that the random sample have a significantly higher consistency with their personal laptop. There are multiple cases where the consistency on the personal laptop is much higher than the control laptop.
 
 #### 4.3.6 Control Consistency vs. Personal Consistency (Random and Convenience Sample)
 
-![[assets/s1-report-4-3-6-control-consistency-vs-personal-consistency-random-and-convenience-sample-1.jpg|4 3 6 control consistency vs personal consistency random and convenience sample]]
+![[assets/statistics-s1-csv-control-personal-consistency-combined.svg|Separate archived-CSV paired laptop comparison]]
+
+**Archived-data check:** 44 complete paired personal/control records, with the identity line $y=x$. [[assets/s1-report-4-3-6-control-consistency-vs-personal-consistency-random-and-convenience-sample-1.jpg|Historical source plot]]. The following paragraph preserves the original report’s interpretation; its participant set is not assumed identical to the CSV.
 
 The equation of the line y=x has been displayed. While there are more points above the line, it is shown that in a couple cases that the random sample and convenience sample have a significantly higher consistency with their personal laptop. There are multiple cases where the consistency on the personal laptop is much higher than the control laptop.
 
