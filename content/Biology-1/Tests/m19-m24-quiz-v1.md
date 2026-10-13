@@ -140,3 +140,9 @@
 
     - Sphygmomanometer: This is the traditional device used to measure blood pressure, consisting of an inflatable cuff to restrict blood flow and a mercury or aneroid manometer to measure the pressure.
     - Automated blood pressure monitor: This is an electronic device that automatically measures blood pressure using an oscillometric method, providing digital readings.
+
+## Review and corrections
+
+- **Question 9:** The selected option gives only a partial route and mixes blood supply with filtrate flow. A fuller sequence is renal artery → afferent arteriole → glomerulus → Bowman's capsule → proximal tubule → loop of Henle → distal tubule → collecting duct → renal pelvis → ureter → bladder → urethra.
+- **Question 15:** The sinoatrial and atrioventricular nodes are specialized **cardiac cells**, not neurons. Autonomic nerves influence rate, but the intrinsic pacemaker/conduction system generates and conducts the heartbeat.
+- **Question 18:** The named devices are preserved as the original response; the archive does not establish which instruments were actually used in class.

@@ -1,4 +1,4 @@
-# Module 16, 17, 27, 12 Phylogeny, Bacteria, Virus, Immune System, Bioteachnology Test v1
+# Module 16, 17, 27, 12 Phylogeny, Bacteria, Virus, Immune System, Biotechnology Test v1
 
 ## Multiple Choice
 
@@ -26,7 +26,7 @@
     4. **Are treated with antibiotics**
     5. **Are enclosed by cell wall**
 
-4. An individual was infected by the original strain of COVID 19. The same individual was recently exposed to the Omicron variant of COVID-10. Will the same B cell be able to fight the Omicron variant where the antigen is now slightly different due to mutation?
+4. An individual was infected by the original strain of COVID 19. The same individual was recently exposed to the Omicron variant of COVID-19. Will the same B cell be able to fight the Omicron variant where the antigen is now slightly different due to mutation?
 
     1. Yes. B cell can fight every pathogen with which it encounters.
     2. **No. B cells can only produce antibodies targeting the original antigen.**
@@ -58,11 +58,11 @@
     4. Innate immunity
     5. **Secondary response**
 
-8. When loading and running a gef electrophoresis, you should (Select all correct choices)
+8. When loading and running a gel electrophoresis, you should (Select all correct choices)
 
     1. make sure to insert the micropipette tip into the well touching the bottom of the well while loading the sample
     2. **always turn off and unplug the electric cable opening the gel electrophoresis chamber.**
-    3. place the agarose gel with the well closest to the positive end of the gef electrophoresis chamber.
+    3. place the agarose gel with the well closest to the positive end of the gel electrophoresis chamber.
     4. **gently handle the agarose gel and load the samples by having the micropipette tip just on top of the well.**
     5. allow the gel electrophoresis to run overnight as there is no concern about running too long as it will give you better separation.
 
@@ -158,3 +158,19 @@
     Table 1. Percentage of identical nucleotides in PhyA coding sequences for five species:
 
     ![cladogram.png](assets/cladogram-2.png)
+
+## Review and corrections
+
+| Item | Reviewed correction or uncertainty |
+| --- | --- |
+| Multiple choice 4 | The selected absolute “No” is too strong. Some memory B cells and antibodies are **cross-reactive** with conserved epitopes on variants; mutations can reduce recognition without eliminating all prior immunity. Affinity maturation can also alter antibody breadth. [Primary study of cross-variant memory](https://pmc.ncbi.nlm.nih.gov/articles/PMC9162083/). |
+| Multiple choice 9 | None of the four exact recognition sites appears in the displayed DNA sequence: **none of the enzymes** is the supported answer. The source contains no recorded selection. EcoRI's complementary target is `3′-CTTAAG-5′`; the table's `CITAAG` is a typo. |
+| Multiple choice 10.5 | The selected dog-to-human claim is not supported by this record. A CDC household study documented predominantly human-to-pet spread, not transmission from dogs or cats to humans. Do not use this statement as the explanation of COVID-19's zoonotic origin. [CDC study](https://wwwnc.cdc.gov/eid/article/28/12/22-0215_article). |
+| Multiple choice 11 | Bacteria have ribosomes but lack typical membrane-bound eukaryotic organelles, and **not all bacteria have a cell wall**. A viral **capsid** is not a cellular capsule. The question contains additional overgeneralizations beyond its selected systemic/localized answer. |
+| Multiple choice 12 | Binary fission is correct. The unselected statement about bacterial double-stranded chromosomal DNA is also generally true, so “single correct choice” is problematic. |
+| Multiple choice 17 | Serial passage can attenuate viruses, but egg-based growth alone does not identify a vaccine as attenuated: egg-grown virus can also be inactivated. |
+| Multiple choice 18 | The referenced vertebrate cladogram is **not present** in this archive. The amniote-egg answer is retained; the actual labeled tree cannot be checked. |
+| Multiple choice 19 | The image visibly circles **B**. The referenced character table is **missing**, preventing verification against that table. |
+| Multiple choice 20 | The image visibly circles **B**, consistent with the largest listed identity (97.3%) between *A. thaliana* and *A. halleri*. A single gene's similarity is evidence, not a complete species-tree inference. |
+
+Related: [[../Unit-5-The-Diversity-of-Life/m17-l1|Bacteria]], [[../Unit-6-The-Human-Body/m27-l2|Immunity]].

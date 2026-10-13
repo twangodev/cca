@@ -2,4 +2,4 @@
 
 ## Contents
 
-- [[m17-l1|Module 17 Lesson 1 Progress Check]]
+- [[m17-l1|Bacteria and prokaryotic diversity (M17 L1)]]

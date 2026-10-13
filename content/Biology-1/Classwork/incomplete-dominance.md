@@ -44,7 +44,7 @@
     Phenotype ratio: 1 Red (RR) : 2 Roan (Rr) : 1 White (rr).
 
     If they have 12 calves:
-    - Number of red offspring: \( \frac{1}{4} \times 12 = 3 \).
+    - Number of red offspring: $ \frac{1}{4} \times 12 = 3 $.
 
 5. 1. **Frequency of Pink Flowers in the F2 Generation**
 
@@ -57,7 +57,7 @@
 
         Phenotype ratio: 1 Red (RR) : 2 Pink (Rr) : 1 White (rr).
 
-        Frequency of pink flowers in the F2 generation: \( \frac{2}{4} = \frac{1}{2} = 50\% \).
+        Frequency of pink flowers in the F2 generation: $ \frac{2}{4} = \frac{1}{2} = 50\% $.
 
     2. **Number of White Offspring in F1**
 
@@ -76,6 +76,13 @@
 
         | F2 Generation | Phenotype | Ratio | Number of Offspring              |
         |---------------|-----------|-------|----------------------------------|
-        | RR            | Red       | 1/4   | \( \frac{1}{4} \times 60 = 15 \) |
-        | Rr            | Pink      | 1/2   | \( \frac{1}{2} \times 60 = 30 \) |
-        | rr            | White     | 1/4   | \( \frac{1}{4} \times 60 = 15 \) |
+        | RR            | Red       | 1/4   | $ \frac{1}{4} \times 60 = 15 $ |
+        | Rr            | Pink      | 1/2   | $ \frac{1}{2} \times 60 = 30 $ |
+        | rr            | White     | 1/4   | $ \frac{1}{4} \times 60 = 15 $ |
+
+## Review and corrections
+
+- **Question 1:** The trailing “3” in the original prompt conflicts with the worked result. $RR \times Rr$ produces **two genotypes**, $RR$ and $Rr$.
+- **Question 3:** Pink heterozygotes indicate **incomplete dominance**, so the prompt's “red is dominant to white” wording is imprecise.
+- **Question 4:** Roan cattle display red and white hairs together: this is **codominance**, unlike pink flowers. Three red calves out of 12 is an expected count, not a guaranteed outcome.
+- **Question 5:** The F1 summary table's cross should be **$RR \times rr$**, producing all pink $Rr$ offspring. $Rr \times Rr$ is the F2 cross, with a 1:2:1 ratio. The numerical answers (0 white F1, 50% pink F2) are correct. See [[codominance|Codominance]].

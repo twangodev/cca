@@ -4,9 +4,9 @@
 
 1. At a flower farm, the farmer decides to cross red dahlias with yellow dahlias to produce dahlias with mixed stripes of red and yellow for an upcoming dahlia competition. The offspring (F1 generation) all showed red-yellow stripes. Not knowing genetics, the farmer decides to cross the F1 flowers with the original red dahlias, hoping to get more red stripes in the red-yellow striped flowers. Would the farmer succeed in getting more red stripes in the red-yellow striped flowers? Why or why not? What is the phenotypic ratio of the F2 offspring? Show your work. (3 points)
 
-    Let's denote the alleles for red and yellow color as \( R \) and \( Y \), respectively. The genotype of the original red dahlias is \( RR \), and the genotype of the original yellow dahlias is \( YY \). The F1 generation (red-yellow striped dahlias) have the genotype \( RY \).
+    Let's denote the alleles for red and yellow color as $ R $ and $ Y $, respectively. The genotype of the original red dahlias is $ RR $, and the genotype of the original yellow dahlias is $ YY $. The F1 generation (red-yellow striped dahlias) have the genotype $ RY $.
 
-    When the farmer crosses the F1 \( RY \) flowers with the original red \( RR \) flowers, we can use a Punnett square to predict the outcomes:
+    When the farmer crosses the F1 $ RY $ flowers with the original red $ RR $ flowers, we can use a Punnett square to predict the outcomes:
 
     |   | R  | R  |
     |---|----|----|
@@ -15,37 +15,37 @@
 
     The possible genotypes of the offspring from this cross are:
 
-    - 50% \( RR \) (solid red)
-    - 50% \( RY \) (red-yellow striped)
+    - 50% $ RR $ (solid red)
+    - 50% $ RY $ (red-yellow striped)
 
     Phenotypically, this cross would result in:
 
     - 50% solid red dahlias
     - 50% red-yellow striped dahlias
 
-    The farmer's objective was to get more red stripes in the red-yellow striped flowers. However, by crossing the F1 generation \( RY \) with the red \( RR \) flowers, the farmer does not increase the proportion of red stripes in the striped flowers. Instead, the farmer produces half solid red flowers and half red-yellow striped flowers. The number of red stripes in the striped flowers remains unchanged.
+    The farmer's objective was to get more red stripes in the red-yellow striped flowers. However, by crossing the F1 generation $ RY $ with the red $ RR $ flowers, the farmer does not increase the proportion of red stripes in the striped flowers. Instead, the farmer produces half solid red flowers and half red-yellow striped flowers. The number of red stripes in the striped flowers remains unchanged.
 
     The phenotypic ratio of the F2 offspring from this specific cross is:
 
     - 1 solid red : 1 red-yellow striped
 
-    So, the phenotypic ratio is \( 1:1 \).
+    So, the phenotypic ratio is $ 1:1 $.
 
     Work and Explanation:
 
-    1. Initial Cross: \( RR \) (red) x \( YY \) (yellow)
-        - All F1 offspring are \( RY \) (red-yellow striped).
+    1. Initial Cross: $ RR $ (red) x $ YY $ (yellow)
+        - All F1 offspring are $ RY $ (red-yellow striped).
 
-    2. Cross F1 with Red Dahlias: \( RY \) (red-yellow striped) x \( RR \) (red)
+    2. Cross F1 with Red Dahlias: $ RY $ (red-yellow striped) x $ RR $ (red)
         - Punnett square analysis:
-            - 50% \( RR \) (solid red)
-            - 50% \( RY \) (red-yellow striped)
+            - 50% $ RR $ (solid red)
+            - 50% $ RY $ (red-yellow striped)
 
     3. Phenotypic Outcome:
         - 50% solid red
         - 50% red-yellow striped
 
-    Therefore, the farmer would not succeed in getting more red stripes in the red-yellow striped flowers, and the phenotypic ratio of the F2 offspring is \( 1:1 \) (solid red: red-yellow striped).
+    Therefore, the farmer would not succeed in getting more red stripes in the red-yellow striped flowers, and the phenotypic ratio of the F2 offspring is $ 1:1 $ (solid red: red-yellow striped).
 
 2. In grapefruit trees, white fruit color is dominant over red. A breeder wants to know if his white grapefruit tree is homozygous or heterozygous. What should he do? How would he know? (2 points)
 
@@ -82,21 +82,21 @@
 
     Danny's Genotype
 
-    - Danny has type B blood. His genotype can be either \( B \) (BB or BO).
-    - Danny's father has type O blood (genotype \( OO \)).
-    - Since Danny's father can only pass on the \( O \) allele, Danny's genotype must be \( BO \).
+    - Danny has type B blood. His genotype can be either $ B $ (BB or BO).
+    - Danny's father has type O blood (genotype $ OO $).
+    - Since Danny's father can only pass on the $ O $ allele, Danny's genotype must be $ BO $.
 
     Veronica's Genotype:
 
-    - Veronica has type A blood. Her genotype can be either \( A \) (AA or AO).
-    - Veronica's brother has type O blood (genotype \( OO \)).
-    - Since Veronica's parents must each carry an \( O \) allele to have a child with type O blood, her father with type B blood must be \( BO \) and her mother must be \( AO \) or \( OO \).
-    - Given that Veronica's father is \( BO \) and her brother is \( OO \), her mother's genotype must be \( AO \).
-    - Therefore, Veronica's genotype is \( AO \).
+    - Veronica has type A blood. Her genotype can be either $ A $ (AA or AO).
+    - Veronica's brother has type O blood (genotype $ OO $).
+    - Since Veronica's parents must each carry an $ O $ allele to have a child with type O blood, her father with type B blood must be $ BO $ and her mother must be $ AO $ or $ OO $.
+    - Given that Veronica's father is $ BO $ and her brother is $ OO $, her mother's genotype must be $ AO $.
+    - Therefore, Veronica's genotype is $ AO $.
 
     Possible Genotypes of the Children:
 
-    To find the phenotypic ratios of the children's blood types, we set up a Punnett square for the cross between Danny (\( BO \)) and Veronica (\( AO \)).
+    To find the phenotypic ratios of the children's blood types, we set up a Punnett square for the cross between Danny ($ BO $) and Veronica ($ AO $).
 
     |       | B   | O   |
     |-------|-----|-----|
@@ -129,77 +129,77 @@
 
     Fur Color (C gene):
 
-    - The fur color gene \(C\) exhibits incomplete dominance.
-        - Homozygous \(CC\) results in black fur.
-        - Homozygous \(cc\) results in yellow fur.
-        - Heterozygous \(Cc\) results in bronze fur.
+    - The fur color gene $C$ exhibits incomplete dominance.
+        - Homozygous $CC$ results in black fur.
+        - Homozygous $cc$ results in yellow fur.
+        - Heterozygous $Cc$ results in bronze fur.
 
-    - The male dog has bronze fur, so his genotype is \(Cc\).
-    - The female dog has yellow fur and is heterozygous, so her genotype is \(cc\).
+    - The male dog has bronze fur, so his genotype is $Cc$.
+    - The female dog has yellow fur and is heterozygous, so her genotype is $cc$.
 
     Fur Type (F gene, X-linked):
 
     - Coarse fur is dominant (F) and smooth fur is recessive (f).
-    - The male dog has smooth fur. Since males are XY, his genotype for fur type is \(X^fY\).
-    - The female dog is heterozygous for coarse fur. Since females are XX, her genotype for fur type is \(X^F X^f\).
+    - The male dog has smooth fur. Since males are XY, his genotype for fur type is $X^fY$.
+    - The female dog is heterozygous for coarse fur. Since females are XX, her genotype for fur type is $X^F X^f$.
 
     Possible Gametes
 
-    Male Dog (Cc, \(X^f Y\)):
-    - Fur color: \(C\) or \(c\)
-    - Fur type: \(X^f\) or \(Y\)
+    Male Dog (Cc, $X^f Y$):
+    - Fur color: $C$ or $c$
+    - Fur type: $X^f$ or $Y$
 
-    Female Dog (cc, \(X^F X^f\)):
-    - Fur color: \(c\)
-    - Fur type: \(X^F\) or \(X^f\)
+    Female Dog (cc, $X^F X^f$):
+    - Fur color: $c$
+    - Fur type: $X^F$ or $X^f$
 
     Punnett Square for Fur Color
 
-    | Male \ Female | \(c\)           |
+    | Male \ Female | $c$           |
     |---------------|-----------------|
-    | \(C\)         | \(Cc\) (bronze) |
-    | \(c\)         | \(cc\) (yellow) |
+    | $C$         | $Cc$ (bronze) |
+    | $c$         | $cc$ (yellow) |
 
     Punnett Square for Fur Type
 
     Since the fur type gene is X-linked, we need to consider the combinations separately for male and female offspring. We'll combine the results for a single Punnett square showing both males and females.
 
-    | Male \ Female | \(X^F\)              | \(X^f\)              |
+    | Male \ Female | $X^F$              | $X^f$              |
     |---------------|----------------------|----------------------|
-    | \(X^f\)       | \(X^F X^f\) (coarse) | \(X^f X^f\) (smooth) |
-    | \(Y\)         | \(X^F Y\) (coarse)   | \(X^f Y\) (smooth)   |
+    | $X^f$       | $X^F X^f$ (coarse) | $X^f X^f$ (smooth) |
+    | $Y$         | $X^F Y$ (coarse)   | $X^f Y$ (smooth)   |
 
     Fur Color:
 
-    - \(Cc\) (bronze)
-    - \(cc\) (yellow)
+    - $Cc$ (bronze)
+    - $cc$ (yellow)
 
     Fur Type:
 
-    - \(X^F X^f\) (coarse, female)
-    - \(X^f X^f\) (smooth, female)
-    - \(X^F Y\) (coarse, male)
-    - \(X^f Y\) (smooth, male)
+    - $X^F X^f$ (coarse, female)
+    - $X^f X^f$ (smooth, female)
+    - $X^F Y$ (coarse, male)
+    - $X^f Y$ (smooth, male)
 
     Phenotypic Ratios
 
     Combining the two traits (fur color and fur type):
 
     1. Bronze, Coarse fur:
-        - Genotype: \(Cc\) and \(X^F X^f\) or \(X^F Y\)
-        - Probability: \(1/2 \times 1/2 = 1/4\)
+        - Genotype: $Cc$ and $X^F X^f$ or $X^F Y$
+        - Probability: $1/2 \times 1/2 = 1/4$
 
     2. Bronze, Smooth fur:
-        - Genotype: \(Cc\) and \(X^f X^f\) or \(X^f Y\)
-        - Probability: \(1/2 \times 1/2 = 1/4\)
+        - Genotype: $Cc$ and $X^f X^f$ or $X^f Y$
+        - Probability: $1/2 \times 1/2 = 1/4$
 
     3. Yellow, Coarse fur:
-        - Genotype: \(cc\) and \(X^F X^f\) or \(X^F Y\)
-        - Probability: \(1/2 \times 1/2 = 1/4\)
+        - Genotype: $cc$ and $X^F X^f$ or $X^F Y$
+        - Probability: $1/2 \times 1/2 = 1/4$
 
     4. Yellow, Smooth fur:
-        - Genotype: \(cc\) and \(X^f X^f\) or \(X^f Y\)
-        - Probability: \(1/2 \times 1/2 = 1/4\)
+        - Genotype: $cc$ and $X^f X^f$ or $X^f Y$
+        - Probability: $1/2 \times 1/2 = 1/4$
 
     Final Phenotypic Ratio:
 
@@ -220,39 +220,39 @@
         To determine the chances that the live offspring of an agouti male mouse and a yellow female mouse will display a yellow coat, we need to understand the inheritance pattern of the agouti gene and the mutation that causes the yellow coat.
 
         Let's denote:
-        - \( A \) as the normal agouti allele (black coat).
-        - \( a^y \) as the mutant allele causing the yellow coat.
+        - $ A $ as the normal agouti allele (black coat).
+        - $ a^y $ as the mutant allele causing the yellow coat.
 
         From the problem, we know the following:
-        - Mice with genotype \( AA \) or \( Aa^y \) have an agouti (black) coat.
-        - Mice with genotype \( a^y a^y \) do not survive at birth.
-        - Mice with genotype \( Aa^y \) have a yellow coat.
+        - Mice with genotype $ AA $ or $ Aa^y $ have an agouti (black) coat.
+        - Mice with genotype $ a^y a^y $ do not survive at birth.
+        - Mice with genotype $ Aa^y $ have a yellow coat.
 
-        The agouti male mouse has a genotype of \( AA \) (since it has an agouti coat and no indication of a yellow phenotype).
+        The agouti male mouse has a genotype of $ AA $ (since it has an agouti coat and no indication of a yellow phenotype).
 
-        The yellow female mouse has a genotype of \( Aa^y \) (since she displays the yellow phenotype and is alive, meaning she has only one \( a^y \) allele).
+        The yellow female mouse has a genotype of $ Aa^y $ (since she displays the yellow phenotype and is alive, meaning she has only one $ a^y $ allele).
 
         To find the probabilities of their offspring's genotypes, we set up a Punnett square:
 
-        \[
+        $$
         \begin{array}{c|cc}
         & A & A \\
         \hline
         A^y & AA^y & AA^y \\
         A   & AA   & AA \\
         \end{array}
-        \]
+        $$
 
         From the Punnett square, we see that the possible genotypes of the offspring are:
-        - \( AA \) (50% probability)
-        - \( Aa^y \) (50% probability)
+        - $ AA $ (50% probability)
+        - $ Aa^y $ (50% probability)
 
         Now we consider the phenotypes:
-        - \( AA \) results in an agouti (black) coat.
-        - \( Aa^y \) results in a yellow coat.
+        - $ AA $ results in an agouti (black) coat.
+        - $ Aa^y $ results in a yellow coat.
 
         Therefore, the chances of their live offspring displaying a yellow coat are:
-        - 50% (for \( Aa^y \))
+        - 50% (for $ Aa^y $)
 
         So, the probability that their live offspring will display a yellow coat is 50%.
 
@@ -261,44 +261,44 @@
         To determine the phenotypic ratios of the live offspring when a yellow female mouse is crossed with a yellow male mouse, we need to consider their genotypes.
 
         As established:
-        - Yellow mice have the genotype \( A^y A \).
+        - Yellow mice have the genotype $ A^y A $.
         - These yellow mice can survive because they have one normal allele and one mutant allele.
 
         Let's denote:
-        - \( A \) as the normal agouti allele (black coat).
-        - \( A^y \) as the mutant allele causing the yellow coat.
+        - $ A $ as the normal agouti allele (black coat).
+        - $ A^y $ as the mutant allele causing the yellow coat.
 
-        Both the yellow female mouse and the yellow male mouse have the genotype \( A^y A \).
+        Both the yellow female mouse and the yellow male mouse have the genotype $ A^y A $.
 
         We set up a Punnett square to determine the genotypic combinations of their offspring:
 
-        \[
+        $$
         \begin{array}{c|cc}
         & A^y & A \\
         \hline
         A^y & A^yA^y & A^yA \\
         A   & A^yA & AA \\
         \end{array}
-        \]
+        $$
 
         From the Punnett square, the possible genotypes of the offspring are:
-        - \( A^y A^y \) (25% probability, but these do not survive)
-        - \( A^y A \) (50% probability)
-        - \( AA \) (25% probability)
+        - $ A^y A^y $ (25% probability, but these do not survive)
+        - $ A^y A $ (50% probability)
+        - $ AA $ (25% probability)
 
-        Since the \( A^y A^y \) genotype does not result in live offspring, we exclude them from the phenotypic ratio calculation. The remaining genotypes are \( A^y A \) and \( AA \).
+        Since the $ A^y A^y $ genotype does not result in live offspring, we exclude them from the phenotypic ratio calculation. The remaining genotypes are $ A^y A $ and $ AA $.
 
         Phenotypes based on genotypes:
-        - \( A^y A \) results in a yellow coat.
-        - \( AA \) results in an agouti (black) coat.
+        - $ A^y A $ results in a yellow coat.
+        - $ AA $ results in an agouti (black) coat.
 
         Now, considering only the live offspring:
-        - The \( A^y A \) genotype occurs with a 2 out of 3 probability.
-        - The \( AA \) genotype occurs with a 1 out of 3 probability.
+        - The $ A^y A $ genotype occurs with a 2 out of 3 probability.
+        - The $ AA $ genotype occurs with a 1 out of 3 probability.
 
         So, the phenotypic ratio of the live offspring is:
-        - Yellow coat ( \( A^y A \) ): 2/3
-        - Agouti coat ( \( AA \) ): 1/3
+        - Yellow coat ( $ A^y A $ ): 2/3
+        - Agouti coat ( $ AA $ ): 1/3
 
         Therefore, the phenotypic ratio of their live offspring is 2 yellow : 1 agouti.
 
@@ -332,7 +332,7 @@
     4. Polygenic inheritance
     5. Sex-linked
 
-4. Hemophilia is a sex-linked blood disorder, where an affected person's blood does not clot. A female carrier for hemophilia has a child with an unaffected mal5. If their child is a daughter, what are the chances of the daughter having hemophilia?
+4. Hemophilia is a sex-linked blood disorder, where an affected person's blood does not clot. A female carrier for hemophilia has a child with an unaffected male. If their child is a daughter, what are the chances of the daughter having hemophilia?
 
     1. **0%**
     2. 25%
@@ -340,7 +340,7 @@
     4. 75%
     5. 100%
 
-5. A farmer bought peas to plant in his new fiel4. He was assured that the peas were pure yellow pea plants. Yellow is dominant over green. Which of the following would he do to determine if the seller was honest?
+5. A farmer bought peas to plant in his new field. He was assured that the peas were pure yellow pea plants. Yellow is dominant over green. Which of the following would he do to determine if the seller was honest?
 
     1. Self-pollinate the pea plants.
     2. Cross them with yellow pea plants.
@@ -356,7 +356,7 @@
     4. hybrids
     5. variations
 
-7. Roan cattle inherit their hair color through codominanc5. There are alleles for dark red hair and white hair. What would the heterozygous cattle look like?
+7. Roan cattle inherit their hair color through codominance. There are alleles for dark red hair and white hair. What would the heterozygous cattle look like?
 
     1. Dark red
     2. Pink
@@ -416,3 +416,19 @@ For the following two questions, match the pedigrees with the correct type of in
     3. Galactosemia
     4. **Huntington's disease**
     5. Sickle cell anemia
+
+## Review and corrections
+
+Bold choices and worked responses above are preserved from the original.
+
+| Item | Reviewed correction or qualification |
+| --- | --- |
+| Short answer 1 | This particular $RY \times RR$ mating is a **backcross**, rather than the usual F1 × F1 definition of F2. Its 1:1 result is correct. |
+| Short answer 2 | All-white offspring support $WW$ but do not prove it with a finite sample: a $Ww \times ww$ cross can produce all white by chance, with probability $(1/2)^n$ for $n$ offspring. A red offspring establishes $Ww$ under the model. |
+| Short answer 3 | Veronica's mother must carry A and O, hence AO. The intermediate suggestion that she could be OO is incompatible with an A daughter and a B father. The final 1:1:1:1 child ratio is correct. |
+| Short answer 4 | The female is heterozygous **for fur type**, but yellow $cc$ is homozygous for color. These are hypothetical classroom traits; the problem should not be treated as a description of actual Golden Retriever coat genetics. |
+| Short answer 5.1 | The original simultaneously assigns $Aa^y$ to agouti and yellow. Under the prompt, the heterozygote is **yellow**, $AA$ is agouti, and $a^ya^y$ is lethal. The resulting 50% yellow answer and 2:1 live-offspring ratio in 5.2 are correct. |
+| Multiple choice 2 | The pedigree gives $Aa \times aa$, so **50% unaffected** is correct under the stated recessive model. Actual attached earlobes are not reliably a single-gene trait. [Primary GWAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5812923/). |
+| Multiple choice 7 | “Spotted” is the closest provided choice for expression of both colors; **roan** specifically describes intermingled red and white hairs rather than a blended pink phenotype. |
+
+Related: [[../Classwork/codominance|Codominance]], [[../Classwork/incomplete-dominance|Incomplete dominance]], [[../Classwork/multiple-alleles|ABO crosses]].

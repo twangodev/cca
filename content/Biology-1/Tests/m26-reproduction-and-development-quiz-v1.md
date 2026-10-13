@@ -81,3 +81,14 @@
     3. The embryo becomes a fetus at the end of 8 weeks after fertilization.
     4. There is growth of organs and organ systems in each trimester.
     5. Applying the procedure of amniocentesis during fetal development can be risky in harming the fetus
+
+## Review and corrections
+
+| Item | Reviewed correction or qualification |
+| --- | --- |
+| Question 2 | The vas deferens joins the seminal-vesicle duct to form the **ejaculatory duct**, which opens into the urethra. “Directly connected” omits that intermediate structure. |
+| Question 4 | The two supported choices are **3 (corpus luteum formation)** and **4 (progesterone rises)**. Estrogen's largest normal peak occurs before ovulation; a smaller secondary luteal rise follows. The original selection of 5 is incorrect. |
+| Question 8 | The corpus luteum **already begins progesterone secretion after ovulation**. Implantation-associated hCG sustains it, rather than starting its secretion for the first time. |
+| Question 9 | Cervical dilation is required for vaginal expulsion. Membrane rupture commonly occurs, but the amniotic sac can remain intact during an en-caul birth; rupture is not an absolute prerequisite. [Study of vaginal births with intact membranes](https://pubmed.ncbi.nlm.nih.gov/12052593/). |
+
+Source for the cycle corrections: [Hormonal control of human reproduction](https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction).

@@ -2,5 +2,5 @@
 
 ## Contents
 
-- [[m13-l1|Module 13 Lesson 1 Progress Check]]
-- [[m13-l2|Module 13 Lesson 2 Progress Check]]
+- [[m13-l1|Fossils and geological time (M13 L1)]]
+- [[m13-l2|Early life and common ancestry (M13 L2)]]

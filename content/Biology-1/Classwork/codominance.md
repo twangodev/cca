@@ -54,3 +54,7 @@
     2. Probability of a white chick (WW): 25%
 
 4. A black chicken (BB) and a white chicken (WW) are crossed. The probability that they will have erminette chicks (BW): 100%
+
+## Review and corrections
+
+The prompt's red-cattle genotype `CrCt` appears to be a typo; the response consistently uses `CrCr`. The four crosses and chicken probabilities are correct under the stated codominant models. Expected ratios describe probabilities, not guaranteed small-family counts. See [[incomplete-dominance|Incomplete dominance]] for the contrasting heterozygous phenotype.

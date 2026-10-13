@@ -178,3 +178,21 @@ The karyotype of a fetus is shown below:
 3. The picture above shows the chromosomes found in a species of fruit fly. Determine the following: (2 points)
     1. In Prophase, there would be 3 chromosomes in a fruit fly cell.
     2. In the beginning of Anaphase II, there would be 3 chromatids in a cell.
+
+## Review and corrections
+
+| Item | Reviewed correction or uncertainty |
+| --- | --- |
+| Multiple choice 1 | Meiosis II maintains the haploid state established by meiosis I. Mitosis preserves its starting ploidy and can occur in **haploid or diploid** cells. |
+| Multiple choice 2 | Homologous chromosomes are one maternal and one paternal chromosome carrying corresponding genes; they are **not sister chromosomes**. After replication a homologous pair contains two chromosomes, each with two sister chromatids. None of the choices is a clean general definition. |
+| Multiple choice 3 | The arithmetic is 8 chromosomes per gamete **under the prompt's assumed 8 pairs**; it does not verify the biological species claim. |
+| Multiple choice 4 | Chromatin is DNA plus associated proteins, and a chromatid is a chromosome's DNA–protein unit. These overlapping descriptions are not a strict hierarchy of separately sized objects. |
+| Multiple choice 6 | “Five pairs” means **$n=5$, $2n=10$**, not $2n=5$. Thus $2^5=32$ independently assorted maternal/paternal combinations is the intended result. |
+| Multiple choice 7 | A functional checkpoint can **arrest the cycle for repair**; apoptosis is one possible outcome if damage is irreparable, not an automatic response to every checkpoint failure. |
+| Multiple choice 10 (label K) | The original “Telophase I” is not secure: K shows condensed chromosomes within one cell and is distinct from the clearly partitioned telophase image L. The small unlabelled chromosome detail prevents confident reassignment; keep this item flagged. |
+| Multiple choice 16 | The figure shows **homologous pairs together at the equator: metaphase I of meiosis**. “Metaphase” alone loses the distinction from mitotic metaphase. |
+| Bonus 25 | The selected broad fertility explanation should not be treated as a guaranteed outcome for two individuals with trisomy 21. Fertility and reproductive risks vary; the choices do not establish a certain offspring result. |
+| Short answer Part A | Both prompts are **unanswered in the original record**. The image shows three chromosome-13 copies and XY; this visual observation is not a recovered student answer. Chromosome identities cannot be established as genetically different from this image alone. |
+| Short answer Part B | Items 1 and 2 have no recorded responses. Item 3's referenced fruit-fly image is missing; its listed numerical statements cannot be checked. No solutions have been invented for these gaps. |
+
+Source: [NHGRI meiosis](https://www.genome.gov/genetics-glossary/Meiosis). Related: [[../Unit-2-The-Cell/m9-l1|Mitosis]], [[../Unit-2-The-Cell/m9-l2|Meiosis]].

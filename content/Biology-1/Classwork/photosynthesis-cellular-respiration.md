@@ -29,7 +29,7 @@
     - $ADP$ (Adenosine Diphosphate): Similar to $ATP$, but with only two phosphate groups.
 4. Electron Transport Chain (ETC): This is a series of protein complexes and other molecules that transfer electrons from electron donors to electron acceptors via redox reactions. This movement of electrons creates a proton gradient that drives the synthesis of $ATP$. It's a key step in cellular respiration, occurring in the inner mitochondrial membrane.
 5. Location of $ATP$ Synthase: $ATP$ synthase is located in the inner mitochondrial membrane in eukaryotic cells, and in the plasma membrane of prokaryotic cells.
-6. Transport of $\text{H}^+} (Protons): During ETC, protons are transported across the inner mitochondrial membrane (in eukaryotes) or the plasma membrane (in prokaryotes), from the mitochondrial matrix to the intermembrane space, creating a proton gradient.
+6. Transport of $\text{H}^+$ (Protons): During ETC, protons are transported across the inner mitochondrial membrane (in eukaryotes) or the plasma membrane (in prokaryotes), from the mitochondrial matrix to the intermembrane space, creating a proton gradient.
 7. Effect of Temperature and Light on Photosynthesis:
     - Temperature: Affects the rate of photosynthesis; too low or too high temperatures can slow down or inhibit the process.
     - Light: Essential for photosynthesis; light intensity can influence the rate at which photosynthesis occurs.
@@ -66,3 +66,11 @@
     E_{total} = 38 \cdot 51 = 1938 \text{ kJ} \\
     E_{useful} = \frac{E_{total}}{E_G} \cdot 100 = \frac{1938}{5000} \cdot 100 = 38.76\%
     $$
+
+## Review and corrections
+
+- **Responses 1 and 9:** The overall equations are complementary, but photosynthesis and respiration use different pathways rather than being the same pathway run backward. G3P is the Calvin cycle's exported carbohydrate, later used to build sugars.
+- **Response 2:** Fermentation regenerates NAD⁺; its accompanying **glycolysis** supplies 2 net ATP per glucose. Fermentation itself does not produce additional ATP. [Fermentation](https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen).
+- **Responses 5 and 6:** Chloroplast ATP synthase is also located in the **thylakoid membrane**. In mitochondria protons accumulate in the intermembrane space and flow back to the matrix; in chloroplasts they accumulate in the thylakoid lumen and flow back to the stroma.
+- **Response 10:** The oxidized electron carrier is $NADP^+$; ADP plus inorganic phosphate is needed to make ATP.
+- **Response 15:** The arithmetic is correct **assuming 38 ATP per glucose**, an older theoretical convention. Typical modern eukaryotic estimates are about 30–32 net ATP, making the result $30(51)/5000=30.6\%$ to $32(51)/5000=32.64\%$ with the problem's stated energy values. [Variable ATP yields](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).

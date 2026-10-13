@@ -26,7 +26,7 @@
     2. Structure B
     3. Structure C
     4. **Structure D**
-    5. Both Cand D
+    5. Both C and D
 
 4. What process do the arrows for oxygen going in and water coming out represent in the diagram of the mitochondria?
 
@@ -175,13 +175,13 @@ In the closed chamber, you have plants, some mini snails, and water (in the grav
 
         I predict that Chamber C, which was exposed to red light, might show the highest rate of photosynthesis among the three setups. Red light is part of the wavelengths that are highly effective in driving photosynthesis. Specifically, red light is absorbed well by chlorophyll pigments, which play a crucial role in the photosynthesis process. Although regular sunlight (as in Chamber A) includes red light among other wavelengths, the concentrated red light in Chamber C could potentially drive a higher rate of photosynthesis by providing an optimized wavelength specific for the absorption peaks of the photosynthetic pigments.
 
-2. On Day 2, your mischievous sibling decided to play a prank on you by taking the chamber that was under the red-light lamp and hiding it in a cabinet in the storage room with night at 15$^\circ$C. You took three days to find the chamber.
+2. On Day 2, your mischievous sibling decided to play a prank on you by taking the chamber that was under the red-light lamp and hiding it in a cabinet in the storage room with no light at 15$^\circ$C. You took three days to find the chamber.
 
-    1. Name the photosynthetic reaction that stopped occurring immediately when your siting first hid it. (1 pt)
+    1. Name the photosynthetic reaction that stopped occurring immediately when your sibling first hid it. (1 pt)
 
         When the chamber was moved to a dark cabinet, the light-dependent reactions of photosynthesis would have stopped occurring immediately. These reactions require light to drive the process of converting light energy into chemical energy (ATP and NADPH).
 
-    2. Identify the location within the chloroplast where the photosynthetic reaction you named in Zaj occur. (1 pt)
+    2. Identify the location within the chloroplast where the photosynthetic reaction you named in 2a occur. (1 pt)
 
         The light-dependent reactions occur in the thylakoid membranes of the chloroplast. These membranes house the photosynthetic pigments (like chlorophyll) and the electron transport chain components that are critical for capturing light energy and converting it into chemical energy.
 
@@ -218,3 +218,19 @@ In the closed chamber, you have plants, some mini snails, and water (in the grav
 
     - At the start of the experiment, the spinach leaves sink because they may still be denser than water, especially if they are devoid of internal air spaces (which are usually filled with gases). Additionally, if the leaves have been recently cut or washed, they might have absorbed some water, increasing their density.
     - When placed under light, the spinach leaves begin to photosynthesize. During photosynthesis, one of the by-products is oxygen. This oxygen can accumulate in the form of tiny bubbles on the surface of the leaves or within the internal air spaces, decreasing their overall density. As these air spaces fill with oxygen, the buoyancy of the leaves increases, causing them to float. This is often used in experiments to demonstrate the production of oxygen via photosynthesis, as the leaves will float more as photosynthesis increases under light exposure.
+
+## Review and corrections
+
+Bold choices and short answers above are the original recorded responses.
+
+| Item | Reviewed correction or qualification |
+| --- | --- |
+| Multiple choice 13 | Pyruvate first undergoes oxidation to **acetyl-CoA**, the substrate that enters the Krebs cycle. The oxidized cofactor is FAD, not `FAD+`. The selected option is the intended classroom grouping but contains these imprecisions. |
+| Multiple choice 15 | Humans perform aerobic respiration and **lactate fermentation**. In stricter terminology, anaerobic respiration uses an electron-transport chain with a nonoxygen terminal acceptor; fermentation is distinct. |
+| Short answer 1.3 | Red-light superiority is a hypothesis. Rates cannot be ranked from color alone without controlling photon flux, plant condition, exposure, and other factors. |
+| Short answer 2.3 | The Calvin cycle first produces net **G3P**, which can be used to make glucose. |
+| Short answer 3.1–3.2 | Plants and decomposers also respire. Snail deaths do not by themselves establish a fall in CO₂; decomposition can release it. CO₂ limitation of the Calvin cycle is conditional on the measured balance, not inevitable. |
+| Extra credit 1 | $39.27\%$ is correct under the **assumed 38-ATP yield**. With 30–32 ATP and the same supplied energies, the result is about 31.0–33.1%. |
+| Extra credit 2 | In a typical floating-leaf-disk assay, vacuum infiltration replaces internal air with solution, making the disks sink; photosynthetic oxygen subsequently restores buoyancy. The experiment's exact preparation is not included here. |
+
+Sources: [Fermentation](https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen), [ATP accounting](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation), [Calvin cycle](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules). Related: [[../Classwork/photosynthesis-cellular-respiration|Classwork]].

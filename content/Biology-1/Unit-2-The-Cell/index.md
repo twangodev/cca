@@ -2,12 +2,12 @@
 
 ## Contents
 
-- [[m7-l1|Module 7 Lesson 1 Progress Check]]
-- [[m7-l2|Module 7 Lesson 2 Progress Check]]
-- [[m7-l3|Module 7 Lesson 3 Progress Check]]
-- [[m7-l4|Module 7 Lesson 4 Progress Check]]
-- [[m8-l1|Module 8 Lesson 1 Progress Check]]
-- [[m8-l2|Module 8 Lesson 2 Progress Check]]
-- [[m8-l3|Module 8 Lesson 3 Progress Check]]
-- [[m9-l1|Module 9 Lesson 1 Progress Check]]
-- [[m9-l2|Module 9 Lesson 2 Progress Check]]
+- [[m7-l1|Cell theory and microscopy (M7 L1)]]
+- [[m7-l2|Membrane structure and fluidity (M7 L2)]]
+- [[m7-l3|Cell transport and osmosis (M7 L3)]]
+- [[m7-l4|Organelles and cell structures (M7 L4)]]
+- [[m8-l1|Energy and ATP (M8 L1)]]
+- [[m8-l2|Photosynthesis (M8 L2)]]
+- [[m8-l3|Respiration and fermentation (M8 L3)]]
+- [[m9-l1|Cell size and mitosis (M9 L1)]]
+- [[m9-l2|Meiosis and nondisjunction (M9 L2)]]

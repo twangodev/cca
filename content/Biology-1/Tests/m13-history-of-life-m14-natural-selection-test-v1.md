@@ -126,3 +126,14 @@ Circle A for True, and B for False.
 5. Fossils can form easily and can happen in any environment. If there's no fossil for a probable organism, it is most likely that the organism never existed. **B**
 6. *Tiktaalik* was a fossil discovered to have both fish-like and tetrapod-like features. **A**
 7. Though the word "theory" means "guess", the theory of evolution is a perspective that is supported by evidence showing the transitions and diversity of life arising from common ancestors. **A**
+
+## Review and corrections
+
+| Item | Reviewed correction or qualification |
+| --- | --- |
+| Multiple choice 6 | The Cambrian explosion diversified many major **animal body plans**. It did not originate the ancestors of every modern living group; microbes long predate it. [Natural History Museum](https://www.nhm.ac.uk/discover/the-cambrian-period.html). |
+| Multiple choice 8 | Miller–Urey demonstrated synthesis of organic molecules from simpler precursors, **not creation of living organisms**. Its chemistry should not be equated with the historical spontaneous-generation claim. |
+| Multiple choice 12 | The question's “fish and amphibians” wording and selected whale statement oversimplify homologous appendages. Whale flippers are modified mammalian forelimbs; their deeper ancestry connects to lobe-finned vertebrates. The choices do not support a clean, universal single-false-statement reading. |
+| True/false 7 | The recorded **True** endorses an incorrect opening clause: a **scientific theory is a tested explanatory framework**, not simply a guess. Evolution is supported by evidence, but the statement as worded is false. [National Academies](https://www.nationalacademies.org/read/5787/chapter/6). |
+
+The original selections are retained. Related: [[../Unit-4-History-of-Biological-Diversity/m13-l1|Fossils and geological time]], [[../Unit-4-History-of-Biological-Diversity/m13-l2|Early life]].

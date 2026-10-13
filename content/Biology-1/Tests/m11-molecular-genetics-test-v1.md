@@ -207,3 +207,23 @@ For the next two questions, use the following diagram:
     3. **Deleting frameshift mutation**
     4. Missense mutation
     5. Nonsense mutation
+
+## Review and corrections
+
+The recorded answers remain above; corrections below are separate.
+
+| Item | Reviewed correction or uncertainty |
+| --- | --- |
+| Short answer 1.1 | The pictured **upper green daughter strand** is continuous (leading), consistent with the original answer; the lower daughter has discontinuous green pieces (lagging). The fork is the branch where parental strands separate. |
+| Short answer 1.2 | 92 chromatids is correct for a **typical diploid human somatic cell after S phase**; it is not a universal count for every human cell. |
+| Alpha allele | Complementing the shown template gives the initial mRNA segment `5′-AGCAUUGGAUGUUAUACCGAAGCGAU-…-3′`. The original ends this segment `GUA` instead of `GAU`; `GAU` codes for Asp and agrees with the recorded protein. The ellipsis prevents reconstructing all intervening codons. |
+| Beta allele | The shown substitution changes `AGC` to `AGU`, both Ser: **silent substitution**. “Agu” in the recorded protein is a codon, not an amino-acid name; the visible affected protein segment remains Met-Leu-Tyr-Arg-Ser-Asp. |
+| Chi allele | The visible terminal segment changes `…AATTCGA` to `…AATGTCGA`, consistent with a one-base **insertion/frameshift** there. “Silent” is not supported; the omitted sequence and inconsistent separators prevent a reliable complete translation. |
+| Delta allele | The visible substitution introduces `UAG` after Met-Leu: **nonsense substitution**, consistent with the recorded truncation. |
+| Epsilon allele | The shown change is a **substitution**, not an insertion: the affected codon changes `GAU` (Asp) to `GAA` (Glu), a missense substitution. |
+| Multiple choice 6 | 1500 nucleotides encode 500 amino acids; **1503** includes a stop codon as the option assumes. |
+| Multiple choice 12 | Anticodon orientation is missing. `3′-ACU-5′` pairs with the **stop codon** `5′-UGA-3′` (no normal amino-acid-bearing tRNA); `5′-ACU-3′` pairs with `5′-AGU-3′` (Ser). Neither yields Threonine. |
+| Multiple choice 16 | **Tyrosine is an amino acid**, not a DNA base. If the prompt intended *thymine*, Chargaff's rule gives $50-26.9=23.1\%$. The recorded answer remains tied to the literal “tyrosine” wording. |
+| Multiple choice 18 | Frameshifts are a plausible explanation for a changed downstream segment. Protein sequences alone do not uniquely prove insertion or deletion; multiple substitutions can also produce missense changes. |
+
+Sequence review uses [NCBI's standard genetic code](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi). Related: [[../Unit-3-Genetics/m11-l2|Replication]], [[../Unit-3-Genetics/m11-l3|Protein synthesis]].
