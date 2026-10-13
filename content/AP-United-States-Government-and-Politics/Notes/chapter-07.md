@@ -1,5 +1,8 @@
 # 7 - The Federal Bureaucracy: Putting the Nation's Laws into Effect
 
+> [!note] Review clarifications
+> Jackson expanded rather than invented patronage. SES employment protections vary by appointment type. Agency counts and employee totals describe the period of the course notes, not an updated inventory of the government. The *Michigan v. EPA* summary now distinguishes the decision and remand from a blanket invalidation of all EPA regulations.
+
 ## How the Bureaucracy Is Organized
 
 #### Definition: Bureaucrat
@@ -19,7 +22,7 @@ President George Washington's cabinet consisted of the Departments of State, War
 
 ### The Jacksonian Era and Political Patronage
 
-President Andrew Jackson introduced political patronage, filling bureaucratic positions based on support rather than merit. This system ironically led to the development of more neutral and technically proficient bureaucracy due to the need for standardized procedures.
+President Andrew Jackson expanded and popularized political patronage, filling bureaucratic positions based on support rather than merit. Patronage existed before his presidency. This system ironically led to the development of more neutral and technically proficient bureaucracy due to the need for standardized procedures.
 
 #### Definition: Political Patronage
 Political patronage involves filling administrative positions as a reward for support, rather than on merit.
@@ -46,7 +49,7 @@ A merit-based system emphasizes professionalism and expertise, ensuring that bur
 
 - The federal bureaucracy is structured like a pyramid, with political appointees at the top and career civil servants at the bottom.
 - Political appointees, including cabinet secretaries, serve at the president's pleasure and are subject to removal. They are selected based on experience, competence, political considerations, and a commitment to diversity.
-- The Senior Executive Service (SES) is below the top level, consisting of individuals with more job security and authority to achieve results.
+- The Senior Executive Service (SES) includes career and noncareer senior executives; their employment protections differ. Seniority does not imply that all SES positions are insulated from politics. [OPM overview](https://www.opm.gov/policy-data-oversight/senior-executive-service/overview-history/).
 - The majority of employees are career civil servants, protected from termination for political reasons and governed by the merit system.
 
 ### Growth of the Federal Bureaucracy
@@ -117,7 +120,7 @@ A merit-based system emphasizes professionalism and expertise, ensuring that bur
 
 #### Judiciary
 
-- Judicial decisions can limit bureaucratic actions, as seen in cases like Michigan v. EPA, where the Supreme Court overturned EPA regulations.
+- Judicial decisions can limit bureaucratic actions, as seen in *Michigan v. EPA* (2015), where the Court held that EPA had unreasonably disregarded costs when deciding whether regulation was appropriate and necessary; it reversed and remanded rather than itself rewriting the regulation. [Michigan v. EPA opinion](https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-743.pdf).
 - The judiciary ensures that bureaucratic actions adhere to legal standards and interpretations of law.
 
 #### Media

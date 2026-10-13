@@ -1,11 +1,18 @@
-# Marbury vs. Madison
+# Marbury v. Madison
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> Marshall distinguishes executive acts involving political discretion from legally required ministerial acts affecting an individual’s rights. His conclusion is not that courts may direct every executive choice.
+>
+> The two alternatives in his constitutional-supremacy argument are that the Constitution is superior law unchangeable by ordinary legislation, or that it is ordinary law alterable by an ordinary legislative act. This is more specific than a contrast between a “flexible guide” and enforceable law. The ruling invalidated the attempted statutory expansion of the Court’s original jurisdiction. See the [1803 opinion](https://tile.loc.gov/storage-services/service/ll/usrep/usrep005/usrep005137/usrep005137.pdf).
 
 ## Background
 - **Name of the Case:** Marbury v. Madison 
 - **Year Decided:** 1803
 - **Facts:** The case originates from the end of President John Adams' term in 1801. In his final days in office, Adams appointed several Federalist Party members to serve as justices of the peace and judges in the District of Columbia. These last-minute appointments were part of what came to be known as the "Midnight Judges" incident. William Marbury was among those appointed as a justice of the peace in the District of Columbia. However, his commission was not delivered before President Thomas Jefferson took office. Jefferson, opposing the Federalist efforts to fill the judiciary with their supporters, instructed his Secretary of State, James Madison, not to deliver the commissions. Marbury then petitioned the Supreme Court to compel Madison to deliver his commission through a writ of mandamus.
 - **Issue:** The primary legal question was whether Marbury had the right to his commission and, if so, whether the law provided him a remedy. Furthermore, it questioned whether the Supreme Court had the authority to issue a writ of mandamus to compel Madison to deliver the commission.
-- **Decision:** The Supreme Court, led by Chief Justice John Marshall, decided unanimously that while Marbury was entitled to his commission, the Court did not have the authority to issue a writ of mandanus to enforce it. The Court held that the provision of the Judiciary Act of 1789 enabling Marbury to bring his claim to the Supreme Court was unconstitutional because it extended the Court's original jurisdiction beyond what was specified in Article III of the Constitution.
+- **Decision:** The Supreme Court, led by Chief Justice John Marshall, decided unanimously that while Marbury was entitled to his commission, the Court did not have the authority to issue a writ of mandamus to enforce it. The Court held that the provision of the Judiciary Act of 1789 enabling Marbury to bring his claim to the Supreme Court was unconstitutional because it extended the Court's original jurisdiction beyond what was specified in Article III of the Constitution.
 - **Majority Decision Reasoning:** Chief Justice John Marshall reasoned that Marbury had a right to his commission as it had been legally appointed and sealed. However, the Judiciary Act of 1789, which Marbury relied on to bring his claim directly to the Supreme Court, was found to be in conflict with the Constitution. The Constitution defines the scope of the Supreme Court's original jurisdiction, and Congress cannot expand it through legislation. Thus, the Court could not issue a writ of mandamus as Marbury requested.
 - **Dissenting Opinion Reasoning:** In the case of Marbury v. Madison, there was no dissenting opinion as the decision was unanimous.
 - **Impact of the Case:** Marbury v. Madison is one of the most significant cases in American legal history as it established the principle of judicial review. This principle gives the courts the power to declare laws and actions of the executive and legislative branches unconstitutional, thereby affirming the judiciary's role as a co-equal branch of government with the power to check and balance the other branches. This case solidified the judiciary's role in American government and has had a profound impact on the development of American constitutional law.
@@ -72,4 +79,4 @@
 
     An alternative perspective to Marshall's might argue for a more restrained role for the judiciary in interpreting the Constitution, suggesting that the elected branches (legislative and executive) should have more leeway in determining the constitutionality of their actions, based on a principle of democratic governance or majoritarian rule. This view might emphasize the risks of judicial overreach and the importance of deference to the political decisions of elected officials, arguing for a more limited role for the courts in constitutional matters.
 
-
+Related: [[../Assignments/fed-78|Federalist No. 78]], [[mcculloch-vs-maryland|McCulloch v. Maryland]].

@@ -1,5 +1,10 @@
 # Concept FRQ Practice
 
+> [!note] Scenario correction and response review
+> Question 1's supplied scenario has inaccurate dates. The BPCI Act carries "2009" in its title but was enacted March 23, 2010; insulin's statutory transition to the biologic licensing pathway occurred March 23, 2020, not through a 2017 reclassification. The prompt and original answer are preserved for the exercise. [FDA guidance](https://www.fda.gov/media/119272/download).
+>
+> For 1.3, the president and FDA are both in the executive branch: presidential persuasion within that branch is not itself a check between separate branches. Congress supplies statutory authority/funding, and courts can review legal compliance. In 2.2, Senate confirmation is a constraint on the president's choice, but bipartisan support is politically useful rather than constitutionally mandatory.
+
 ## Question 1
 
 ### Prompt
@@ -28,7 +33,7 @@ In January 2005, the Senate Foreign Relations Committee held two public hearings
 
 On January 26, 2005, the Senate confirmed Condoleezza Rice as U.S. Secretary of State by an overwhelming and bipartisan vote. All 53 Republican senators and 32 Democratic senators voted in favor of confirmation, while 12 Democratic senators and one Independent senator opposed her confirmation.
 
-Secretary Rice became the first African American woman to hold the position of Secretary of State. She succeeded General Colin Powell, who previously held the position from 2001 to 2005.'
+Secretary Rice became the first African American woman to hold the position of Secretary of State. She succeeded General Colin Powell, who previously held the position from 2001 to 2005.
 
 After reading the scenario, please respond to 1, 2, and 3 below.
 

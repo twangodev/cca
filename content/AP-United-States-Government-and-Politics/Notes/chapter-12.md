@@ -1,5 +1,8 @@
 # 12 - Political Ideology: How Beliefs Shape Our Choices 
 
+> [!note] Review corrections and policy context
+> Corrected the recession definition, unemployment denominator, reserve-requirement terminology, and the dates of Medicare and Medicaid. Party-policy summaries describe broad tendencies in the course's examples, not positions held by every member or a statement of today's party platforms. The monetary-policy list is a classroom simplification; modern implementation also uses administered interest rates.
+
 ## Party Ideology
 
 - **United States Diversity**: Reflects diverse ideologies in public policies due to varied groups.
@@ -53,8 +56,8 @@
 ### Monitoring Economic Health
 
 - **Gross Domestic Product (GDP)**: Measures total value of goods and services produced, indicating economic prosperity or recession.
-- **Economic Recession**: Defined by two consecutive quarters of negative GDP growth.
-- **Unemployment Rate**: Percentage of job-seeking individuals unable to find employment.
+- **Economic Recession**: Two quarters of falling real GDP is a common rule of thumb, not the U.S. business-cycle dating definition. NBER considers a broad decline in activity using multiple indicators, depth, diffusion, and duration. [NBER explanation](https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions).
+- **Unemployment Rate**: The unemployed as a percentage of the labor force (employed plus unemployed), not as a percentage of job seekers or the whole population. [BLS definition](https://www.bls.gov/cps/definitions.htm).
 - **Inflation and Consumer Price Index (CPI)**: Inflation reflects the rise in goods and services prices; CPI measures cost of a fixed basket of goods over time.
 
 ### Theories of Economic Policymaking
@@ -95,7 +98,7 @@
 - **Structure and Independence**: Comprises a board of governors, regional Federal Reserve banks, and member banks. Governors have a degree of independence, appointed for fourteen-year terms.
 - **Main Tools of The Fed**:
     1. **Buying and Selling Treasury Securities**: Influences the money supply.
-    2. **Setting Reserve Rates**: Determines how much money banks must keep in reserve.
+    2. **Reserve Requirements (historical tool)**: Required banks to maintain reserves against specified deposits. The Fed set these requirement ratios to zero effective March 26, 2020. This is distinct from interest paid on reserve balances. [Fed announcement](https://www.federalreserve.gov/releases/H3/20200409/).
     3. **Influencing Interest Rates**: Affects the cost of borrowing money.
 
 ### Goals and Actions of The Fed
@@ -117,7 +120,7 @@
 
 ### Health Care Reform in the United States
 
-- **Historical Context**: Medicare and Medicaid established in the 1960s and 1970s to provide health insurance to seniors, the disabled, and low-income Americans.
+- **Historical Context**: Medicare and Medicaid were established in 1965. Medicare coverage expanded to additional disabled beneficiaries and people with end-stage renal disease in 1972. [CMS history](https://www.cms.gov/about-cms/who-we-are/history).
 - **Growing Federal Role**: Expansion of government’s involvement in health care, including Medicare's prescription drug benefit under President George W. Bush.
 - **Health Care Costs**: The U.S. had the highest medical care costs globally as of 2012, prompting calls for reform.
 

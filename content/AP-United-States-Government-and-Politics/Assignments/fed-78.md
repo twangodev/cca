@@ -1,4 +1,9 @@
-# Fed 78
+# Federalist No. 78
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> Hamilton’s structural discussion addresses judges’ appointment, tenure, and allocation of judicial authority among courts. No. 78 chiefly develops good-behavior tenure and judicial independence/review; his detailed discussion of judicial compensation appears in **No. 79**. Tenure is during good behavior, rather than an unconditional guarantee of lifetime office. The term-limit response below is preserved as a personal argument. See [Federalist Nos. 78–79](https://guides.loc.gov/federalist-papers/text-71-80).
 
 ## Questions
 
@@ -17,4 +22,4 @@
 
     The debate over life tenure for Supreme Court justices involves balancing judicial independence with concerns about accountability and adaptability. Hamilton's advocacy for life tenure emphasizes the need for a judiciary free from political pressures, ensuring decisions are based on legal principles rather than fleeting popular or political demands. However, the evolving nature of society and law might argue for the benefits of limited terms, such as refreshing the court with new perspectives and aligning its composition more closely with current societal values. Ultimately, preserving judicial independence is paramount, but incorporating mechanisms for greater accountability or periodic renewal without compromising this independence could address concerns associated with life tenure.
 
-
+Related: [[../Cases/marbury-vs-madison|Marbury v. Madison]], [[constitution|Constitution]].

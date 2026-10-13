@@ -1,4 +1,11 @@
-# Fed 10
+# Federalist No. 10
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The two proposed ways to remove faction’s causes are to destroy liberty or give everyone the same opinions, passions, and interests. Madison rejects the first as unacceptable and the second as impossible. Representation and a larger territory help control faction’s **effects**; they do not guarantee good leaders or prevent every majority faction.
+>
+> The final prompt ends at “the proper” in the archived note; its missing words and the assigned paragraph numbering cannot be reconstructed. Madison’s discussion of factions should not be confused with the more explicit institutional checks in Federalist No. 51. See [Federalist No. 10](https://guides.loc.gov/federalist-papers/text-1-10).
 
 - Why does Madison argue for a new form of government?
 
@@ -20,7 +27,7 @@
 
     Madison's discussion on factions underpins the necessity for a system of checks and balances and separation of powers. This framework prevents any single faction from gaining excessive power within the government.
 
-- Why dare legislators tempted to make laws that will benefit themselves? Why will the most powerful faction, or majority group probably win?
+- Why are legislators tempted to make laws that will benefit themselves? Why will the most powerful faction, or majority group probably win?
 
     Legislators may be tempted to enact self-serving laws due to personal interests or factional pressures. Madison acknowledges that the majority faction's power often prevails, potentially shaping legislation in its favor.
 
@@ -28,7 +35,7 @@
 
     Madison proposes a representative government to mitigate the risk of poor leadership and short-term interests. Paragraph 10 transitions his argument towards the mechanisms to control factional effects, emphasizing the impracticality of eliminating their causes.
 
-- Why is a cation of the majority more dangerous than a smaller faction? What are the two ways of controlling a faction of the majority?
+- Why is a faction of the majority more dangerous than a smaller faction? What are the two ways of controlling a faction of the majority?
 
     Majority factions pose a greater danger due to their capacity to enforce their will, potentially oppressing minority rights. Madison suggests controlling a majority faction either by preventing its common passion or limiting its ability to act cohesively.
 
@@ -77,3 +84,5 @@ The primary purpose of Federalist No. 10, written by James Madison, is to addres
 - Advantages of a Large Republic: Madison argues that a large republic is more capable of controlling the effects of factions than a small one or a direct democracy. In a large republic, a greater variety of interests and opinions makes it less probable that a majority faction can form and oppress minority views.
 - Representation and Federalism: The paper champions the idea of representative democracy and federalism. Representatives elected by the people would be more likely to focus on public good, while the federal structure would help in diluting factional influences.
 - Protection of Minority Rights: A key point in Madison's argument is the protection of minority rights against majority tyranny. A large republic, with its diverse interests, makes it more challenging for any single faction to dominate, thus protecting minority interests.
+
+Related: [[brutus-1|Brutus 1]], [[fed-51|Federalist No. 51]].

@@ -1,4 +1,9 @@
-# McCulloch vs. Maryland
+# McCulloch v. Maryland
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> Implied powers must serve legitimate constitutional ends; the decision does not give Congress unbounded “unenumerated” authority. Marshall contrasts the Articles’ reservation of powers not **expressly** delegated with the Constitution/Tenth Amendment’s omission of that limiting word. He permits appropriate, unprohibited means consistent with the Constitution, rather than only indispensable means. Federal supremacy applies to constitutionally authorized federal action. See the [1819 opinion](https://tile.loc.gov/storage-services/service/ll/usrep/usrep017/usrep017316/usrep017316.pdf).
 
 ## Background
 - **Name of the Case:** McCulloch v. Maryland
@@ -53,3 +58,5 @@
 - What Constitutional clause does Marshall allude to?
 
     Marshall referred to the Supremacy Clause, which establishes that the Constitution and federal laws take precedence over state laws.
+
+Related: [[new-york-vs-lopez|United States v. Lopez]], [[../Assignments/articles-of-confederation|Articles of Confederation]].

@@ -1,5 +1,10 @@
 # C8 AP Exam Practice
 
+> [!note] Corrections to original answers
+> **Multiple Choice 1:** the strongest answer is option 4, **federalism and equal protection**, rather than the originally marked option 1. *Brown* addresses state/local public education and the Fourteenth Amendment's Equal Protection Clause; the excerpt does not discuss a due-process holding. [Brown opinion](https://www.govinfo.gov/content/pkg/USREPORTS-347/pdf/USREPORTS-347-483.pdf).
+>
+> **VMI essay:** the conclusion matches *United States v. Virginia*, but the original response incorrectly uses strict scrutiny (compelling interest/narrow tailoring). Sex classifications require an exceedingly persuasive justification: important government objectives with means substantially related to those objectives. The Court rejected Virginia's justification and inadequate alternative program; it did not hold that every single-sex educational program is automatically unconstitutional. *Brown* is an analogy about educational equality, not the controlling test for sex classifications. The original student response below is preserved. [United States v. Virginia opinion](https://www.govinfo.gov/content/pkg/USREPORTS-518/pdf/USREPORTS-518-515.pdf).
+
 ## Multiple Choice Questions
 
 > [!quote] Brown v. Board of Education, 347 U.S. 493 (1954)

@@ -1,5 +1,10 @@
 # Letter from Birmingham Jail
 
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The examples of modern movements below are the student’s comparisons, not examples named by King in 1963. The assigned excerpt and its paragraph numbering are absent, so the exact paragraph-14 reference cannot be confirmed. King’s direct action seeks to create pressure for negotiation; describing “monologue” as a deliberate tactic is the student’s interpretation. See the [King Institute’s account of the letter and its primary editions](https://kinginstitute.stanford.edu/letter-birmingham-jail).
+
 ## Prompt
 1. Why is it more important to analyze the cause of injustice, instead of focusing on the effects?
 2. What historical movement inspired Dr. Martin Luther King's nonviolent tactics?
@@ -29,3 +34,5 @@
 10. Dr. King aligned himself with what he called "religious extremists" to reframe the negative connotation of extremism and to show that being extreme in the pursuit of justice and love, as exemplified by Jesus Christ and other religious figures, was noble and necessary for profound social change.
 11. An optimistic outlook and connection with American political values like freedom, equality, and democracy served to align the civil rights movement with the foundational principles of the United States. This framing helped to mobilize support among Americans who valued these ideals, making the movement's goals resonate more broadly.
 12. The civil rights movement and nonviolent protesters drew directly on the values of liberty, equality, and the pursuit of happiness as outlined in the Constitution and the Declaration of Independence. They argued that segregation and racial discrimination were fundamentally at odds with these American ideals, using the nation's founding documents to legitimize their struggle for rights and equality.
+
+Related: [[declaration-of-independence|Declaration of Independence]], [[../Cases/brown-vs-board-of-education|Brown v. Board of Education]].

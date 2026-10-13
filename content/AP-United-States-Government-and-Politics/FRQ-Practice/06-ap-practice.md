@@ -1,5 +1,8 @@
 # C6 AP Exam Practice
 
+> [!note] Review of marked answers
+> The bold choices are the original selected answers. Question 4's quote describes Scalia's originalist approach; "judicial restraint" is the closest option offered but is not synonymous with originalism. For Question 10, the table establishes fewer accepted/argued cases, not the justices' motivation or increasing case difficulty. The original selected option is retained as the exercise's interpretation; that causal claim needs evidence beyond the table.
+
 ## Multiple Choice Questions
 
 1. Which of the following is an example of judicial review by the Supreme Court?

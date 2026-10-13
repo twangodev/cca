@@ -1,10 +1,15 @@
-# Fed 51
+# Federalist No. 51
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The answer to the paragraph-7 question lists familiar constitutional checks, but without the assigned excerpt its paragraph number cannot be verified. In this essay Madison specifically discusses dividing the legislature, strengthening the executive with its veto, and possibly connecting the weaker executive to a legislative branch. His “double security” combines the federal/state division with separate branches within each government. See [Federalist No. 51](https://guides.loc.gov/federalist-papers/text-51-60).
 
 - What constitutional principle is described in this passage? (P1)
 
     Madison describes the principle of separation of powers within the federal government. This principle is fundamental to the Constitution's design, ensuring that no single branch (legislative, executive, judicial) can gain too much power. Each branch is given distinct powers and responsibilities, with mechanisms in place to prevent overreach.
 
-- What second, related but district, constitutional principle is described?
+- What second, related but distinct, constitutional principle is described?
 
     The second principle is that of checks and balances, closely related to the separation of powers. While the separation of powers divides government roles across different branches, checks and balances allow each branch to limit or check the powers of the others, ensuring that no branch becomes dominant.
 
@@ -28,7 +33,7 @@
 
     The Constitution divides power between the House of Representatives and the Senate by giving them different roles, terms of office, and methods of election. Originally, the House was directly elected by the people, reflecting the population's will, while Senators were chosen by state legislatures, representing the states' interests. This difference was designed to balance popular will with the interests of state governments.
 
-- Why would Madison assume that the executive, on the other hand, would he weak and in need of strengthening within the system?
+- Why would Madison assume that the executive, on the other hand, would be weak and in need of strengthening within the system?
 
     Madison assumed the executive would be weak because it was vested in a single individual, making it less representative and potentially less powerful than the legislative branch, which embodies the collective will of the people. The concern was that the executive needed enough power to effectively administer the government without becoming tyrannical.
 
@@ -40,4 +45,4 @@
 
     Madison argues that checks and balances, along with a large federal system, help prevent tyranny of the majority by making it harder for factions to dominate. In a large republic, the diversity of interests and opinions makes it less likely that any single group can gain enough power to oppress others. This system encourages compromise and protects minority rights, aiding the process of self-government by ensuring that power is distributed and not concentrated.
 
-
+Related: [[fed-10|Federalist No. 10]], [[fed-70|Federalist No. 70]].

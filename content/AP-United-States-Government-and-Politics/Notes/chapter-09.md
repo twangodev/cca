@@ -1,5 +1,8 @@
 # 9 - Civil Rights: What is Equality?
 
+> [!note] Review corrections
+> Clarified the Emancipation Proclamation's limited geographical reach and the text of the Reconstruction amendments. The Equal Protection Clause covers persons, not only citizens. The Voting Rights Act's initial coverage is distinguished from its later nationwide test ban; the ERA summary keeps the course's historical outcome rather than implying there were no later ratifications.
+
 ## Securing Rights for Those with Disabilities
 
 ### Judith Heumann's Advocacy
@@ -26,13 +29,13 @@
 
 - **Dred Scott v. Sandford (1857):** The Supreme Court ruled that African Americans, whether enslaved or free, were not American citizens and therefore could not sue in federal court. This decision intensified the national debate over slavery.
 
-- **Emancipation Proclamation:** Issued by President Abraham Lincoln in 1863, it declared that all slaves in Confederate states were to be set free.
+- **Emancipation Proclamation:** Issued by President Abraham Lincoln in 1863, it declared enslaved people free in designated areas still in rebellion, with explicit exceptions. It did not abolish slavery nationwide or cover the loyal slave states. [Emancipation Proclamation](https://www.archives.gov/milestone-documents/emancipation-proclamation).
 
 ### Post-Civil War Amendments
 
-- **Thirteenth Amendment (1865):** Abolished slavery in the United States.
-- **Fourteenth Amendment (1868):** Granted citizenship to all persons born or naturalized in the United States, including former slaves, and provided all citizens with equal protection under the laws.
-- **Fifteenth Amendment (1870):** Granted African American men the right to vote.
+- **Thirteenth Amendment (1865):** Prohibited slavery and involuntary servitude, except as punishment for a crime after conviction.
+- **Fourteenth Amendment (1868):** Granted citizenship to all persons born or naturalized in the United States, including former slaves, and protected all persons, not only citizens, with due process and equal protection guarantees.
+- **Fifteenth Amendment (1870):** Prohibited voting discrimination based on race, color, or previous condition of servitude; disenfranchisement continued through other discriminatory devices.
 
 ### Jim Crow Laws and Segregation
 
@@ -43,7 +46,7 @@
 
 - **Thurgood Marshall and the NAACP:** Led efforts to challenge segregation, focusing on legal strategies to combat racial discrimination.
 
-- **Brown v. Board of Education (1954):** The Supreme Court ruled that racial segregation in public schools was unconstitutional, overturning Plessy v. Ferguson. This decision marked a significant victory for the civil rights movement but led to widespread resistance in the South.
+- **Brown v. Board of Education (1954):** The Supreme Court ruled that racial segregation in public schools was unconstitutional, rejecting the *Plessy* "separate but equal" doctrine in public education. This decision marked a significant victory for the civil rights movement but led to widespread resistance in the South.
 
 ### Continued Struggle for Equality
 
@@ -86,7 +89,7 @@ Citizens and community leaders took matters into their own hands, organizing boy
 #### Key Legislation
 
 - **Civil Rights Act of 1964:** Outlawed racial segregation in schools, public places, and employment.
-- **Voting Rights Act of 1965:** Outlawed literacy tests for voting and allowed federal intervention in voter registration in uncooperative jurisdictions.
+- **Voting Rights Act of 1965:** Initially suspended literacy tests and other devices in covered jurisdictions and authorized federal oversight. Later amendments extended the test ban nationwide.
 
 ### Supreme Court and Social Change
 
@@ -119,8 +122,8 @@ Women, constituting a slight majority in the American population, have historica
 
 ### The Equal Rights Amendment (ERA)
 
-- **Attempt:** Sought to guarantee equal rights regardless of sex, passing Congress but failing to be ratified by enough states.
-- **Outcome:** The ERA did not succeed, yet it raised awareness and set the stage for future legal and societal changes.
+- **Attempt:** Sought to guarantee equal rights regardless of sex, passing Congress in 1972 but failing to reach the required ratification threshold within the congressional deadline. Later ratifications led to disputes about the congressional deadline. In December 2024, the National Archives explained why it could not certify or publish the ERA. [National Archives statement](https://www.archives.gov/press/press-releases/2025/nr25-004).
+- **Outcome in the course narrative:** The ERA was not added to the Constitution; the campaign nevertheless raised awareness and influenced later debates.
 
 ### Supreme Court Decisions on Gender Discrimination and Sexual Harassment
 

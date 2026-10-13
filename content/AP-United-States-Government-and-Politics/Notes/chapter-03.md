@@ -1,4 +1,7 @@
-# 3 - Federalism: Dividing Power between the National Government adn the States
+# 3 - Federalism: Dividing Power between the National Government and the States
+
+> [!note] Review corrections and historical scope
+> Removed an exactly repeated federalism section. Clarified habeas suspension, supremacy, and the Reconstruction amendments against the [Constitution](https://www.archives.gov/founding-docs/constitution-transcript) and [amendment text](https://www.archives.gov/founding-docs/amendments-11-27). Switzerland in the confederal example refers to its earlier history. The marijuana discussion describes the litigation and statutory framework of *Raich*, rather than serving as a current guide to drug law.
 
 ## Conflict Over Medical Marijuana
 
@@ -9,7 +12,7 @@
     - **Raich**: Inoperable brain tumor, seizures, endometriosis, scoliosis, wasting disorder. Claimed marijuana was essential for survival.
     - **Monson**: Chronic back pain and spasms. Grew her own marijuana plants.
 
-### Legal Context
+### Legal Context in the 2005 case
 - **California Law**: Compassionate Use Act of 1996, legalizing medical marijuana under physician supervision.
 - **Federal Law**: Controlled Substances Act of 1970, classifying marijuana as a Schedule I drug, illegal for use and cultivation.
 
@@ -39,8 +42,8 @@
 
 #### Examples
 - **Unitary**: United Kingdom, China, Iran.
-- **Confederal**: Historical U.S. under Articles of Confederation, Switzerland.
-- **Federal**: Modern U.S., Mexico, Nigeria, Russia.
+- **Confederal**: Historical U.S. under the Articles of Confederation; historical Switzerland before its 1848 federal constitution.
+- **Federal**: Modern U.S., Switzerland, Mexico, Nigeria, and Russia. Constitutional structure alone does not establish how democratic a country is.
 
 ### National and State Powers
 
@@ -54,7 +57,7 @@
 - Powers not specifically granted but necessary to execute enumerated powers.
 
 #### Powers Denied to the National Government
-- Restrictions include prohibition of bills of attainder, ex post facto laws, and suspension of habeas corpus.
+- Restrictions include prohibitions on bills of attainder and ex post facto criminal laws. Habeas corpus may be suspended only when rebellion or invasion makes it necessary for public safety (Article I, Section 9).
 
 ### Key Constitutional Clauses
 
@@ -65,12 +68,12 @@
 - Grants federal government authority to pass laws essential for executing its powers.
 
 #### Supremacy Clause
-- Establishes the Constitution and federal laws as the supreme law of the land.
+- Establishes the Constitution, valid federal laws made under it, and treaties as supreme over conflicting state law; it does not make unconstitutional federal action supreme.
 
 ### Powers of State Governments
 
 #### Tenth Amendment
-- Reserves powers not delegated to the national government for the states and the people.
+- Reserves powers not delegated to the United States, and not prohibited to the states, to the states respectively or the people.
 
 #### Reserved Powers
 - Powers retained by the states, including police powers and authority over local governance.
@@ -102,39 +105,9 @@
 - **Gibbons v. Ogden (1824)**: Strengthened Congress's power under the commerce clause, regulating interstate commerce.
 
 ### Post-Civil War Amendments
-- **Thirteenth Amendment**: Outlawed slavery.
+- **Thirteenth Amendment**: Prohibited slavery and involuntary servitude, except as punishment for a crime after conviction.
 - **Fourteenth Amendment**: Provided citizenship, equal protection, and due process, limiting state power.
-- **Fifteenth Amendment**: Gave African American males the right to vote.
-
-### Plessy v. Ferguson (1896)
-- Upheld racial segregation under the “separate but equal” doctrine, asserting states’ rights.
-
-### Transition from Dual to Cooperative Federalism
-- **Dual Federalism**: Distinct, separate operation of state and national governments.
-- **Cooperative Federalism**: Both levels of government work together on policy-making.
-
-### The Great Depression and Federalism
-- **Impact of the Depression**: Strained state resources, leading to increased national government intervention.
-- **Roosevelt's New Deal**: Significantly expanded national government's role, especially in commerce regulation.
-- **Social Security Act of 1935**: Example of cooperative federalism, establishing federal programs for social welfare.
-
-## Modern American Federalism
-
-### Evolution of Federalism
-- **Dynamic Process**: Federalism evolves through political processes, influencing the power balance between national and state governments.
-- **Influential Figures**: John Marshall, Chief Justice from 1801-1835, significantly shaped American federalism.
-
-### Analyzing Supreme Court Cases
-- **Approach**: Understanding the context, identifying constitutional issues, analyzing decisions, and considering implications.
-
-### The Marshall Court: Expanding National Power
-- **McCulloch v. Maryland (1819)**: Affirmed the national government's authority to establish a national bank and disallowed states from taxing it.
-- **Gibbons v. Ogden (1824)**: Strengthened Congress's power under the commerce clause, regulating interstate commerce.
-
-### Post-Civil War Amendments
-- **Thirteenth Amendment**: Outlawed slavery.
-- **Fourteenth Amendment**: Provided citizenship, equal protection, and due process, limiting state power.
-- **Fifteenth Amendment**: Gave African American males the right to vote.
+- **Fifteenth Amendment**: Prohibited denial or abridgment of voting rights because of race, color, or previous condition of servitude; discriminatory barriers continued despite this protection.
 
 ### Plessy v. Ferguson (1896)
 - Upheld racial segregation under the “separate but equal” doctrine, asserting states’ rights.
@@ -154,7 +127,7 @@
 - **Background**: Alfonso Lopez Jr. charged under the federal Gun-Free School Zones Act of 1990 for carrying a gun in a school zone.
 - **Legal Issue**: Whether Congress exceeded its powers under the Commerce Clause.
 - **Supreme Court Decision**: The Act was unconstitutional as carrying a gun in a school zone was not an economic activity affecting interstate commerce.
-- **Significance**: This decision limited federal power, emphasizing the Tenth Amendment and states’ authority.
+- **Significance**: This decision limited Congress's Commerce Clause authority. The holding was not that every intrastate activity falls outside federal regulation; compare *Gonzales v. Raich*.
 
 ### Key Terms
 - **Tenth Amendment**: Asserts states' rights and powers not delegated to the federal government.

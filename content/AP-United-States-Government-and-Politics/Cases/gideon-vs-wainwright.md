@@ -1,4 +1,11 @@
-# Gideon vs. Wainwright
+# Gideon v. Wainwright
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> *Gideon* guaranteed appointed counsel for indigent defendants in state **felony** trials; the original broad statement about every imprisonable criminal case combines this holding with later developments. It overruled *Betts v. Brady*.
+>
+> Harlan did **not** call *Betts* an aberration. He defended its historical footing while explaining that later decisions had eroded the “special circumstances” rule until a serious criminal charge itself effectively supplied the circumstance. He then supported formally abandoning that rule for serious noncapital offenses. See the [opinion and Harlan concurrence, pp. 349–352](https://tile.loc.gov/storage-services/service/ll/usrep/usrep372/usrep372335/usrep372335.pdf).
 
 ### Background
 
@@ -33,6 +40,4 @@
 
     Justice Harlan interpreted the evolution of the "special circumstances" rule as indicative of the broader judicial and societal recognition that access to counsel is essential for a fair trial. He viewed the rule's application in Betts as overly restrictive and not in keeping with the fundamental principles of justice and due process. By embracing a more inclusive understanding of the Sixth Amendment, Harlan and the Court acknowledged that the complexities of modern criminal prosecutions necessitate the assistance of counsel for all defendants to ensure equality before the law.
 
-
-
-
+Related: [[mcdonald-vs-chicago|McDonald v. Chicago]], [[../Assignments/constitution|Constitution]].

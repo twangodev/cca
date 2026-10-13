@@ -1,5 +1,8 @@
 # 13 - Elections and Campaigns: Candidates and Voters in an Era of Demographic Change
 
+> [!note] Review corrections
+> The original "born in the U.S." eligibility wording was too narrow; Article II says natural-born citizen. The Twenty-Fourth Amendment covers federal elections, with the state-election rule following in *Harper*. The contingent-election description now includes voting by state delegation. [Presidential qualifications](https://www.archives.gov/founding-docs/constitution-transcript); [Twelfth and Twenty-Fourth Amendments](https://www.archives.gov/founding-docs/amendments-11-27). Primary rules, turnout comparisons, and voter demographics remain historical classroom summaries.
+
 ## Forms of Political Participation
 
 Political participation extends beyond the act of voting, which is commonly associated with American civic engagement. As a vital part of democracy, political participation includes a variety of actions that connect citizens with their government.
@@ -41,13 +44,13 @@ Voting represents the most direct form of participation in selecting policymaker
 ### The Expansion of Voting Rights
 
 - **Early Voting Requirements**: Initially, most states required property ownership, and voters were predominantly white male landholders.
-- **Abolition of Property Requirements**: By 1856, all states had removed property ownership as a voting requirement.
+- **Abolition of Property Requirements**: States generally removed property qualifications for white male voters during the nineteenth century. This did not establish universal suffrage; restrictions varied by state and population.
 - **Key Amendments**:
     - **Fifteenth Amendment (1870)**: Prohibited voting discrimination based on race, although practical enforcement varied, especially in the South.
     - **Nineteenth Amendment (1920)**: Extended voting rights to women.
     - **Twenty-Sixth Amendment (1971)**: Lowered the voting age from twenty-one to eighteen.
     - **Seventeenth Amendment (1913)**: Enabled direct election of U.S. senators.
-    - **Twenty-Fourth Amendment (1964)**: Eliminated poll taxes, which had suppressed voter turnout among the poor.
+    - **Twenty-Fourth Amendment (1964)**: Prohibited poll taxes in federal elections. *Harper v. Virginia Board of Elections* (1966) invalidated state-election poll taxes under Equal Protection. [Harper opinion](https://www.govinfo.gov/content/pkg/USREPORTS-383/pdf/USREPORTS-383-663.pdf).
 
 Definitions:
 - **Franchise or suffrage**: The right to vote.
@@ -141,7 +144,7 @@ Elections play critical roles in shaping the national agenda, maintaining govern
 ## Politics of Presidential Elections
 
 ### U.S. Constitution Basics
-- **Requirements**: Presidents must be at least 35 years old, born in the U.S., and have resided in the country for 14 years.
+- **Requirements**: Presidents must be at least 35, be natural-born citizens, and have resided in the U.S. for 14 years. "Natural-born" is not identical to "born within U.S. territory."
 - **Frequency**: Presidential elections occur every four years.
 - **Electoral College**: Presidents are selected through the Electoral College, with separate votes for president and vice president as per the Twelfth Amendment (1804).
 
@@ -176,7 +179,7 @@ Elections play critical roles in shaping the national agenda, maintaining govern
 - **Faithless Electors**: Although rare, there are instances where electors do not vote as pledged.
 
 #### Special Scenarios
-- **House Decision**: If no candidate secures a majority in the Electoral College, the House of Representatives chooses the president from the top three vote-getters.
+- **House Decision**: If no candidate secures a majority of appointed electors, the House chooses the president from the top three electoral-vote recipients, with each state delegation casting one vote. The Senate chooses the vice president from the top two candidates if needed.
 
 ### Critiques and Support of the Electoral College
 

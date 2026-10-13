@@ -1,5 +1,12 @@
 # McDonald v. Chicago
 
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The incorporation result was 5–4, but its reasoning was divided: Alito’s four-Justice plurality used Due Process; Thomas supplied the fifth vote using Privileges or Immunities. Stevens dissented separately, and Breyer wrote another dissent joined by Ginsburg and Sotomayor. See the [official disposition](https://www.supremecourt.gov/docket/docketfiles/html/public/08-1521.html).
+>
+> The lower court followed binding precedents treating the Second Amendment as unincorporated; its rationale need not be guessed. The paragraph-12 excerpt is absent, and the final student response ends at “potentially leading to further”; neither omission is filled in. The responses about public-safety balancing are student policy arguments, not a universal constitutional test. See the [reported decision, 561 U.S. 742](https://www.supremecourt.gov/opinions/boundvolumes/561bv.pdf).
+
 ## Background
 - **Name of the Case:** McDonald v. City of Chicago
 - **Year Decided:** 2010
@@ -56,4 +63,4 @@
 
     The decision in McDonald v. Chicago helps clarify the extent to which state and federal control can influence policymaking on gun regulation by establishing that the Second Amendment applies to the states. However, it also leaves room for debate about the specifics of how states can regulate firearms without infringing on this right, potentially leading to further
 
-
+Related: [[gideon-vs-wainwright|Gideon v. Wainwright]], [[../Assignments/constitution|Constitution]].

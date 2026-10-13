@@ -1,5 +1,8 @@
 # 4 - Congress: Representation, Organization, and Legislation
 
+> [!note] Review corrections
+> One duplicated budget section has been merged. *Baker* is distinguished from the equal-population decisions, and *Shaw* is described as a claim/remand rather than a final blanket prohibition. See [Baker, Federal Judicial Center](https://www.fjc.gov/node/7499216), [Reynolds opinion](https://www.govinfo.gov/content/pkg/USREPORTS-377/pdf/USREPORTS-377-533.pdf), and [Shaw opinion](https://www.govinfo.gov/content/pkg/USREPORTS-509/pdf/USREPORTS-509-630.pdf). Treaty consent, chamber-specific powers, and select committees have also been clarified. House-size history follows the [House apportionment account](https://history.house.gov/Institution/Apportionment/Determining-Apportionment/).
+
 ## The Constitution and Congress
 
 ### Article I: Congress
@@ -50,7 +53,7 @@
 
 ### Checks and Balances
 
-- Congress plays a crucial role in the system of checks and balances, with powers to declare war, ratify treaties, confirm judicial and executive nominations, and impeach federal officials.
+- Congress plays a crucial role in the system of checks and balances, with powers to declare war and enact laws. The Senate consents to treaties and confirms covered nominations; the House impeaches federal officials and the Senate tries impeachments.
 
 ## Politics of Congressional Elections
 
@@ -66,7 +69,7 @@
 
 #### House of Representatives Apportionment
 
-- **Apportionment**: Determining the number of representatives each state has in the House based on census data. The House has been fixed at 435 members since 1929, with each state guaranteed at least one representative.
+- **Apportionment**: Determining the number of representatives each state has in the House based on census data. A 1911 law set the House at 435 seats, and the 1929 reapportionment law made that size permanent. There was a temporary increase after Alaska and Hawaii joined; each state is guaranteed at least one seat.
 
 ### Redistricting and Gerrymandering
 
@@ -78,14 +81,14 @@
 
 - **Gerrymandering**: Manipulating district boundaries to favor one party or group. Types include:
     - **Partisan Gerrymandering**: Aiming to benefit one political party over another.
-    - **Racial and Ethnic Gerrymandering**: Creating districts to increase the likelihood of electing minority representatives.
+    - **Racial Gerrymandering**: Using race as the predominant factor in drawing districts can trigger strict scrutiny. Minority representation or compliance with the Voting Rights Act is not automatically unconstitutional.
 
 ### Supreme Court and District Boundaries
 
 #### Key Cases
 
-- **Baker v. Carr (1962)**: Established the principle of "one person, one vote," requiring districts to have roughly the same number of constituents.
-- **Shaw v. Reno (1993)**: Ruled against racial gerrymandering that resulted in bizarrely shaped districts, emphasizing that race can be a consideration in redistricting but not the main factor.
+- **Baker v. Carr (1962)**: Held that Equal Protection challenges to state legislative apportionment were justiciable in federal court. *Reynolds v. Sims* (1964) established substantially equal population for state legislative districts; *Wesberry v. Sanders* (1964) addressed congressional districts.
+- **Shaw v. Reno (1993)**: Held that the plaintiffs had stated an Equal Protection claim concerning a district allegedly drawn predominantly on racial grounds; the case was remanded. Race-based districting is subject to strict scrutiny, not an absolute ban on considering race.
 
 ### Advantages of Incumbency
 
@@ -128,7 +131,7 @@
 
 - Committees and subcommittees handle the bulk of legislative work.
 - **Committee Membership and Leadership:** Reflect the party ratio in each chamber, with chairs holding significant agenda-setting power.
-- **Types of Committees:** Standing (permanent, policy-specific), Joint (House and Senate members), Conference (resolves House-Senate bill discrepancies), and Select (temporary, issue-specific investigations).
+- **Types of Committees:** Standing (permanent, policy-specific), Joint (House and Senate members), Conference (resolves House-Senate bill discrepancies), and Select (specific assignments or investigations; temporary or permanent).
 
 ### Congressional Staff and Bureaucracy
 
@@ -186,7 +189,7 @@
 
 ### Presidential Action
 
-- The President can sign a bill into law, veto it (with Congress able to override the veto with a two-thirds majority), or allow it to become law through inaction under specific conditions.
+- The president can sign a bill, return it with a veto (overridable by two-thirds in each chamber), or take no action for ten days, excluding Sundays. It becomes law through inaction unless an adjournment prevents its return, in which case a pocket veto occurs.
 
 This overview highlights the complex and often arduous journey a bill undergoes from its introduction to potentially becoming law, with numerous checks, balances, and strategic considerations at play.
 
@@ -225,42 +228,6 @@ This overview highlights the complex and often arduous journey a bill undergoes 
 
 - The ratio of workers to beneficiaries is decreasing, stressing the system.
 - Solutions include adjusting benefits, increasing taxes, or allowing private investment options, each with significant political implications.
-## Congress and the Budget
-
-### Introduction to Federal Budgeting
-
-- The modern federal budgeting process was established by the Budget and Accounting Act of 1921 and further refined by the Congressional Budget and Impoundment Control Act of 1974.
-- The Office of Management and Budget (OMB) assists the President in setting national spending priorities.
-
-### Setting the Federal Budget
-
-#### Step 1: The President’s Proposed Budget
-
-- The President submits a proposed budget to Congress in February, starting the formal budgeting process for the fiscal year beginning in October.
-- The proposal influences discretionary and mandatory spending, including entitlement programs like Social Security and Medicare.
-
-#### Step 2: Congressional Action
-
-- Congress responds with a budget resolution and detailed appropriations, influenced by recommendations from the Congressional Budget Office (CBO).
-- The appropriations process determines specific spending allocations for various federal departments and agencies.
-
-### Taxation, Deficits, and Debts
-
-- Federal taxation funds government spending, with the possibility of running budget surpluses or deficits.
-- Persistent budget deficits have led to an increasing national debt, challenging future fiscal stability.
-
-### Congress and Public Policy: Social Insurance
-
-#### Social Security
-
-- Established by the Social Security Act of 1935, it provides retirement, disability, and survivorship benefits.
-- Funded by payroll taxes, it operates as an entitlement program, facing sustainability challenges due to demographic shifts and longer life expectancies.
-
-#### Financial Challenges and Solutions
-
-- The ratio of workers to beneficiaries is decreasing, stressing the system.
-- Solutions include adjusting benefits, increasing taxes, or allowing private investment options, each with significant political implications.
-
 ## Challenges of Representation in Congress
 
 ### Constituent Expectations and Representation
@@ -285,7 +252,7 @@ This overview highlights the complex and often arduous journey a bill undergoes 
 
 #### Politico Role
 
-- Balances constituent desires with party interests and political strategy.
+- Combines delegate and trustee behavior, following constituents on some issues and exercising independent judgment on others. Party interests can also affect decisions.
 
 ### Challenges in Communication and Information
 

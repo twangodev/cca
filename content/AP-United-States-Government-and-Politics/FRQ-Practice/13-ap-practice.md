@@ -1,5 +1,8 @@
 # C13 AP Exam Practice
 
+> [!note] Review of original argument
+> The cartoon shows a large nonvoting group claiming its votes would not matter, which supports the response's political-efficacy interpretation. The essay's Center for Responsive Politics finding needs a specific report/year before being used as sourced empirical evidence. A spending–victory correlation alone does not prove that spending causes victory. *Citizens United* addresses independent corporate/union political spending; it did not remove all contribution limits. The student's argumentative position is preserved.
+
 ## Free Response Questions
 
 ![Texan Voting Cartoon](texan-voting.png)
@@ -21,7 +24,7 @@
 
     Use the scenario and your knowledge of U.S. Government and Politics to answer parts A, B, and C.
 
-    1. Describe the viewpoint expressed in by members of Head Count in the scenario.
+    1. Describe the viewpoint expressed by members of Head Count in the scenario.
 
         The viewpoint expressed by members of Head Count in the scenario is that political demonstrations, such as protests against gun violence, should be coupled with concrete actions like voter registration to be fully effective. Their chant, “demonstration without registration leads to frustration,” suggests that they believe without the ability to influence political decisions through voting, demonstrations may not lead to substantial policy change. Thus, they advocate for turning the energy and participation in social movements into electoral power by registering more voters, particularly among young people who are often underrepresented at the polls.
 
@@ -37,7 +40,7 @@
 
 ### Prompt
 
-Although there have been several efforts to limit the role on money in politics, campaign spending continues to increase. Discuss whether increased campaign spending threatens representative democracy. In your essay:
+Although there have been several efforts to limit the role of money in politics, campaign spending continues to increase. Discuss whether increased campaign spending threatens representative democracy. In your essay:
 
 - Articulate a claim or thesis that responds to the prompt, and use a line of reasoning to defend it.
 - Use at least TWO pieces of relevant and accurate evidence to support your claim.

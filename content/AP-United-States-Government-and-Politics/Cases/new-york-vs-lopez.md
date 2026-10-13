@@ -1,4 +1,9 @@
-# New York vs. Lopez
+# United States v. Lopez
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> This case is **United States v. Lopez**, not New York v. Lopez; the existing filename is preserved. The holding concerns the **1990 Act as then written**, without a jurisdictional connection to interstate commerce. Congress’s commerce authority also reaches channels and instrumentalities of interstate commerce, as well as activities substantially affecting it. The majority’s reasoning is not a categorical ban on regulating all noneconomic conduct, nor a requirement that every regulated activity have a “direct” effect. Breyer’s dissent asks whether Congress could rationally find a substantial aggregate connection. See the [1995 opinion](https://tile.loc.gov/storage-services/service/ll/usrep/usrep514/usrep514549/usrep514549.pdf).
 
 ## Background
 - **Name of the Case:** United States v. Lopez
@@ -42,3 +47,5 @@
 - How does the dissenting opinion set a different standard for determining Congress' power under the commerce clause than the majority opinion?
 
     The dissenting opinion set a different standard for determining Congress's power under the commerce clause by advocating for a more expansive interpretation that considers the broader economic impacts of activities, including non-economic ones, on interstate commerce. This approach contrasts with the majority's more limited view, which requires a direct and substantial effect on economic activity to justify federal regulation under the Commerce Clause.
+
+Related: [[mcculloch-vs-maryland|McCulloch v. Maryland]], [[../Daily-Videos/Chapter-1/1.8|8: Constitutional Interpretations of Federalism]].

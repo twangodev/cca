@@ -1,4 +1,9 @@
-# Tinker vs. Des Moines Independent Community School District
+# Tinker v. Des Moines Independent Community School District
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The majority found no evidence justifying a forecast of substantial disruption and described a desire to avoid the controversy of an unpopular antiwar viewpoint. The original answer describing the school’s purpose as simply maintaining order misses this criticism. The dissent summary mainly matches **Harlan**; **Black** separately argued that the armbands did cause distraction and that discipline should remain with school authorities. The ruling concerns this peaceful student political expression in public schools. See the [1969 opinions](https://tile.loc.gov/storage-services/service/ll/usrep/usrep393/usrep393503/usrep393503.pdf).
 
 ## Background
 
@@ -40,3 +45,5 @@
 - Why do students possess fundamental rights that all levels of the government must respect?
 
     Students possess fundamental rights because they are individuals under the Constitution, and these rights are not forfeited at the school door. The recognition of these rights is essential to the establishment of a system of genuine constitutional liberties, promoting an environment of free and uninhibited discourse.
+
+Related: [[engel-vs-vitale|Engel v. Vitale]], [[schenck-vs-united-states|Schenck v. United States]].

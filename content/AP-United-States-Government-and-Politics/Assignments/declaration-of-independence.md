@@ -1,5 +1,10 @@
 # Declaration of Independence
 
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The Declaration states an ideal of equal natural rights; this should be distinguished from actual equality in 1776, when slavery and political exclusion persisted. Its ending announces independent states’ capacity to wage war, make peace, form alliances, and conduct commerce; it does not set out the Constitution’s separation of governmental branches. The existing answer correctly notices this mismatch in the prompt. See the [Declaration’s text](https://www.archives.gov/founding-docs/declaration-transcript).
+
 ## Prompt
 Read, and answer the questions it should be in paragraph form or bullets.
 
@@ -61,3 +66,5 @@ Read, and answer the questions it should be in paragraph form or bullets.
 - Results of the Declaration of Independence
 
     Marked the formal break from British rule, inspired revolutionary movements worldwide, and laid the foundational principles for the future United States government and society.
+
+Related: [[constitution|Constitution]], [[letter-from-birmingham-jail|Letter from Birmingham Jail]].

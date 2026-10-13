@@ -1,5 +1,12 @@
 # Articles of Confederation
 
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> Article IX covers disputes over boundaries, jurisdiction, or other causes between states, and a separate category of private land claims arising from conflicting state grants. It establishes a binding adjudicatory process, not merely mediation over state laws. Article VI generally requires congressional consent for state foreign agreements; the original answer overstates this as an absolute prohibition.
+>
+> Article XI admits Canada if it accedes to the confederation and joins its measures; admission is not unconditional. Article XIII requires Congress to agree to an alteration and every state legislature to confirm it. See the [Articles, VI, IX, XI, and XIII](https://www.archives.gov/milestone-documents/articles-of-confederation).
+
 ## Questions
 
 - Explain how the Article II guarantees that the states will retain most power in the Confederation.
@@ -99,3 +106,5 @@ Limited central authority, state sovereignty, mutual defense and welfare, and di
 #### Results
 
 The Articles demonstrated the need for a stronger central government, leading to the drafting of the U.S. Constitution.
+
+Related: [[constitution|Constitution]], [[brutus-1|Brutus 1]].

@@ -1,5 +1,10 @@
 # Final Project
 
+> [!note] Archived 2024-election script
+> This is the original fictional/forecasting class script, written from a pre-election perspective; its predictions have not been rewritten as election history. Its repeated suggestion that Robert F. Kennedy Jr. would shape the Democratic platform is speculative and misleading in a 2024-party comparison: his October 17, 2023 candidacy filing lists him as **Independent**. [Original FEC filing](https://docquery.fec.gov/pdf/800/202310179598479800/202310179598479800.pdf).
+>
+> The Preamble states constitutional goals but does not itself grant a general power to implement any policy framed as promoting welfare. Party platforms are political proposals and are not binding law. These clarifications do not replace the student's viewpoint or forecast. [Preamble discussion](https://constitution.congress.gov/browse/essay/pre-2/ALDE_00001234/).
+
 ## Prompt
 
 2024 Election, impact of Party Platforms on the election. Must include the Constitution as a source.

@@ -1,4 +1,9 @@
-# Baker vs. Carr
+# Baker v. Carr
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> Justice **William J. Brennan Jr.**, not Earl Warren, wrote the opinion. Tennessee continued using its 1901 apportionment statute despite population changes; it did not simply ignore that law. *Baker* held this equal-protection claim justiciable and remanded it; it did not itself order districts redrawn or establish the later full “one person, one vote” rule. See the [1962 opinion](https://tile.loc.gov/storage-services/service/ll/usrep/usrep369/usrep369186/usrep369186.pdf). The existing filename is retained to preserve links.
 
 ## Background
 - **Name of the Case:** Baker v. Carr
@@ -35,4 +40,4 @@
 
     The dissenting justices anticipated difficulties in defining judicially manageable standards for fair apportionment and in enforcing such standards without entering into the political domain of state governance. These problems relate to the principle of federalism by highlighting concerns over federal courts intervening in matters traditionally within the state's purview, potentially upsetting the balance of power between state and federal governments.
 
-
+Related: [[shaw-vs-reno|Shaw v. Reno]], [[../Assignments/scotus-organizer|SCOTUS Organizer]].

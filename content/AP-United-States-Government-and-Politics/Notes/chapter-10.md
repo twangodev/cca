@@ -1,8 +1,11 @@
 # 10 - American Political Ideologies and Beliefs
 
+> [!note] Review clarification
+> Core political values describe recurring themes, not unanimous beliefs. PRWORA is the law that changed welfare policy; TANF is the program that replaced AFDC. Globalization effects below are possible consequences discussed in class, not inevitable outcomes in every country or industry.
+
 ## Core Political Values in American Political Culture
 
-American political culture encompasses a set of dominant beliefs, traditions, and values shaping the interaction between citizens and the government. Key political values include individualism, equality of opportunity, free enterprise, rule of law, and limited government. These values, though universally accepted, are interpreted differently across history, influencing citizen perceptions of government actions and their interactions with each other.
+American political culture encompasses a set of dominant beliefs, traditions, and values shaping the interaction between citizens and the government. Key political values include individualism, equality of opportunity, free enterprise, rule of law, and limited government. These broadly discussed values are neither universally shared nor interpreted identically; across history they have been interpreted differently, influencing citizen perceptions of government actions and their interactions with each other.
 
 ### Political Culture
 - Definition: The set of beliefs, customs, traditions, and values defining the relationship between citizens and government.
@@ -34,7 +37,7 @@ American political culture encompasses a set of dominant beliefs, traditions, an
 
 ### American Core Values and Public Policy: Need-Based Assistance
 - Debate over the balance of core values in welfare programs.
-- Transition from AFDC to PRWORA highlighting a compromise between individualism and social safety net.
+- The 1996 Personal Responsibility and Work Opportunity Reconciliation Act (PRWORA) replaced Aid to Families with Dependent Children (AFDC) with Temporary Assistance for Needy Families (TANF), illustrating a debate over individualism and the social safety net.
 
 ## Political Socialization and Its Influences
 

@@ -1,16 +1,19 @@
 # 6 - The Federal Judiciary: Politics, Power, and the "Least Dangerous" Branch
 
+> [!note] Review clarifications
+> Lifetime tenure is shorthand for Article III's good-behavior tenure, and the Supreme Court was established by the Constitution rather than created by the Judiciary Act. Unverified state-election counts are identified as dated classroom claims. [Article III](https://www.archives.gov/founding-docs/constitution-transcript).
+
 ## Judicial Independence from Money and Politics
 
 ### Alexander Hamilton's Argument for Judicial Independence
 
 - **Federalist No. 78**: Hamilton emphasized the necessity of an independent judiciary for preserving liberty and maintaining the constitution's checks and balances.
-- **Lifetime Appointment and Salary Protection**: Proposed to ensure federal judges' independence from external pressures.
+- **Good-Behavior Tenure and Salary Protection**: Article III judges serve during good behavior, generally for life unless they resign, retire, or are removed through impeachment; their compensation cannot be diminished while in office.
 
 ### State Judicial Elections and Challenges
 
 - **Introduction of Judicial Elections**: Driven by 19th-century populist reformers to counteract perceived biases from legislative and gubernatorial appointments.
-- **Election of Judges**: Unique to the United States, with almost 90% of state judges facing elections. Thirty-eight states elect their supreme court justices.
+- **Election of Judges**: Many states use competitive or retention elections for some judicial offices. The original notes gave "almost 90%" and "thirty-eight states" without dates or a clear distinction between election systems; these figures should not be used as current counts.
 
 ### Rising Concerns Over Judicial Independence
 
@@ -55,7 +58,7 @@
 
 ### Building the Judiciary: Judiciary Act of 1789
 
-- **Judiciary Act of 1789**: Established the structure of the federal judiciary, including the Supreme Court and lower courts.
+- **Judiciary Act of 1789**: Implemented the federal court system by setting the Supreme Court's initial size and creating lower federal courts. The Constitution itself established the Supreme Court.
 - **Supreme Court Justices**: Initially set to six, but has been nine since 1869.
 
 ### Appointment to the Federal Judiciary
@@ -65,6 +68,6 @@
 
 ### Politics and Supreme Court Nominations
 
-- **No Set Qualifications**: Federal judges do not need to be lawyers.
+- **No Constitutional Qualifications**: The Constitution sets no age, citizenship, or law-degree qualifications for Article III judges, although legal training and experience strongly shape nominations.
 - **Presidential Opportunity**: Supreme Court vacancies offer a chance to influence policy.
 - **Considerations for Nominees**: Legal experience, ethical integrity, and political considerations play significant roles.

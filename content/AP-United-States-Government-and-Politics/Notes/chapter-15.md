@@ -1,5 +1,8 @@
 # 15 - Interest Groups and Social Movements: Collective Action, Power, and Representation
 
+> [!note] Review correction
+> The original notes treated the high-profile 2017 disclosures as the movement's beginning. They expanded an existing movement founded by Tarana Burke. Other discussions of movement effectiveness remain interpretations from the course rather than universal findings.
+
 ## Acting Collectively
 
 ### Constitutional Rights to Organize and Petition
@@ -141,7 +144,7 @@
 
 #### #MeToo Movement
 
-- Started with public revelations of sexual misconduct by prominent figures.
+- Tarana Burke founded the "me too." movement in 2006. Public revelations and the viral #MeToo hashtag in 2017 greatly expanded its reach. [Movement history](https://metoomvmt.org/get-to-know-us/history-inception/).
 - Utilized social media to amplify its message, leading to widespread accountability for perpetrators.
 - Influenced significant changes in workplace policies and public attitudes towards sexual harassment.
 

@@ -1,5 +1,8 @@
 # 11 - Public Opinion: Measuring Americans' Opinions
 
+> [!note] Review corrections
+> Online collection does not automatically make a survey unscientific. Clarified probability sampling, weighting, and the distinction between sampling uncertainty and other errors. The 2016 account now distinguishes national popular-vote polling from state errors and does not assert an unproven "shy voter" explanation. [AAPOR's 2016 research report](https://aapor.org/wp-content/uploads/2023/01/AAPOR-2016-Election-Polling-Report.pdf). Demographic statements describe sampled averages in the course's historical examples, not traits of every group member.
+
 ## Public Opinion in American Democracy
 
 ### Definition and Challenges
@@ -30,7 +33,7 @@ A notable critique by Tom Toles via an editorial cartoon highlighted the perceiv
 
 - **Concerns About Political Knowledge**: Research indicates a troubling lack of basic political knowledge among Americans, such as identifying the branches of government or constitutional rights, which poses a risk to the effectiveness of democracy.
 
-- **Demographic Disparities**: Younger, lower-income, and minority groups consistently show lower levels of political knowledge, a gap that has not significantly narrowed over time.
+- **Demographic Disparities**: The course summarizes reported differences in surveyed political knowledge by demographic group. No study date or sample is supplied here, so the original claim that gaps have consistently persisted should not be treated as a verified current finding.
 
 ### Optimistic Views on Public Opinion
 
@@ -69,15 +72,15 @@ However, capturing the broad preferences of citizens presents challenges, as not
 
 - **Definition**: Small, moderated discussions on specific topics.
 - **Advantages**: Provide in-depth insights into public attitudes.
-- **Limitations**: Cannot represent the wider constituency due to their small size.
+- **Limitations**: Their small, typically nonrandom selection and discussion format limit inference to the wider population.
 
 #### Scientific Polling
 
 - **Concept**: Uses a representative sample to infer the opinions of a larger population.
 - **Key Elements**:
-    - **Random Selection**: Ensures each potential respondent has an equal chance of being surveyed.
-    - **Representative Sample**: Mirrors the demographics of the larger population.
-    - **Weighting**: Adjusts results to reflect demographic proportions accurately.
+    - **Random Selection**: Probability sampling gives eligible members known selection probabilities; simple random sampling gives equal probabilities. Selection does not guarantee everyone selected will respond.
+    - **Representative Sample**: Aims to reflect the target population in relevant characteristics; demographic resemblance alone does not eliminate all bias.
+    - **Weighting**: Adjusts responses to population targets, but cannot guarantee correction of all coverage or nonresponse bias.
 
 #### Types of Surveys
 
@@ -90,13 +93,13 @@ However, capturing the broad preferences of citizens presents challenges, as not
 
 #### Sampling Error
 
-- **Definition**: The margin of error due to the poll being a sample of a larger population.
+- **Definition**: Sampling variability arises because a sample is observed rather than the full population. A margin of error describes a confidence range for this sampling uncertainty; it does not cover all sources of polling error.
 - **Impact**: Affects the reliability of poll results, with smaller samples leading to larger errors.
 
 #### Methodology Issues
 
 - **Random Digit Dialing**: Faces challenges from caller ID and non-response bias.
-- **Internet Polls**: Lack randomness and thus are not considered scientifically reliable.
+- **Internet Polls**: An open opt-in website poll is usually unrepresentative. Online surveys can also use probability-based recruitment or carefully evaluated nonprobability methods; the delivery medium alone does not determine validity.
 
 #### Survey Design
 
@@ -109,10 +112,10 @@ However, capturing the broad preferences of citizens presents challenges, as not
 
 ### 2016 Presidential Election: A Case Study in Polling Limitations
 
-- **Outcome Misestimation**: Most polls incorrectly predicted the election result, underscoring the difficulties in accurately capturing public opinion.
+- **Outcome Misestimation**: National polls generally measured Clinton's popular-vote lead reasonably well; important battleground state polls underestimated Trump. A poll measures support rather than directly predicting an Electoral College outcome.
 - **Challenges**:
-    - **Non-Response Bias**: Certain demographics, like less educated white voters, were underrepresented in polls.
-    - **Social Desirability Bias**: Respondents may have been reluctant to express support for controversial candidates.
+    - **Representation and Weighting**: Failure to weight some state samples appropriately for education contributed to error; voters deciding late also tended to favor Trump.
+    - **Social Desirability Bias**: This was proposed as an explanation, but should not be treated as the established main cause of 2016 polling error.
     - **Identifying Likely Voters**: Traditional models failed to predict turnout among irregular voters.
 
 ## The Influence of Public Opinion on Democratic Representation
@@ -130,7 +133,7 @@ However, capturing the broad preferences of citizens presents challenges, as not
 
 #### Racial and Ethnic Identity
 
-- Minorities emphasize social justice and equality more than white Americans.
+- The course describes differences among group averages on particular surveyed issues; racial and ethnic groups are not uniform in their views.
 - Events like Ferguson highlight significant racial divides in perceptions of law enforcement and racial issues.
 
 ### Utilization of Polls
@@ -172,4 +175,3 @@ However, capturing the broad preferences of citizens presents challenges, as not
 
 - Policymakers must navigate the complexities of public opinion, balancing immediate public sentiments with broader policy goals and principles.
 - Ignoring public opinion carries risks, particularly the potential for electoral backlash.
-

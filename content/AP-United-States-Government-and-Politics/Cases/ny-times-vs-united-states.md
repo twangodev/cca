@@ -1,4 +1,9 @@
-# New York Times Co. vs. United States
+# New York Times Co. v. United States
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The Court issued a short **per curiam** opinion, with separate concurrences; Black and Douglas did not jointly author a single majority opinion. The government failed to justify the injunctions in this case. This is a heavy presumption **against** prior restraint, not an absolute holding that every possible prior restraint is unconstitutional. The “direct, immediate, and irreparable” formulation belongs to Stewart’s concurrence (joined by White), rather than one test adopted by all six Justices. See the [1971 opinions](https://tile.loc.gov/storage-services/service/ll/usrep/usrep403/usrep403713/usrep403713.pdf).
 
 ### Background
 
@@ -32,3 +37,5 @@
 - What concerns does Justice Harlan express in his dissent about constitutional relations of the branches of government?
 
     Justice Harlan, in his dissent, expressed concerns about the balance of powers among the branches of government. He worried that the Court's decision undermined the Executive Branch's authority and discretion in matters of national security. Harlan argued for a more deferential approach to the Executive's judgments in such areas, fearing that the decision could constrain the government's ability to act effectively in international and security affairs.
+
+Related: [[schenck-vs-united-states|Schenck v. United States]], [[tinker-vs-des-moines-independent-community-school-district|Tinker v. Des Moines Independent Community School District]].

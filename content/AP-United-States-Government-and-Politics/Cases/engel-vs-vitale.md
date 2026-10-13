@@ -1,4 +1,11 @@
-# Engel vs. Vitale
+# Engel v. Vitale
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The prayer was state-composed and school-sponsored, although participation was nominally voluntary. The Establishment Clause holding did **not** depend on mandatory participation. The religion clauses apply to states through the Fourteenth Amendment’s **Due Process Clause**, not its Equal Protection Clause.
+>
+> Stewart distinguished *Barnette*: he believed pupils here were free from compulsion and that allowing willing pupils to pray did not establish a religion. The original answer’s guess about compulsory prayer reverses that distinction. See the [1962 opinion and Stewart dissent](https://tile.loc.gov/storage-services/service/ll/usrep/usrep370/usrep370421/usrep370421.pdf).
 
 ## Background
 - **Name of the Case:** Engel v. Vitale
@@ -30,3 +37,5 @@
 - Do you believe the examples cited here are a violation of the establishment clause? Or are they proof of a religious tradition in American Culture?
 
     The Supreme Court, in Engel v. Vitale, found that the government's involvement in the prayer was a violation of the Establishment Clause. However, others, like Justice Stewart, might see such practices as benign or even supportive of a broader religious tradition in American culture. Whether these examples violate the Establishment Clause or are part of a religious tradition is at the heart of ongoing debates about the separation of church and state.
+
+Related: [[wisconsin-vs-yoder|Wisconsin v. Yoder]], [[tinker-vs-des-moines-independent-community-school-district|Tinker v. Des Moines Independent Community School District]].

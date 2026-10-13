@@ -1,5 +1,8 @@
 # 14 - Political Parties: The Outsiders versus the Establishment
 
+> [!note] Historical campaign rules
+> The examples and nomination/debate rules here largely describe the 2016-era course material. Delegate allocation, superdelegate voting, early-state schedules, and debate-entry rules can change between election cycles. The 15% debate threshold is retained as a historical example rather than a current universal requirement. The U.S. congressional-election discussion describes the usual plurality system; particular states can use runoffs or ranked-choice voting.
+
 ## Functions of Political Parties
 
 ### Overview

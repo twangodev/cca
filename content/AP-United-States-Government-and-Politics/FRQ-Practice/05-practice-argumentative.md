@@ -1,5 +1,8 @@
 # C5 FRQ Practice Argumentative Essay
 
+> [!note] Review of original response
+> Question 2 refers to a graph, but this file contains no graph or local image link. The answer to 2.1 therefore describes a plausible general pattern rather than a verified trend in the requested data. The original response is preserved. In 1.2, the 60-day War Powers clock concerns hostilities/imminent hostilities reporting; a 30-day extension is limited to certified safe-withdrawal needs, not discretionary permission to continue any deployment. [War Powers explanation](https://www.congress.gov/crs_external_products/IF/PDF/IF13134/IF13134.1.pdf).
+
 ## Prompt
 
 1. In 1994, President Clinton deployed troops to Haiti, without congressional approval, to fight against atrocities perpetrated by Haiti’s former leaders and to oversee a transition to democracy. Use the scenario and your knowledge of U.S. Government and Politics to respond to parts A, B, and C.

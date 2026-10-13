@@ -1,5 +1,12 @@
 # Constitution
 
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> Revenue bills originate in the House, but the Senate can amend them. Senate consent concerns making treaties, not the President’s act of negotiating; treaties require two-thirds of senators present, while appointment consent uses the ordinary voting rule. Judges hold office during good behavior, but Article II’s impeachment grounds also apply to them; the prompt’s claim of wholly separate impeachment standards is misleading. See the [Constitution, Articles I–III](https://www.archives.gov/founding-docs/constitution-transcript) and [Congress’s impeachment overview](https://constitution.congress.gov/browse/essay/artII-S4-1/ALDE_00000282/).
+>
+> The Twelfth Amendment separates presidential and vice-presidential ballots; it does not eliminate every possible electoral deadlock. The Twenty-Fifth addresses succession, vice-presidential vacancies, and disability. Fourteenth Amendment §3 concerns disqualification after insurrection or rebellion by certain oath-taking officials; §4 concerns public debt and repudiates Confederate debts and emancipation claims. The original speculative answer about “concerns in 2020” does not establish which contemporary event the class meant. The Twenty-Fourth bans poll taxes in **federal** elections. See the [amendment texts](https://www.archives.gov/founding-docs/amendments-11-27).
+
 - Why do you think the Framers set age requirements for offices?
 
     The Framers likely set age requirements for offices to ensure that those holding high public office had sufficient maturity, life experience, and presumably wisdom. Older age was associated with more experience in governance and a better understanding of the needs and complexities of the nation.
@@ -88,3 +95,5 @@ Reconstitution created a democratic form of government that has survived more th
 - Results
 
     Anticipated outcomes include higher voter turnout, better-informed citizens, greater government transparency, and a modernized, more responsive democratic process.
+
+Related: [[fed-51|Federalist No. 51]], [[../Cases/marbury-vs-madison|Marbury v. Madison]].

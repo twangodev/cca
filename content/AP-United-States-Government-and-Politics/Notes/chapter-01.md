@@ -1,5 +1,8 @@
 # 1 - American Government and Politics: The Stories of Our Nation
 
+> [!note] Review corrections
+> The Equal Access Act summary now states its conditions and broader coverage. The Enlightenment attribution has been clarified; the original list conflated sources of the Declaration with sources of constitutional design.
+
 ## 1.1 The Fight for Students’ Rights
 
 ### Bridget Mergens Case (Omaha, Nebraska)
@@ -8,8 +11,8 @@
 - **Supreme Court Ruling**: In 1990, the court ruled in her favor, affirming students' rights to form faith-based clubs.
 
 ### Equal Access Act of 1984
-- **Purpose**: To prevent public high schools from excluding religious extracurricular clubs.
-- **Scope**: Extended rights already recognized for college students to high school students.
+- **Purpose**: To prevent content-based discrimination against student meetings at federally assisted public secondary schools that have a limited open forum. Religious, political, philosophical, and other student speech are covered.
+- **Scope**: A limited open forum exists when the school permits at least one noncurricular student group to meet during noninstructional time. Meetings must be voluntary and student-initiated; the school may enforce order and discipline. [Equal Access Act, 20 U.S.C. § 4071](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section4071&num=0&edition=prelim).
 
 ### Concerns and Challenges
 - **Broader Implications**: Fears about the Act allowing controversial groups in schools.
@@ -33,7 +36,7 @@
 - **Key Principles**: These include the belief in equality, unalienable rights (like Life, Liberty, and the pursuit of Happiness), and the revolutionary ideas of democracy and self-government.
 
 ### The Declaration of Independence
-- **Influence and Sources**: Thomas Jefferson drew from ancient democracy, English Enlightenment (John Locke), and the French Enlightenment (Montesquieu, Hume) in drafting the Declaration.
+- **Influence and Sources**: Jefferson drew on natural-rights and social-contract ideas, including those associated with John Locke. Montesquieu is especially relevant to the later constitutional separation of powers. David Hume was Scottish; the original notes incorrectly grouped him with the French Enlightenment.
 - **Key Concepts**:
     - **Democracy**: Government where power is held by the people.
     - **Natural Rights**: Rights to life, liberty, and property, inherent and inalienable.
@@ -78,7 +81,7 @@
 - **Concerns**: The growing income gap and the disproportionate influence of the top 1% of wealth holders are key concerns.
 - **Criticism of Elitist Theory**: Critics argue that less wealthy groups can still be politically effective through methods like lawsuits and voting mobilization.
 
-# 1.4 Institutions, Systems, and Power
+## 1.4 Institutions, Systems, and Power
 
 ### Fundamental Questions of Government
 - **Power Allocation**: Establishing how much power a government will have and how it will be distributed is crucial.

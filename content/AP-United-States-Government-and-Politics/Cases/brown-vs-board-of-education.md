@@ -1,11 +1,16 @@
-# Brown vs. Board of Education
+# Brown v. Board of Education
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The Delaware courts had already ordered admission to white schools; the Supreme Court **affirmed** that result. Brown rejected segregation in public education even where tangible facilities were comparable, because separating children by race denied equal educational opportunity. Its discussion of graduate education relies on intangible inequalities in *Sweatt* and *McLaurin*, not a claim that graduate education lacked relevant precedent. See the [1954 opinion](https://tile.loc.gov/storage-services/service/ll/usrep/usrep347/usrep347483/usrep347483.pdf).
 
 ## Background
 - **Name of the Case:** Brown v. Board of Education of Topeka
 - **Year Decided:** 1954
 - **Facts:** The case originated when several black children were denied admission to certain public schools based on laws allowing public education to be segregated by race.
 - **Issue:** The core issue was whether the segregation of public education based solely on race violated the Equal Protection Clause of the Fourteenth Amendment.
-- **Decision** The Supreme Court unanimously ruled that racial segregation of children in public schools was unconstitutional.
+- **Decision:** The Supreme Court unanimously ruled that racial segregation of children in public schools was unconstitutional.
 - **Majority Decision Reasoning:** The Court, led by Chief Justice Earl Warren, found that segregation in public education created a sense of inferiority amongst African-American children that could affect their hearts and minds in a way unlikely ever to be undone. This was fundamentally at odds with the Equal Protection Clause.
 - **Dissenting Opinion Reasoning:** There was no dissenting opinion in this case; the decision was unanimous.
 - **Impact of the Case:** This landmark decision declared the "separate but equal" doctrine, established by the Plessy v. Ferguson decision, to be unconstitutional in the context of public education. It marked the beginning of the end for racial segregation in U.S. schools and became a cornerstone for the civil rights movement.
@@ -48,4 +53,4 @@
 
     The legal principle that justices should adhere to precedent is known as "stare decisis." It promotes legal stability and predictability. However, the Court can and does overturn precedent when it believes that an earlier decision was wrong and that societal changes or legal reasoning necessitate a different interpretation of the law.
 
-
+Related: [[../Assignments/letter-from-birmingham-jail|Letter from Birmingham Jail]], [[gideon-vs-wainwright|Gideon v. Wainwright]].

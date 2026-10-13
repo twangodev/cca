@@ -1,5 +1,12 @@
 # Brutus 1
 
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The answers describe Brutus’s fears, not unrestricted powers actually granted by the Constitution. He predicts consolidation into a national government, not merely creation of any federal system. His warning about voluntarily surrendering power is that recovering it would be extremely difficult.
+>
+> Brutus cites the Greek republics **and Rome**, which lost liberty as they expanded. His enforcement discussion contrasts force with public confidence, then connects distant rulers, diverse interests, and lack of popular trust to ineffective government. These points should not be treated as a verbatim numbered list from the essay. See the [primary text of Brutus I](https://teachingamericanhistory.org/document/brutus-i/).
+
 - Why does Brutus I concede that the country faces problems under the Articles of Confederation?
 
     Brutus I concedes that the country faces problems under the Articles of Confederation, primarily due to the weak central government which lacked the power to enforce laws, regulate commerce, or effectively manage foreign relations. This weakness hindered the nation's ability to operate efficiently and cohesively.
@@ -24,7 +31,7 @@
 
     This power is considered the most important because it enables the federal government to secure resources independently, potentially at the expense of state governments' ability to raise revenue. States may find their fiscal capabilities diminished if federal taxation exhausts the citizens' capacity to pay.
 
-- What evidence dies Brutus I use to support the argument that the federal courts will "swallow up" all of the powers of the state courts?
+- What evidence does Brutus I use to support the argument that the federal courts will "swallow up" all of the powers of the state courts?
 
     Brutus I argues that the federal courts will "swallow up" state courts' powers because the Constitution allows federal courts to overrule state court decisions. He fears that the extensive jurisdiction of federal courts will diminish the role and authority of state courts.
 
@@ -55,3 +62,5 @@
 - How does Brutus I conclude the argument that the Constitution should not be ratified?
 
     Brutus I concludes that the Constitution should not be ratified because it establishes a powerful central government that threatens state sovereignty and individual liberties. He advocates for a confederation of small, autonomous republics that better preserve freedom and democracy.
+
+Related: [[fed-10|Federalist No. 10]], [[constitution|Constitution]].

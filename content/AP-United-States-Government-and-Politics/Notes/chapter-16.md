@@ -1,5 +1,8 @@
 # 16 - The Media: New technologies, Enduring Issues
 
+> [!note] Review clarification and historical scope
+> The Pentagon Papers decision does not create an automatic national-security exception to the presumption against prior restraint. Media brands, trust trends, platform names, and the net-neutrality example are retained in the course's period. [New York Times v. United States opinion](https://www.govinfo.gov/content/pkg/USREPORTS-403/pdf/USREPORTS-403-713.pdf).
+
 ## The Evolving News Media
 
 ### Introduction
@@ -44,7 +47,7 @@
 - **Communications Act of 1934**: Established the Federal Communications Commission (FCC) to oversee broadcast media, enhancing governmental oversight.
 
 #### Supreme Court and Media Freedom
-- **New York Times Co. v. United States (1971)**: Affirmed that the government could not preemptively censor publications unless national security was at risk, reinforcing the press's role in a democratic society.
+- **New York Times Co. v. United States (1971)**: Rejected the government's requested prior restraint on the Pentagon Papers because it had not met the heavy burden needed to justify it. Invoking national security alone does not satisfy that burden.
 
 #### Modern Challenges
 - The rise of the internet and social media has complicated the regulation of content due to the First Amendment protections of free expression.
@@ -63,7 +66,7 @@
 - **Impact on News Reporting**: Corporate decisions often dictate news coverage, potentially skewing the public agenda and underreporting critical issues like human rights and climate change.
 
 #### Legal and Political Developments
-- **Net Neutrality**: Debated extensively, with policies fluctuating between administrations. The Obama era FCC supported net neutrality to ensure equal internet access, but it was later repealed during the Trump administration.
+- **Net Neutrality**: Debated extensively, with policies fluctuating between administrations. The Obama-era FCC adopted open-internet rules in 2015; the first Trump administration's FCC repealed those rules in 2017. This is the historical policy sequence in the course notes, not a summary of subsequent litigation or the present rules.
 
 ## How the Media Shape American Politics Today
 

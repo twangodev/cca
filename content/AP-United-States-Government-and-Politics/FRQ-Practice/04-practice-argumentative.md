@@ -40,3 +40,10 @@ An opposing perspective might argue that the elite or participatory models bette
 The pluralist model, by contrast, acknowledges the reality of factions as identified by Madison in Federalist No. 10 and seeks to manage their influence through a system where multiple groups compete and cooperate, ensuring no single interest dominates. This model offers a practical approach to achieving the founders' vision of a stable and representative government by leveraging the diversity of the republic.
 
 In conclusion, the pluralist model best captures the founders' intent for American democracy by providing a framework for managing the inevitable differences within a diverse society. This approach ensures stability and prevents tyranny by encouraging a balance of power among various interest groups, in line with the principles outlined in foundational documents such as Federalist No. 10 and Brutus 1.
+
+> [!warning] Review of original argument
+> The response above is preserved as the original essay. Its Federalist No. 10 argument is defensible: a large republic with varied interests can make oppressive majority faction harder to organize. The **Brutus 1 evidence needs revision**. Brutus argues that a large, diverse republic makes genuine representation and stable agreement difficult; this is a counterargument to Madison, not direct support for competition among many interests. A stronger revision would use Brutus as an opposing perspective and rebut that concern using Madison, or use constitutional representative institutions as the second supporting piece of evidence. Do not claim both authors endorsed the same large-republic solution. This is feedback on the evidence, not a replacement essay. [Library of Congress on Madison’s large-republic argument](https://www.loc.gov/collections/james-madison-papers/articles-and-essays/james-madison-and-the-federal-constitutional-convention-of-1787/).
+
+## Related notes
+
+- [[01.2-01.3|Competing theories of democracy]]

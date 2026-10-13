@@ -1,4 +1,11 @@
-# Schenck vs. United States
+# Schenck v. United States
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The opinion **did** address the search warrant: Holmes treated it as apparently valid and rejected exclusion of the documents under the Fourth/Fifth Amendments. Evidence connecting Schenck to the mailing included his control of headquarters, committee minutes, printing arrangements, and mailing expenditures; Holmes did not establish responsibility merely from a prediction of harm. The leaflets expressly invoked the Thirteenth Amendment against conscription. See the [1919 opinion, pp. 49–51](https://tile.loc.gov/storage-services/service/ll/usrep/usrep249/usrep249047/usrep249047.pdf).
+>
+> This page records the historical 1919 decision. The later incitement standard asks whether advocacy is directed to producing imminent lawless action and likely to produce it; do not use Schenck’s wartime formulation as the modern general test. See [Brandenburg v. Ohio (1969)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep395/usrep395444/usrep395444.pdf).
 
 ## Background
 
@@ -17,11 +24,11 @@
 
     The majority opinion accused Schenck of conspiracy to violate the Espionage Act of 1917 by attempting to cause insubordination in the military and to obstruct recruitment.
 
-- What did arguments did Schneck use to defend his actions?
+- What did arguments did Schenck use to defend his actions?
 
     Schenck argued that his actions were protected by the First Amendment as free speech and that he was simply exercising his rights to protest against the draft and war.
 
-- Why is Schneck held responsible for the incriminating documents?
+- Why is Schenck held responsible for the incriminating documents?
 
     Schenck is held responsible for the incriminating documents because he was directly involved in their creation and distribution, which were intended to obstruct military recruitment and encourage insubordination among draftees.
 
@@ -48,3 +55,5 @@
 - What does the Espionage Act punish?
 
     The Espionage Act of 1917 punishes a range of activities considered detrimental to the United States' war effort, including espionage, sabotage, and interference with military operations, as well as acts intended to obstruct military recruitment and incite insubordination within the armed forces.
+
+Related: [[ny-times-vs-united-states|New York Times Co. v. United States]], [[tinker-vs-des-moines-independent-community-school-district|Tinker v. Des Moines Independent Community School District]].

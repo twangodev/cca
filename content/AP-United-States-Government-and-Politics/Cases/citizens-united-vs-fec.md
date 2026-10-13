@@ -1,5 +1,12 @@
 # Citizens United v. Federal Election Commission
 
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> The ruling concerns restrictions on corporate/union **independent expenditures**, not a general exemption from campaign-finance rules. It upheld the challenged disclosure and disclaimer requirements and did not invalidate the ban on direct corporate contributions to candidates.
+>
+> The archived phrase “electronic engineering communications” is garbled; the case concerns **electioneering communications**, not electronics firms. It likely asks about the PAC alternative, but the exact prompt is unavailable. Before the ruling, the relevant alternative was financing through a separate segregated PAC with permissible contributions; merely calling the film political speech would not have avoided the old restriction. See the [FEC’s case record](https://www.fec.gov/legal-resources/court-cases/citizens-united-v-fec/) and the [Court’s opinion discussing the PAC alternative](https://www.fec.gov/resources/legal-resources/litigation/cu_sc08_opinion.pdf).
+
 ## Background
 
 - **Name of the Case:** Citizens United v. Federal Election Commission
@@ -41,3 +48,4 @@
 
     The dissent believes that the majority decision in Citizens United endangers democratic values by effectively increasing the power of a wealthy few (i.e., corporate entities and other affluent groups) at the expense of the general electorate. This perceived shift in power dynamics is feared to lead to a form of governance more responsive to the needs and wants of powerful economic entities than to the electorate at large, undermining the fundamental democratic principle of government by the people.
 
+Related: [[ny-times-vs-united-states|New York Times Co. v. United States]], [[../Assignments/scotus-organizer|SCOTUS Organizer]].

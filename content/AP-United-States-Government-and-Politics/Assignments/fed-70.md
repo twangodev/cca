@@ -1,4 +1,9 @@
-# Fed 70
+# Federalist No. 70
+
+> [!note] Review corrections
+> The original course responses are retained below; these points correct or qualify them.
+>
+> Hamilton names **four ingredients of executive energy**: unity, duration, adequate financial support, and competent powers. Energy is the quality these produce, not a fifth ingredient. His **two ingredients of republican safety** are dependence on the people and responsibility/accountability. The original answer about a strong executive and checks and balances does not answer that textual question. See [Federalist No. 70](https://guides.loc.gov/federalist-papers/text-61-70).
 
 - What ingredients make a strong executive?
 
@@ -15,3 +20,5 @@
 - What is Hamilton's strongest argument against multiple executives or an executive council?
 
     Hamilton's strongest argument against multiple executives or an executive council is the lack of accountability and the potential for discord and indecision. With multiple people sharing power, it becomes easier to shift blame and avoid responsibility for failures, weakening public trust and governance. He emphasizes that a single executive ensures clearer accountability and more decisive, unified action, qualities essential for effective leadership and crisis management.
+
+Related: [[fed-51|Federalist No. 51]], [[constitution|Constitution]].

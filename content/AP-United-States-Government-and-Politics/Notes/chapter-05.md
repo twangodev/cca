@@ -1,5 +1,8 @@
 # 5 - The American Presidency Individuals, Institutions, and Executive Power
 
+> [!note] Review corrections
+> The original term-limit exception was reversed, *Hamdi* was dated 2002 instead of 2004, and DACA was misidentified as an executive order. Sources: [Twenty-Second Amendment](https://www.archives.gov/founding-docs/amendments-11-27), [Hamdi opinion](https://www.govinfo.gov/content/pkg/USREPORTS-542/pdf/USREPORTS-542-507.pdf), and [USCIS description of the 2012 memorandum](https://www.uscis.gov/sites/default/files/document/foia/Special_Programs_and_Services.pdf). Treaty consent, impeachment procedure, and the [War Powers Resolution](https://www.congress.gov/crs_external_products/IF/PDF/IF13134/IF13134.1.pdf) have been qualified. Historical policy controversies remain in their original course context.
+
 ## Presidential Power and the War on Terror
 
 ### The September 11, 2001 Attacks
@@ -45,7 +48,7 @@
 ### Selection, Qualifications, and Term Length
 
 - **Debate on Presidential Selection**: Concerns among less populous states about being overshadowed by more populous states led to the establishment of the Electoral College system for presidential elections.
-- **Presidential Term and Re-election**: A four-year term was agreed upon, with the possibility of re-election. The Twenty-Second Amendment later limited presidents to two terms, with an exception for those serving more than two years of another’s term.
+- **Presidential Term and Re-election**: A four-year term was agreed upon, with the possibility of re-election. The Twenty-Second Amendment limits a person to being elected president twice. Someone who serves more than two years of another president's term may be elected only once; someone who serves two years or less may still be elected twice.
 - **Qualifications for Presidency**: Requirements include being a natural-born citizen, at least thirty-five years old, and a resident within the U.S. for fourteen years. No explicit prohibition against women candidates was made.
 
 ### Federalist No. 70
@@ -55,7 +58,7 @@
 ### Presidential Powers and Roles
 
 - **Chief Executive**: Oversees the executive branch, executing laws with broad but vaguely defined powers. The Cabinet and executive orders are tools for managing the federal bureaucracy.
-- **Chief Diplomat**: Guides foreign policy and interacts with other nations. Has the power to make treaties and appoint ambassadors, subject to Senate ratification.
+- **Chief Diplomat**: Guides foreign policy and interacts with other nations. Has the power to make treaties and appoint ambassadors, subject to Senate consent: treaties require two-thirds of senators present, while covered appointments require confirmation.
 - **Legislative Leader**: Influences legislation, delivers the State of the Union Address, and has veto power over Congress's bills.
 - **Commander in Chief**: Leads the military, highlighting the significant responsibility and authority in military and national defense matters.
 - **Party Leader**: Not explicitly defined but recognized as an influential role in shaping party agenda and strategy.
@@ -67,7 +70,7 @@
 
 ### Executive Privilege and Foreign Policy
 
-- **Executive Privilege**: The ability to withhold information from Congress and the judiciary, emphasizing the president's need for confidential communications.
+- **Executive Privilege**: A qualified claim to confidentiality of executive communications; it is not an absolute power to withhold evidence from Congress or courts.
 - **Foreign Policy and Executive Agreements**: Enable presidents to navigate international relations more flexibly than treaties, without Senate approval.
 
 ### Concerns and Critiques
@@ -97,11 +100,11 @@
 ### War Powers Resolution (1973)
 
 - **Context**: Response to the expansion of the Vietnam conflict and unilateral presidential military actions.
-- **Provisions**: Limits the president's ability to deploy armed forces without congressional consent beyond 60 days, requiring notification within 48 hours of military engagement.
+- **Provisions**: Requires consultation with Congress where possible and a report within 48 hours in specified circumstances. Introduction into hostilities or imminent hostilities triggers a 60-day withdrawal period unless Congress authorizes, extends it, or cannot meet because of an attack. A limited additional 30 days may be certified for safe withdrawal.
 
 ### Impeachment
 
-- **Process**: Initiated by a House majority vote on articles of impeachment, followed by a Senate trial presided over by the Chief Justice. Conviction and removal require a two-thirds Senate vote.
+- **Process**: Initiated by a House majority vote on articles of impeachment, followed by a Senate trial. The Chief Justice presides when the president is tried. Conviction requires two-thirds of senators present and results in removal.
 - **Purpose**: Addresses "Treason, Bribery, or other high Crimes and Misdemeanors," distinct from criminal proceedings.
 
 ### Judicial Checks
@@ -149,15 +152,15 @@
 
 ### DACA and Immigration Policy
 
-- **Deferred Action for Childhood Arrivals (DACA)**: An executive order by President Obama aimed at protecting undocumented immigrants brought to the U.S. as children.
+- **Deferred Action for Childhood Arrivals (DACA)**: Established by a June 15, 2012 Department of Homeland Security memorandum during the Obama administration, not by a presidential executive order. It provided deferred action for eligible people brought to the U.S. as children; it did not grant citizenship or permanent lawful status.
 - **Partisan Responses**: Garnered support and criticism along party lines, highlighting the challenges of immigration reform and executive action in a divided political environment.
-- **Legal and Political Challenges**: Faced opposition and legal challenges, with its future often uncertain, demonstrating the contentious nature of executive orders and the complex interplay between the executive branch, Congress, and the judiciary in policy implementation.
+- **Legal and Political Challenges**: Faced opposition and legal challenges, with its future often uncertain, demonstrating the contentious nature of executive action and the complex interplay between the executive branch, Congress, and the judiciary in policy implementation.
 
 ## The War on Terror and Presidential Power
 
 ### Supreme Court Restrictions on Presidential Power
 
-- **Hamdi v. Rumsfeld (2002)**: The Supreme Court challenged the notion of unchecked presidential authority during wartime, affirming that war does not grant the president a "blank check" regarding the rights of citizens. Yaser Hamdi, an American citizen detained in Guantanamo Bay, was entitled to a hearing before a neutral decision maker, emphasizing the importance of constitutional rights even in times of national security concerns.
+- **Hamdi v. Rumsfeld (2004)**: The Supreme Court challenged the notion of unchecked presidential authority during wartime, affirming that war does not grant the president a "blank check" regarding the rights of citizens. Yaser Hamdi, an American citizen transferred from Guantanamo to naval brigs in the United States after his citizenship was established, was entitled to notice of the factual basis for his detention and a fair opportunity to challenge it before a neutral decision maker, emphasizing the importance of constitutional rights even in times of national security concerns.
 
 ### The Paradox of Power
 

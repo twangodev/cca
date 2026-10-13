@@ -1,9 +1,12 @@
 # 2 - The Constitution: A New Vision of Government
 
+> [!note] Review corrections
+> State ratification of the Articles is distinguished from congressional adoption. The original claim that Congress lacked foreign-policy authority was incorrect. The slavery compromises and treaty process are now stated more precisely; the Federalist–Antifederalist comparison avoids treating either side's concerns as a single exclusive category.
+
 ## 2.1 The Articles of Confederation
 
 ### Background and Ratification
-- Adopted in 1777 and ratified in 1781 by the Second Continental Congress.
+- Adopted by the Continental Congress in 1777; ratification by all thirteen states was completed in 1781.
 - Established a union of sovereign states with predominant state authority.
 
 ### Concept of "A Firm League of Friendship"
@@ -16,7 +19,7 @@
 - Unicameral Congress: Each state had one vote, regardless of size.
 - No separate executive or independent judicial branch.
 - Required unanimous consent for amendments.
-- Limited national government's power: lacked authority in taxation, military funding, and foreign policy.
+- Limited national government's power: Congress could not levy taxes directly and depended on state contributions and troop quotas. It did have powers over war, diplomacy, and treaties; its weakness was funding and enforcing its decisions. [Articles of Confederation](https://www.archives.gov/milestone-documents/articles-of-confederation).
 
 ### Limitations and Challenges
 - Ineffective in enforcing policies due to lack of central authority.
@@ -70,8 +73,8 @@
     - Specific protections for accused individuals (e.g., habeas corpus, no ex post facto laws).
 
 3. **Slavery**
-    - Three-Fifths Compromise: Slaves counted as three-fifths of a person for representation.
-    - Compromise on Importation: No restriction on slave trade until 1808.
+    - Three-Fifths Compromise: Three-fifths of the enslaved population was counted for House apportionment and direct taxation. This increased slaveholding states' representation without granting enslaved people political rights.
+    - Compromise on Importation: Congress could not prohibit the importation of enslaved people before 1808; the clause did not bar states from restricting importation.
     - Fugitive Slave Clause: Escaped slaves to be returned to owners.
 
 ### Convention Secrecy and Decision-Making
@@ -93,7 +96,7 @@
 
 ### Checks and Balances
 - **Design**: Prevents any single branch from dominating policy-making.
-- **Example**: President negotiates treaties, Senate ratifies them.
+- **Example**: The president negotiates treaties; two-thirds of senators present must consent before presidential ratification. The Senate does not itself ratify treaties. [Senate explanation](https://www.senate.gov/about/powers-procedures/treaties.htm).
 
 ### Powers of Each Branch
 #### Executive Branch
@@ -164,7 +167,7 @@
 ### Key Differences
 - **View on Constitution**: Federalists supported, Antifederalists opposed.
 - **Support Base**: Federalists had more wealthy merchants and plantation owners; Antifederalists had more rural support.
-- **Key Concerns**: Tyranny of majority (Federalists), Tyranny of minority (Antifederalists).
+- **Key Concerns**: Federalists emphasized controlling factions, including majority factions; Antifederalists feared consolidation of national power, distant representatives, and inadequate protections for individual liberty. Both sides worried about tyranny.
 
 ### The Federalist Papers
 - **Purpose**: Advocate for ratification and explain the theory behind the Constitution.
