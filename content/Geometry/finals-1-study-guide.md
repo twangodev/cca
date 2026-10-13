@@ -10,6 +10,8 @@ Related: [[c1-review-hw|Chapter 1 Review Homework]] · [[cheat-sheet|Chapters 6�
 
 This guide reorganizes the complete 21-page personal study guide by chapter and lesson. The source's textbook theorem numbers, construction steps, and proof references are retained. Corrections to the original notes are labeled where they change mathematical meaning. Bare numbering without content has been omitted.
 
+The construction and theorem diagrams below are schematic: their drawn sizes do not supply measurements. The point-to-line distance graph uses the stated coordinates exactly.
+
 ## Chapter 1: Basics of Geometry
 
 ### 1.1 Points, lines, and planes
@@ -43,7 +45,9 @@ To copy $\overline{AB}$:
 2. Set the compass width to $AB$.
 3. Place the compass at $C$ and mark $D$ on the new segment. Then $CD=AB$.
 
-![[assets/copying-a-segment.png]]
+![[assets/geometry_1-copying-a-segment.svg]]
+
+*The compass transfers the length $AB$ to $CD$.*
 
 ### 1.3 Midpoint and distance formulas
 
@@ -62,7 +66,9 @@ The source's folding construction:
 2. Fold the paper so that $B$ lies on top of $A$.
 3. Label the midpoint $M$ at the fold's intersection with the segment. Compare $AM$, $MB$, and $AB$: $AM=MB=\frac12AB$.
 
-![[assets/folding-a-segment-bisector.png]]
+![[assets/geometry_1-folding-a-segment-bisector.svg]]
+
+*The fold passes through $M$, with $AM=MB$.*
 
 ### 1.4 Perimeter and area in the coordinate plane
 
@@ -155,7 +161,9 @@ The four source truth tables are combined below. Here T means true and F means f
 
 The original examples name the line through $A,B$ as $\ell$; the intersection of $m,n$ as $C$; the plane through $D,E,F$ as $R$; and the intersection of planes $S,T$ as $\ell$.
 
-![[assets/point-line-plane-postulates.png]]
+![[assets/geometry_1-point-line-plane-postulates.svg]]
+
+*The named points, lines, and planes illustrate the postulates in the table.*
 
 ### 2.4 Algebraic reasoning
 
@@ -202,7 +210,16 @@ Given $\angle1\cong\angle2$, prove $\angle2\cong\angle1$ (Theorem 2.2).
 
 A **flowchart proof** puts these same four statements in connected boxes, with the reasons below each box.
 
-![[assets/proof-formats.png]]
+$$
+\begin{aligned}
+\angle1\cong\angle2
+&\Longrightarrow m\angle1=m\angle2,\\
+m\angle2=m\angle1
+&\Longrightarrow\angle2\cong\angle1.
+\end{aligned}
+$$
+
+The equality on the second line follows from the Symmetric Property of Equality; the arrows use the definition of congruent angles.
 
 A **paragraph proof** expresses the same reasoning in prose: the given angle congruence gives equality of measures; symmetry reverses that equality; the definition of congruent angles gives the desired conclusion.
 
@@ -223,7 +240,9 @@ A **transversal** intersects two or more lines. The source's angle-pair examples
 | Alternate exterior | Outside the lines, on opposite sides of the transversal | $\angle1,\angle8$ |
 | Consecutive interior | Between the lines, on the same side of the transversal | $\angle3,\angle5$ |
 
-![[assets/transversal-angle-pairs.png]]
+![[assets/geometry_1-transversal-angle-pairs.svg]]
+
+*Angle-pair names depend on position; these lines are not assumed parallel.*
 
 **Parallel Postulate 3.1:** through a point not on a line, exactly one line is parallel to that line.
 
@@ -262,7 +281,9 @@ For two lines cut by a transversal, each condition below proves that the lines a
 3. Measure the chord $AB$. With that compass setting and center $C$, mark the intersection $D$ on the arc around $P$.
 4. Draw line $PD$. The copied corresponding angles make $PD\parallel m$.
 
-![[assets/constructing-parallel-lines.png]]
+![[assets/geometry_1-constructing-parallel-lines.svg]]
+
+*Copying chord $AB$ to $CD$ copies the corresponding angle, giving $PD\parallel m$.*
 
 ### 3.4 Proofs with perpendicular lines
 
@@ -270,7 +291,9 @@ The **distance from a point to a line** is the length of the perpendicular segme
 
 The source diagram has $A(-3,3)$, $B(-1,-3)$, $D(2,0)$, and $C(1,-1)$. The perpendicular segment $AC$ measures the distance **from $A$ to line $BD$**.
 
-![[assets/point-to-line-distance.png]]
+![[assets/geometry_1-point-to-line-distance.svg]]
+
+*The perpendicular segment $AC$ meets line $BD$ at $C(1,-1)$.*
 
 > [!correction] Distance description
 > The source says “the length of $AC$ is the distance from $BD$.” A point must be specified: it is the distance **from $A$ to line $BD$**.
@@ -281,7 +304,9 @@ The source diagram has $A(-3,3)$, $B(-1,-3)$, $D(2,0)$, and $C(1,-1)$. The perpe
 2. Draw equal-radius arcs centered at $A,B$ that intersect at $Q$ on the opposite side of $m$ from $P$.
 3. Draw line $PQ$; it is perpendicular to $m$.
 
-![[assets/constructing-a-perpendicular.png]]
+![[assets/geometry_1-constructing-a-perpendicular.svg]]
+
+*Equal-radius arcs meet at $Q$; line $PQ$ is perpendicular to $m$.*
 
 #### Construct the perpendicular bisector of $\overline{AB}$
 
@@ -289,7 +314,9 @@ The source diagram has $A(-3,3)$, $B(-1,-3)$, $D(2,0)$, and $C(1,-1)$. The perpe
 2. Keep that radius and draw an arc centered at $B$. The two arcs meet above and below the segment.
 3. Draw the line through both intersections. It is perpendicular to $AB$ and crosses it at midpoint $M$, so $AM=MB$.
 
-![[assets/constructing-a-perpendicular-bisector.png]]
+![[assets/geometry_1-constructing-a-perpendicular-bisector.svg]]
+
+*The two compass-arc intersections determine the perpendicular bisector through $M$.*
 
 | Theorem | Statement | Source proof reference |
 | --- | --- | --- |
@@ -328,7 +355,9 @@ Theorems **3.13** and **3.14**:
 
 A **vector** has an initial point $P$ and a terminal point $Q$. Its component form records its horizontal and vertical components. The source example moves **5 units right and 3 units up**, so $\overrightarrow{PQ}=\langle5,3\rangle$.
 
-![[assets/translation-vector.png]]
+![[assets/geometry_1-translation-vector.svg]]
+
+*The vector has horizontal component $5$ and vertical component $3$.*
 
 A **translation** moves every point the same distance in the same direction:
 
@@ -338,7 +367,9 @@ $$
 
 For images $P',Q'$, $PP'=QQ'$ and the directed displacement segments are parallel or collinear.
 
-![[assets/translation-of-a-figure.png]]
+![[assets/geometry_1-translation-of-a-figure.svg]]
+
+*Both endpoints move by the same vector $\langle a,b\rangle$.*
 
 **Translation Postulate 4.1:** a translation is a rigid motion.
 
@@ -363,7 +394,9 @@ A figure has **line symmetry** if a reflection maps it onto itself. The mirror l
 
 Reflect $B$ across line $m$ to obtain $B'$. Draw $AB'$ and let $C$ be its intersection with $m$. Since $BC=B'C$, the route length $AC+BC$ equals $AC+B'C=AB'$. The straight segment $AB'$ gives the minimum, so park at $C$ to minimize the combined distance both people walk.
 
-![[assets/minimum-distance-by-reflection.png]]
+![[assets/geometry_1-minimum-distance-by-reflection.svg]]
+
+*The reflected point $B'$ makes the shortest broken route $AC+CB$ equal to the straight length $AB'$.*
 
 ### 4.3 Rotations
 
@@ -377,7 +410,9 @@ Counterclockwise rotations about the origin:
 | $180^\circ$ | $(a,b)\mapsto(-a,-b)$ |
 | $270^\circ$ | $(a,b)\mapsto(b,-a)$ |
 
-![[assets/rotation-coordinate-rules.png]]
+![[assets/geometry_1-rotation-coordinate-rules.svg]]
+
+*The four symbolic points show the coordinate rules for counterclockwise rotation about the origin.*
 
 **Rotation Postulate 4.3:** a rotation is a rigid motion.
 
@@ -387,11 +422,15 @@ Counterclockwise rotations about the origin:
 
 **Theorem 4.2, Reflections in Parallel Lines:** reflection in $k$, followed by reflection in parallel line $m$, is a translation perpendicular to both lines through twice their separation. If their distance is $d$, then $AA''=2d$. Source proof: Exercise 31, p. 206.
 
-![[assets/reflections-in-parallel-lines.png]]
+![[assets/geometry_1-reflections-in-parallel-lines.svg]]
+
+*Reflecting first in $k$, then in $m$, moves each point by $2d$ perpendicular to the mirrors.*
 
 **Theorem 4.3, Reflections in Intersecting Lines:** reflection in $k$, followed by reflection in $m$ intersecting $k$ at $P$, is a rotation about $P$. The angle of rotation is twice the angle between the lines, with its direction determined by the order of reflections. The source diagram writes $m\angle BPB''=2x^\circ$. Source proof: Exercise 31, p. 250.
 
-![[assets/reflections-in-intersecting-lines.png]]
+![[assets/geometry_1-reflections-in-intersecting-lines.svg]]
+
+*Reflecting first in $k$, then in $m$, rotates $B$ to $B''$ about $P$ through $2x^\circ$.*
 
 ### 4.5 Dilations
 
@@ -409,7 +448,9 @@ The source construction uses scale factor $2$:
 2. On ray $CP$, locate $P'$ with $CP'=2CP$. Locate $Q',R'$ the same way.
 3. Connect $P',Q',R'$.
 
-![[assets/constructing-a-dilation.png]]
+![[assets/geometry_1-constructing-a-dilation.svg]]
+
+*The image vertices lie on the same rays from $C$, at twice their original distances.*
 
 ### 4.6 Similarity and transformations
 
@@ -434,7 +475,9 @@ A **similarity transformation** is a dilation or a composition of rigid motions 
 
 **Interior angles** are the three angles inside the triangle. An **exterior angle** forms a linear pair with the interior angle at that vertex.
 
-![[assets/triangle-interior-exterior-angles.png]]
+![[assets/geometry_1-triangle-interior-exterior-angles.svg]]
+
+*Each exterior angle forms a linear pair with its adjacent interior angle.*
 
 | Result | Statement | Source proof reference |
 | --- | --- | --- |
@@ -469,7 +512,9 @@ To copy a triangle using SAS:
 3. On its other ray, mark $F$ with $DF=AC$.
 4. Draw $\triangle DEF$. SAS proves it congruent to $\triangle ABC$.
 
-![[assets/copying-a-triangle-sas.png]]
+![[assets/geometry_1-copying-a-triangle-sas.svg]]
+
+*The construction copies two sides and their included angle; the third side completes $\triangle DEF$.*
 
 ### 5.4 Equilateral and isosceles triangles
 
@@ -487,7 +532,9 @@ Construct an equilateral triangle:
 3. Draw an arc centered at $B$ with radius $AB$, intersecting the first at $C$.
 4. Connect $A,B,C$. Since $AB=AC$ and $AB=BC$, transitivity gives $AC=BC$, so the triangle is equilateral.
 
-![[assets/constructing-an-equilateral-triangle.png]]
+![[assets/geometry_1-constructing-an-equilateral-triangle.svg]]
+
+*Both compass arcs have radius $AB$, giving $AB=AC=BC$.*
 
 ### 5.5 Triangle congruence by SSS and HL
 
@@ -504,7 +551,9 @@ To copy a triangle using SSS:
 3. With center $E$ and radius $BC$, draw an arc meeting it at $F$.
 4. Draw $\triangle DEF$. SSS proves the triangles congruent.
 
-![[assets/copying-a-triangle-sss.png]]
+![[assets/geometry_1-copying-a-triangle-sss.svg]]
+
+*Arcs with radii $AC$ and $BC$ locate $F$ after copying $AB$ to $DE$.*
 
 ### 5.6 Triangle congruence by ASA and AAS
 
@@ -519,7 +568,9 @@ To copy a triangle using ASA:
 3. At $E$, with side $ED$, copy $\angle B$.
 4. Name the intersection of the two constructed rays $F$. ASA gives $\triangle ABC\cong\triangle DEF$.
 
-![[assets/copying-a-triangle-asa.png]]
+![[assets/geometry_1-copying-a-triangle-asa.svg]]
+
+*Copied endpoint angles meet at $F$ after copying the included side $AB$ to $DE$.*
 
 The original's “Summary of all triangle congruence theorems” repeats this ASA construction rather than supplying a separate summary. The repeated construction is merged here. The covered criteria are SAS, SSS, HL, ASA, and AAS.
 
@@ -536,7 +587,9 @@ The source's angle-copy construction:
 2. With center $E$ and radius $BC$, mark $F$ where it meets the arc centered at $D$.
 3. Draw ray $DF$; the construction copies $\angle A$ as $\angle D$.
 
-![[assets/copying-an-angle.png]]
+![[assets/geometry_1-copying-an-angle.svg]]
+
+*Equal compass radii and matching chords $BC=EF$ produce congruent angles at $A$ and $D$.*
 
 The source points to “Example 4” for the proof that $\angle D\cong\angle A$; that example itself is not included in the archive.
 
