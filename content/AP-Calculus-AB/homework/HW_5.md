@@ -10,7 +10,9 @@ Reviewed against all six handwritten pages. [[../assets/HW_5.pdf|Original homewo
 
 ### 7. Constructed graph
 
-![[../assets/diagrams/HW_5-infinite-limit-sketch.png|Original graph sketch]]
+![[../assets/diagrams/ab_home_8-HW_5-infinite-limit-sketch.svg|Qualitative graph with opposite and matching infinite limits]]
+
+Qualitative reconstruction of the three branches and the source’s dashed vertical line. Its coordinate and the function formula are not written; the nearby question 4 asymptote answers are not assigned to this separate question 7.
 
 ### Algebraic limits
 

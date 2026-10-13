@@ -6,7 +6,9 @@ Handwritten homework, reviewed against every source page. Numbering follows the 
 
 **Original work.** Factor $|x^3|=|x||x^2|$ and bound $|x^2|$ by $M=1$ when $|x|<1$.
 
-![[../assets/diagrams/hw1-7b-cubic-bound-sketch.png]]
+![[../assets/diagrams/ab_home_8-hw1-7b-cubic-bound-sketch.svg|26. Bound the squared factor]]
+
+Analytic plot of the factor $x^2$. On $-1<x<1$, $0\le x^2<1$, giving $M=1$.
 
 Choose $\delta=\min(1,\varepsilon)$. If $0<|x|<\delta$, then
 
@@ -29,7 +31,9 @@ This proves the one-sided limit.
 
 **Original work.** Factor the difference as $|(x-2)^2|$. The scratch graph labels $M=1$ and assumes $\delta\le1$; the later proof contains crossed-out bound calculations and an unclear denominator in its choice of $\delta$.
 
-![[../assets/diagrams/hw1-7b-square-bound-sketch.png]]
+![[../assets/diagrams/ab_home_8-hw1-7b-square-bound-sketch.svg|29. Bound the distance from two]]
+
+Analytic plot of $|x-2|$, the V-shaped factor in the original scratch work. On $1<x<3$ the factor is less than $M=1$; crossed-out scratch lines remain in the PDF.
 
 > [!tip] Reviewed proof
 > A clear choice consistent with the scratch work is $\delta=\min(1,\varepsilon)$. If $0<|x-2|<\delta$, then
@@ -40,7 +44,9 @@ This proves the one-sided limit.
 
 **Original work.** Factor $|x^2+2x-8|=|x-2||x+4|$. Assuming $|x-2|<1$ gives $1<x<3$, hence $5<x+4<7$ and a bound $M=7$.
 
-![[../assets/diagrams/hw1-7b-polynomial-bound-sketch.png]]
+![[../assets/diagrams/ab_home_8-hw1-7b-polynomial-bound-sketch.svg|30. Bound the distance from negative four]]
+
+Analytic plot of $|x+4|$. On $1<x<3$, the source’s bound is $5<x+4<7$, so $M=7$.
 
 Choose $\delta=\min(1,\varepsilon/7)$. Then
 
@@ -55,7 +61,9 @@ $$|(x^2+2x-7)-1|=|x-2||x+4|<7\delta\le\varepsilon.$$
 
 $$|x^3-8|=|x-2||x^2+2x+4|.$$
 
-![[../assets/diagrams/hw1-7b-cubic-at-two-bound.png]]
+![[../assets/diagrams/ab_home_8-hw1-7b-cubic-at-two-bound.svg|32. Reviewed upper bound of nineteen]]
+
+Analytic plot of $x^2+2x+4$, with vertex $(-1,3)$ and bounds on $1<x<3$. This figure uses the explicitly reviewed upper bound $M=19$; the original conflicting $M=7$ label is discussed below.
 
 The sketch labels the vertex of $x^2+2x+4$ as $(-1,3)$; a nearby $M=7$ label conflicts with the subsequent bound $19$. The proof uses $\delta=\min(1,\varepsilon/19)$. For $|x-2|<1$, $1<x<3$, so
 

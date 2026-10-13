@@ -4,7 +4,9 @@ Reviewed handwritten work, pages 1–3. The full textbook prompts are absent; th
 
 ## 8. Rectangle of area $1000$
 
-![[../assets/diagrams/hw3-7-8-rectangle.jpg|Rectangle with length and width]]
+![[../assets/diagrams/ab_home_8-hw3-7-8-rectangle.svg|Rectangle length and width]]
+
+Regenerated dimensional schematic, not drawn to the final optimum. The vertical side is $\ell$ and horizontal side is $w$.
 
 **Student work:** $1000=\ell w$, so $w=1000/\ell$. The perimeter is
 
@@ -20,7 +22,9 @@ $$
 
 ## 13. Rectangle with an interior partition
 
-![[../assets/diagrams/hw3-7-13-partition.jpg|Rectangle with one internal partition]]
+![[../assets/diagrams/ab_home_8-hw3-7-13-partition.svg|Rectangle dimensions with partition]]
+
+Regenerated dimensional schematic, not drawn to the final optimum. The interior partition has length $w$, matching $P=2\ell+3w$.
 
 **Student work:** $1{,}500{,}000=\ell w$, so $w=1{,}500{,}000/\ell$. The required fencing is
 
@@ -53,7 +57,9 @@ $$
 
 ## 25. Largest rectangle inscribed in a circle of radius $r$
 
-![[../assets/diagrams/hw3-7-25-inscribed-rectangle.jpg|Inscribed rectangle and circle radius]]
+![[../assets/diagrams/ab_home_8-hw3-7-25-inscribed-rectangle.svg|Inscribed rectangle with diameter diagonal]]
+
+Regenerated generic inscribed rectangle. The diagonal passes through the center and consists of two radii $r$, so $\ell^2+w^2=(2r)^2$. It does not depict only the maximizing square.
 
 **Student work:** $(2r)^2=\ell^2+w^2$, so $w=\sqrt{4r^2-\ell^2}$ and
 
@@ -72,7 +78,9 @@ $$
 
 ## 27. Largest rectangle inscribed in an equilateral triangle
 
-![[../assets/diagrams/hw3-7-27-triangle-rectangle.jpg|Rectangle in an equilateral triangle of side L]]
+![[../assets/diagrams/ab_home_8-hw3-7-27-triangle-rectangle.svg|Equilateral triangle and generic inscribed rectangle]]
+
+Regenerated generic construction: the triangle has base $L$, rectangle width $w$, rectangle height $\ell$, and remaining height $\sqrt3L/2-\ell$.
 
 **Student work:** The triangle's height is $(\sqrt3/2)L$. Similarity gives
 
@@ -94,7 +102,9 @@ $$
 
 ## 29. Largest triangle inscribed in a circle
 
-![[../assets/diagrams/hw3-7-29-inscribed-triangle.jpg|Triangle inscribed in a radius-r circle]]
+![[../assets/diagrams/ab_home_8-hw3-7-29-inscribed-triangle.svg|Inscribed triangle with half-base b and height x plus r]]
+
+Regenerated generic triangle, preserving $h=x+r$, half-base $b$, and the right triangle $x^2+b^2=r^2$. The pictured proportions are schematic, not the maximizing dimensions.
 
 **Student work:** With height $h=x+r$, half-base $b=\sqrt{r^2-x^2}$:
 
@@ -120,7 +130,9 @@ $$
 
 ## 31. Largest cylinder inscribed in a sphere of radius $R$
 
-![[../assets/diagrams/hw3-7-31-cylinder-sphere.jpg|Cylinder in a sphere with half-height h]]
+![[../assets/diagrams/ab_home_8-hw3-7-31-cylinder-sphere.svg|Projected cylinder and radius right triangle]]
+
+Regenerated projection preserving the source’s half-height $h$, cylinder radius $r$, and sphere radius $R$. The relation $h^2+r^2=R^2$ refers to the right triangle; full cylinder height is $2h$.
 
 **Student work:** $h^2+r^2=R^2$, so $h=\sqrt{R^2-r^2}$. The cylinder's full height is $2h$ and
 
@@ -149,7 +161,9 @@ $$
 
 ## 35. Border around an area-$384$ rectangle
 
-![[../assets/diagrams/hw3-7-35-border.jpg|Rectangle and border widths]]
+![[../assets/diagrams/ab_home_8-hw3-7-35-border.svg|Inner rectangle and four-sided border]]
+
+Regenerated schematic with 4-unit side borders and 6-unit top/bottom borders, consistent with $\ell=x+8$ and $w=y+12$. The original incorrect final $w=32$ remains quoted and corrected below; no unit is supplied by the sheet.
 
 **Student work:** $xy=384$, so $y=384/x$. The border adds $8$ to one total dimension and $12$ to the other:
 

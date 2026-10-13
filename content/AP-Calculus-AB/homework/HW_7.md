@@ -58,7 +58,9 @@ $$
 
 (f) The original motion diagram marks $s=0$ at $t=0$, $s=4/e^2$ at $t=2$, and $s=36/e^6$ at $t=6$.
 
-![[../assets/diagrams/HW_7-particle-motion.png|Student's motion diagram]]
+![[../assets/diagrams/ab_home_8-HW_7-particle-motion.svg|Exact particle positions and motion direction]]
+
+Regenerated from the recorded positions $s(0)=0$, $s(2)=4/e^2$, and $s(6)=36/e^6$, with arrows for the outward and return portions of $s(t)=t^2e^{-t}$. Horizontal positions are scaled consistently.
 
 (g) Product-rule acceleration at 1: $a(1)=-e^{-1}$.
 
@@ -125,7 +127,9 @@ The student's later lines reverse the ratio and report $dx/dt=(3/2)(5)=15/2$, th
 > [!correction] Ratio reversal
 > Differentiating $3x=2y$ gives $3x'=2y'$, so the corrected tip speed is $25/3$ ft/s. The original $25/2$ result comes from reversing $2/3$ to $3/2$.
 
-![[../assets/diagrams/HW_7-shadow-triangle.png|Original shadow diagram]]
+![[../assets/diagrams/ab_home_8-HW_7-shadow-triangle.svg|Similar triangles for the shadow length and pole distance]]
+
+Regenerated similar triangles preserving the source’s $x$ for shadow length and $y$ for person-to-pole distance, with heights 6 ft and 15 ft. Generic horizontal lengths illustrate the ratio without replacing the recorded 40-ft datum.
 
 ### 21. Triangle area
 
@@ -141,6 +145,8 @@ The next line substitutes $h'=1$: $4=20+10b'$, so $b'=-16/10=-8/5$ cm/min, the o
 
 Original answer: False. The paired drawings show a function with a jump and its absolute value with a continuous-looking curve near $a$.
 
-![[../assets/diagrams/HW_7-absolute-value-counterexample.png|Original paired function sketches]]
+![[../assets/diagrams/ab_home_8-HW_7-absolute-value-counterexample.svg|Paired schematic function and absolute value]]
+
+Qualitative reconstruction of the student’s paired sketches: a jump from a negative branch to a positive branch at $a$, with the absolute-value drawing joining continuously there. No formula or missing true/false statement is supplied.
 
 The original statement is not included, so no further conclusion is inferred.

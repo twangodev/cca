@@ -10,11 +10,15 @@ The underlying graph and question are absent. An earlier answer is crossed out.
 
 ## 6 and 8. Graph sketches
 
-![[../assets/diagrams/hw1-8a-6.png]]
+![[../assets/diagrams/ab_home_8-hw1-8a-6.svg|Continuity exercise 6 piecewise schematic]]
 
-![[../assets/diagrams/hw1-8a-8.png]]
+Qualitative reconstruction retaining the filled upper and open middle endpoints at $x=-1$ and $x=4$. No formulas or numerical heights are assigned to the unlabeled curves.
 
-These are the original piecewise sketches; the textbook instructions are not on the page. Open and filled endpoints are retained in the figures.
+![[../assets/diagrams/ab_home_8-hw1-8a-8.svg|Continuity exercise 8 piecewise schematic]]
+
+Qualitative reconstruction of all three branches, including the isolated filled point at $x=-2$, the open endpoints there, and the open upper/filled lower points at $x=2$. Unlabeled heights and branch formulas remain unspecified.
+
+These figures reproduce the original piecewise sketches; the textbook instructions are not on the page. Open and filled endpoints are retained.
 
 ## 10. Continuous and discontinuous quantities
 
@@ -26,11 +30,15 @@ These are the original piecewise sketches; the textbook instructions are not on 
 - **d. Discontinuous:** most taxis charge by mile, producing a step function.
 - **e. Discontinuous:** lights have an on/off state and jump from one state to another.
 
-Original sketches for the taxi and light examples:
+Reconstructed sketches for the taxi and light examples:
 
-![[../assets/diagrams/hw1-8a-10-taxi.png]]
+![[../assets/diagrams/ab_home_8-hw1-8a-10-taxi.svg|Taxi fare step schematic]]
 
-![[../assets/diagrams/hw1-8a-10-light.png]]
+Schematic of the original increasing step graph, preserving filled left/open right endpoints. Step widths and fare levels are qualitative, not supplied dollar or mile measurements.
+
+![[../assets/diagrams/ab_home_8-hw1-8a-10-light.svg|On-off light schematic]]
+
+The original on/off sketch redrawn qualitatively. Both transition endpoints are filled in the handwriting; they are retained here, so this is a schematic of the student’s drawing rather than an unambiguous function definition at the switch.
 
 > [!note] Scope of the answers
 > These depend on how the quantity is modeled. The original prompts are absent; in particular, the assertion about altitude cannot be checked without knowing the path and independent variable.
@@ -53,19 +61,25 @@ The numerator and denominator are continuous. The only excluded point is $-2$, o
 
 ## 18. Discontinuity at $x=-2$
 
-![[../assets/diagrams/hw1-8a-18.png]]
+![[../assets/diagrams/ab_home_8-hw1-8a-18.svg|Discontinuity at negative two schematic]]
+
+Qualitative reconstruction of the opposite infinite one-sided behavior at $x=-2$ and the separate filled point. Its numerical height and the curve’s formula are not supplied.
 
 **Original answer:** $\lim_{x\to-2}f(x)$ does not exist, so $f$ is not continuous at $-2$. A separate attempted sketch is crossed out.
 
 ## 20. Discontinuity at $x=1$
 
-![[../assets/diagrams/hw1-8a-20.png]]
+![[../assets/diagrams/ab_home_8-hw1-8a-20.svg|Hole and separately defined value at one]]
+
+Qualitative reconstruction preserving the hole and different filled value at $x=1$. The unmarked vertical asymptote left of the $y$-axis is schematic; no coordinate or rational formula is inferred.
 
 **Original answer:** $\lim_{x\to1}f(x)\ne f(1)$, so $f$ is not continuous at $1$.
 
 ## 22. Discontinuity at $x=3$
 
-![[../assets/diagrams/hw1-8a-22.png]]
+![[../assets/diagrams/ab_home_8-hw1-8a-22.svg|Increasing line with a hole at three]]
+
+Qualitative reconstruction of the increasing line and its hole at $x=3$. The original lower open endpoint, slope, and intercept have no readable numerical labels.
 
 **Original answer:** $f(3)$ is not defined, so the function is not continuous at $3$.
 

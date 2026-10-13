@@ -87,25 +87,31 @@ $$
 
 **(b) Original answer:** “No.” The exact yes/no prompt is missing; the unequal one-sided limits show the two-sided limit at 1 does not exist.
 
-**(c) Original graph:**
+**(c) Regenerated graph:**
 
-![[../assets/diagrams/hw16b-question50-graph.png|Piecewise parabola sketch with a jump at x equals one]]
+![[../assets/diagrams/ab_home_8-hw16b-question50-graph.svg|Piecewise parabolic branches]]
+
+Regenerated from the two expressions written in part (a). The left branch has the source’s open endpoint at $(1,2)$; the source does not clearly mark whether the right endpoint is included.
 
 ## 52. Graph-reading answers
 
 **(a) Original answers:** i. $1$; ii. $1$; iii. $3$; iv. $-2$; v. $-1$; vi. DNE.
 
-**(b) Original sketch:**
+**(b) Reconstructed original sketch:**
 
-![[../assets/diagrams/hw16b-question52-graph.png|Student piecewise sketch with open and filled points]]
+![[../assets/diagrams/ab_home_8-hw16b-question52-graph.svg|Piecewise sketch with open and filled points]]
+
+Faithful qualitative reconstruction of the student’s rising line, falling middle branch, separate filled point, and rising right branch. Curve shapes and unlabeled point coordinates are schematic; the missing prompt does not establish a formula.
 
 The six requested expressions and graph-construction instructions are absent, so these numerical answers cannot be checked against their prompts.
 
 ## 54. Trigonometric graph exercise
 
-**(a) Original sketch:**
+**(a) Reconstructed original sketch:**
 
-![[../assets/diagrams/hw16b-question54-graph.png|Student sketch with horizontal pieces at positive and negative one]]
+![[../assets/diagrams/ab_home_8-hw16b-question54-graph.svg|Reconstructed trigonometric sketch]]
+
+Reconstruction of the visible sketch, without supplying its missing formula. The leftmost open endpoint has no readable coordinate. The source draws filled points on $y=0$ at $\pm\pi/2$, although part (c) excludes those inputs; that inconsistency is preserved rather than silently repaired.
 
 **(b) Original answers:** i. $0$; ii. $0$; iii. $-1$; iv. DNE.
 
