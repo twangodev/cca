@@ -15,19 +15,31 @@ For 5, the source writes $x=2\sqrt y$, hence $y=x^2/4$. For 6, it writes $2x=y^2
 
 Related: [[HW5.2B.md|washer volumes]], [[HW5.2C.md|more shifted-axis volumes]], [[HW5.2D.md|cross sections and volume formulas]].
 
-## Original sketches and visual work
+## Reconstructed diagrams
 
-These crops preserve the source diagrams and any visual annotations that accompany the transcribed work. The printable PDF remains linked above.
+The figures below reconstruct the written equations, numerical samples, and explicitly labeled qualitative sketches. The printable PDF remains linked above.
 
-![[../assets/diagrams/hw5-2a-problem-1-disk-solid.jpg|problem 1 disk solid]]
+![[../assets/diagrams/ab-home-7-hw52a-problem-1-solid.svg|Problem 1 generating region and disk solid]]
 
-![[../assets/diagrams/hw5-2a-problem-4-disk-solid.jpg|problem 4 disk solid]]
+Problem 1: the radius and bounds come from the written integral. The right panel shows the solid’s profile with schematic circular end faces; perspective ellipses do not specify additional dimensions.
 
-![[../assets/diagrams/hw5-2a-problem-6-y-axis-solid.jpg|problem 6 y axis solid]]
+![[../assets/diagrams/ab-home-7-hw52a-problem-4-solid.svg|Problem 4 generating region and disk solid]]
 
-![[../assets/diagrams/hw5-2a-problem-2-reciprocal-solid.jpg|problem 2 reciprocal solid]]
+Problem 4: the radius and bounds come from the written integral. The right panel shows the solid’s profile with schematic circular end faces; perspective ellipses do not specify additional dimensions.
 
-![[../assets/diagrams/hw5-2a-problem-5-paraboloid.jpg|problem 5 paraboloid]]
+![[../assets/diagrams/ab-home-7-hw52a-problem-6-solid.svg|Problem 6 generating region and disk solid]]
 
-![[../assets/diagrams/hw5-2a-problem-3-disk-solid.jpg|problem 3 disk solid]]
+Problem 6: the radius and bounds come from the written integral. The right panel shows the solid’s profile with schematic circular end faces; perspective ellipses do not specify additional dimensions.
+
+![[../assets/diagrams/ab-home-7-hw52a-problem-2-solid.svg|Problem 2 generating region and disk solid]]
+
+Problem 2: the radius and bounds come from the written integral. The right panel shows the solid’s profile with schematic circular end faces; perspective ellipses do not specify additional dimensions.
+
+![[../assets/diagrams/ab-home-7-hw52a-problem-5-solid.svg|Problem 5 generating region and disk solid]]
+
+Problem 5: the radius and bounds come from the written integral. The right panel shows the solid’s profile with schematic circular end faces; perspective ellipses do not specify additional dimensions.
+
+![[../assets/diagrams/ab-home-7-hw52a-problem-3-solid.svg|Problem 3 generating region and disk solid]]
+
+Problem 3: the radius and bounds come from the written integral. The right panel shows the solid’s profile with schematic circular end faces; perspective ellipses do not specify additional dimensions.
 

@@ -6,7 +6,15 @@ Reviewed handwritten work, pages 1–2. The full textbook prompts are missing. O
 
 **Student work:** The chart uses divisions at $x=1,3$, with $f'$ positive on all three portions and $f''$ signs $+,-,+$.
 
-![[../assets/diagrams/hw3-3b-24-chart-curve.jpg|Original sign chart and curve sketch]]
+| Interval | $f'$ | $f''$ |
+| --- | --- | --- |
+| $(-\infty,1)$ | $+$ | $+$ |
+| $(1,3)$ | $+$ | $-$ |
+| $(3,\infty)$ | $+$ | $+$ |
+
+![[../assets/diagrams/ab-home-7-hw33b-sign-chart-curve.svg|Qualitative increasing curve with a break at x equals 1]]
+
+Schematic redrawing of the original sketch, preserving its increasing branches, break at $x=1$, and concavity change near $x=3$. No analytic formula or measured heights are assigned.
 
 The source function and instructions are missing; the sketch includes a vertical break near $x=1$ and a flattening near $x=3$.
 
@@ -32,9 +40,11 @@ $$\boxed{\text{inflection point }(1/2,37/2)}.$$
 
 Concave up on $(-\infty,1/2)$; concave down on $(1/2,\infty)$.
 
-**(d) Original sketch:**
+**(d) Reconstructed graph:**
 
-![[../assets/diagrams/hw3-3b-34-curve.jpg|Cubic curve sketch]]
+![[../assets/diagrams/ab-home-7-hw33b-34-curve.svg|Generated polynomial graph with critical and inflection points]]
+
+Generated from the stated polynomial. Markers identify the calculated extrema and inflection points; the original sketch remains in the linked PDF.
 
 | Interval | $f'$ | $f''$ |
 | --- | --- | --- |
@@ -67,9 +77,11 @@ The inflection points are
 
 $$\boxed{\left(-\frac{\sqrt2}{2},-\frac{7\sqrt2}{8}\right),\ (0,0),\ \left(\frac{\sqrt2}{2},\frac{7\sqrt2}{8}\right)}.$$
 
-**(d) Original sketch:**
+**(d) Reconstructed graph:**
 
-![[../assets/diagrams/hw3-3b-38-curve.jpg|Quintic curve sketch]]
+![[../assets/diagrams/ab-home-7-hw33b-38-curve.svg|Generated polynomial graph with critical and inflection points]]
+
+Generated from the stated polynomial. Markers identify the calculated extrema and inflection points; the original sketch remains in the linked PDF.
 
 | Interval | $f'$ | $f''$ |
 | --- | --- | --- |

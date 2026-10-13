@@ -66,7 +66,9 @@ Here “DNE: infinity” means no finite real limit; the indicated infinite beha
 
 ### 11 and 16. Constructed graphs
 
-![[../assets/diagrams/HW_2-limit-sketches.png|Original graph sketches for questions 11 and 16]]
+![[../assets/diagrams/ab-home-7-hw2-limit-sketches.svg|Qualitative limit examples preserving open and filled points]]
+
+Qualitative redrawings of the two constructed graphs. Problem 11 preserves the unequal one-sided limits at $x=-1$. Problem 16 preserves the hole at the vertical axis, its separately assigned value, and the later jump with an assigned value between its two open endpoints. Unlabeled coordinates and formulas are not inferred.
 
 For 11 the written conclusion is: $\lim_{x\to a}p(x)$ exists when $a\ne-1$.
 

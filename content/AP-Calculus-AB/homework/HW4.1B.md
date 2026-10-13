@@ -4,13 +4,17 @@ James Ding's two handwritten pages. Textbook prompts are not included; graph rea
 
 ## 28 — Midpoint estimate
 
-![[../assets/diagrams/HW4.1B-decreasing-curve.jpg|Original rectangle sketch]]
+![[../assets/diagrams/ab-home-7-hw41b-midpoint-samples.svg|Midpoint rectangles from six recorded heights]]
+
+Rectangles use the six stated heights and unit-width intervals on the sketch’s $0$–$6$ axis. No formula is assigned to the decreasing source curve.
 
 $$M_6=55+40+25+17+9+3=149\ \mathrm{ft}.$$
 
 ## 29 — Velocity estimate
 
-![[../assets/diagrams/HW4.1B-velocity-curve.jpg|Original velocity sketch]]
+![[../assets/diagrams/ab-home-7-hw41b-velocity-samples.svg|Left endpoint rectangles for velocity estimates]]
+
+The sketch starts at $(0,0)$. Its zero-height first rectangle and the five written nonzero heights give six intervals of $5$ seconds. Markers are the recorded samples, not an inferred velocity formula.
 
 $$L_6=5(40+80+97+110+115)=2210.$$
 
@@ -18,7 +22,9 @@ The written conversion is $2210/3600\approx0.613\ \mathrm{km}$, combining veloci
 
 ## 30 — Cell estimate
 
-![[../assets/diagrams/HW4.1B-cell-curve.jpg|Original cell-rate sketch]]
+![[../assets/diagrams/ab-home-7-hw41b-cell-samples.svg|Midpoint rectangles for recorded cell rates]]
+
+Six width-$2$ rectangles use the written midpoint heights on $[0,12]$. Beyond this sampled region, the original qualitative sketch rises to a peak and falls to the axis near $21$; its peak value and formula are unspecified, so no numerical tail is fabricated.
 
 $$M_6=2(40+216+480+784+1080+1320)=7840\ \text{cells/mL}.$$
 
@@ -26,7 +32,9 @@ The original prompt and rate units are missing, so the final unit is retained as
 
 ## 31 — Deaths from a rate graph
 
-![[../assets/diagrams/HW4.1B-death-rate.jpg|Original rate sketch]]
+![[../assets/diagrams/ab-home-7-hw41b-death-rate-samples.svg|Death rate samples with left and right rectangles]]
+
+Generated from the seven written rate samples. Adjacent samples are $7$ days apart; the horizontal labels are sample indices because the handwritten curve does not unambiguously align all seven values with calendar days. Each rectangle’s physical width is $7$ days, as in the sums below. No continuous rate model is assumed.
 
 **a.**
 
@@ -60,7 +68,9 @@ The function and partition are absent, so the general claim cannot be confirmed 
 
 ## 42 — Trapezoid areas
 
-![[../assets/diagrams/HW4.1B-trapezoids.jpg|Original trapezoid diagram]]
+![[../assets/diagrams/ab-home-7-hw41b-trapezoids.svg|Original qualitative trapezoids and reconstruction for k equals 5]]
+
+Left: the original schematic rises through the point labeled $k$, with no measured vertical scale. Right: the heights $7,9,k,11$ and widths $3,3,2$ reconstructed using the calculated $k=5$. The original drawing is qualitative and does not depict that solved height to scale.
 
 $$A=\tfrac12(7+9)(3)=24,$$
 

@@ -129,9 +129,11 @@ $$\boxed{(-2,2)\text{ and }(-2,-2)}.$$
 > [!note]
 > At the origin the displayed formula is $0/0$; this alone is not a general test for the absence of a tangent. Here $y=\pm x\sqrt{x+3}$ locally has branch slopes $\pm\sqrt3$ at the origin, so neither branch has a horizontal tangent there.
 
-**(c) Original sketch:**
+**(c) Reconstructed graph:**
 
-![[../assets/diagrams/hw2-6a-34-implicit-curve.jpg|Implicit curve and tangent sketches]]
+![[../assets/diagrams/ab-home-7-hw26a-implicit-curve.svg|Implicit curve with horizontal and point tangents]]
+
+Generated from $y^2=x^3+3x^2$, including the horizontal tangencies and the tangent at $(1,-2)$.
 
 ## Original pages
 

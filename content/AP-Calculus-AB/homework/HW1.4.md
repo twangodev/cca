@@ -47,7 +47,9 @@ The written function is $f(x)=\cos(\pi x)$.
 
 ### (d) Sketch
 
-![[../assets/diagrams/hw14-cosine-secant-tangent.png|Student sketch of cosine with secant lines and tangent at x equals 0.5]]
+![[../assets/diagrams/ab-home-7-hw14-cosine-secant-tangent.svg|Cosine with secants and tangent]]
+
+Generated from the stated function and tangent equation. Representative secants show the limiting slope; the table above retains all eight original quotients.
 
 ## 6. Quadratic position function
 
