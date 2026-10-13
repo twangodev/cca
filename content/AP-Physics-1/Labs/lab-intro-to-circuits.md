@@ -25,7 +25,9 @@ Build a series circuit with three bulbs and a 9 V source; label the bulbs 1, 2, 
 
 ### d. Add a wire to turn off only one bulb. Where does it go, and why? Draw the circuit
 
-![Original simulation showing a wire bypassing one bulb](assets/circuits-bulb-bypass.jpg)
+![[assets/physics-3-circuits-bulb-bypass.svg]]
+
+Circuit schematic of the simulation: three series bulbs, with a wire directly bridging the third bulb’s terminals. The bypass gives that bulb zero potential difference in the ideal-wire model; physical wire bends and UI current arrows are omitted.
 
 **Original answer:** This causes the bulb to turn off because electricity typically likes to take the easiest path. The wire's resistance is $0\,\Omega$, causing the bulb's current to be 0 A.
 

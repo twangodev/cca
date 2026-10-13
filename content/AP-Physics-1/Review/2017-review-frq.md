@@ -20,7 +20,9 @@ A receives the full battery potential difference. In circuit 3 the parallel bulb
 
 **A.I. Original diagram:**
 
-![friction ramp](assets/2017-review-frq-friction-ramp.jpg)
+![[assets/physics-3-2017-review-frq-friction-ramp.svg]]
+
+Schematic reconstruction of the original block-on-ramp diagram. $\theta$ is the measured onset angle; the drawing does not assign it a numerical value.
 
 Measure the angle just before the block starts to move.
 
@@ -84,7 +86,9 @@ $$
 
 **A. Original velocity graph:**
 
-![string velocity sketch](assets/2017-review-frq-string-velocity-sketch.jpg)
+![[assets/physics-3-2017-review-frq-string-velocity-sketch.svg]]
+
+Regenerated from the recorded piecewise values: zero on 0–1 s, +1 cm/s on 1–3 s, −2 cm/s on 3–4 s, then zero. Vertical segments represent idealized changes between intervals.
 
 | Time interval ($\mathrm s$) | Recorded string-point velocity ($\mathrm{cm/s}$) |
 | --- | ---: |
@@ -95,6 +99,8 @@ $$
 
 **B. Original displacement/pulse sketch:**
 
-![string pulse sketch](assets/2017-review-frq-string-pulse-sketch.jpg)
+![[assets/physics-3-2017-review-frq-string-pulse-sketch.svg]]
+
+Qualitative reconstruction of the original downward triangular pulse and marked point P, preserving its approximate −3 cm minimum. Horizontal positions and pulse width are illustrative because the source has no readable numeric horizontal labels.
 
 The sketch shows a downward pulse, with a deepest displacement of approximately $-3\,\mathrm{cm}$. Its horizontal labels and the requested construction are not supplied clearly enough to turn this sketch into a new numerical dataset.

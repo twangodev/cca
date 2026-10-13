@@ -9,7 +9,9 @@
 
 **A. Original force diagrams:**
 
-![atwood force diagrams](assets/2015-review-frq-atwood-force-diagrams.jpg)
+![[assets/physics-3-2015-review-frq-atwood-force-diagrams.svg]]
+
+Reconstructed original force diagrams, preserving the source’s smaller weight arrow for block 1 and larger weight arrow for block 2. Arrow lengths indicate the original qualitative comparison, not measured forces.
 
 **B. Original derivation:**
 
@@ -36,7 +38,9 @@ and because mass is inversely related to acceleration, acceleration will decreas
 
 **A. Original setup:**
 
-![bulb test circuit](assets/2015-review-frq-bulb-test-circuit.jpg)
+![[assets/physics-3-2015-review-frq-bulb-test-circuit.svg]]
+
+Reconstructed original battery–resistor–bulb test circuit, preserving terminal labels $P_2$ (left) and $P_1$ (right). No meter connections have been added to the original setup.
 
 Build the circuit as shown. The bulb goes between $P_1$ and $P_2$. Use a multimeter to measure and record the “amp difference” from $P_1$ to $P_2$. Do the same again for voltage.
 
@@ -57,11 +61,15 @@ Build the circuit as shown. The bulb goes between $P_1$ and $P_2$. Use a multime
 
 **A.I. Original first energy sketch:**
 
-![kinetic energy sketch](assets/2015-review-frq-kinetic-energy-sketch.jpg)
+![[assets/physics-3-2015-review-frq-kinetic-energy-sketch.svg]]
+
+Qualitative vector reconstruction of the original straight-line sketch; vertical energy values and the requested energy label are unspecified. This preserves the drawn answer without imposing a spring-energy formula.
 
 **A.II. Original second energy sketch:**
 
-![spring energy sketch](assets/2015-review-frq-spring-energy-sketch.jpg)
+![[assets/physics-3-2015-review-frq-spring-energy-sketch.svg]]
+
+Qualitative vector reconstruction of the original straight-line sketch; vertical energy values and the requested energy label are unspecified. This preserves the drawn answer without imposing a spring-energy formula.
 
 The first sketch rises from zero at $-D$ to a peak at zero, then decreases to zero at $3D$. The second sketch decreases from a positive value at $-D$ to zero at zero and stays zero afterwards. The answer sheet does not state the requested energy labels; these are preserved as drawn rather than treated as verified functional shapes.
 
@@ -104,11 +112,15 @@ The original conclusion says: “The distance has increased by 3 times.” It th
 
 **A. Original force diagrams:**
 
-![sphere force diagrams](assets/2015-review-frq-sphere-force-diagrams.jpg)
+![[assets/physics-3-2015-review-frq-sphere-force-diagrams.svg]]
+
+Reconstructed original gravity-only force diagrams. Equal drawn arrow lengths are retained as a schematic; they do not establish equal masses or equal force magnitudes.
 
 **B. Original horizontal-velocity graph:**
 
-![sphere horizontal velocities](assets/2015-review-frq-sphere-horizontal-velocities.jpg)
+![[assets/physics-3-2015-review-frq-sphere-horizontal-velocities.svg]]
+
+Qualitative reconstruction: A has zero horizontal velocity; B has constant positive horizontal velocity. No numerical time or velocity is supplied.
 
 Sphere A has zero horizontal velocity; sphere B has a constant positive horizontal velocity.
 
@@ -141,6 +153,8 @@ Original conclusion: “No, this is not linear.” It says linear functions foll
 
 **C. Original standing-wave diagram:**
 
-![standing wave string](assets/2015-review-frq-standing-wave-string.jpg)
+![[assets/physics-3-2015-review-frq-standing-wave-string.svg]]
+
+Schematic reconstruction of the two-loop standing wave, oscillator, pulley, and hanging block. The opposed curves show the string’s two extreme shapes, not two strings. Length, amplitude, and block mass are unspecified.
 
 The oscillator is labeled $f_D=700\,\mathrm{Hz}$; the sketch shows two loops, a pulley, and a hanging block. No additional calculation was recorded.

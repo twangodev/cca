@@ -63,11 +63,15 @@ Thus the block has more translational kinetic energy and a higher speed.
 
 **A.I. Original speed sketch:**
 
-![bump speed sketch](assets/2016-review-frq-bump-speed-sketch.jpg)
+![[assets/physics-3-2016-review-frq-bump-speed-sketch.svg]]
+
+Qualitative reconstruction of the original repeated speed increases between bumps and sudden drops at bumps. Vertical dashed lines locate bumps; neither time intervals nor speeds are numerically specified.
 
 **A.II. Original comparison sketch:**
 
-![bump speed comparison](assets/2016-review-frq-bump-speed-comparison.jpg)
+![[assets/physics-3-2016-review-frq-bump-speed-comparison.svg]]
+
+Qualitative reconstruction of the original repeated speed increases between bumps and sudden drops at bumps. Vertical dashed lines locate bumps; the horizontal dashed line preserves the source comparison without assigning its value.
 
 The vertical axis is **$v$ (speed)**, not voltage. The sketches show increasing speed between bumps 41–44 and sudden decreases at the bumps. The second also includes a horizontal dashed comparison line.
 

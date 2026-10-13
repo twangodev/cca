@@ -21,7 +21,9 @@ By Newton's third law, when you exert a force on the log, the log exerts an equa
 
 ## Question 4 — acceleration–force graph
 
-![[AP-Physics-1/Homework/assets/chapter-4-acceleration-force.jpg]]
+![[assets/physics-3-chapter-4-acceleration-force.svg]]
+
+**Corrected plot:** $a=F/M$ with the source blue line ($M=1\,\mathrm{kg}$), and the stated red/orange target points. The handwritten lines are preserved in the [original sketch](assets/chapter-4-acceleration-force.jpg).
 
 The red line should reach $10\,\mathrm{m/s^2}$ at $F=5\,\mathrm N$; the orange line should reach $5\,\mathrm{m/s^2}$ at $F=10\,\mathrm N$. Original remark: “The drawing kind of sucks.”
 
@@ -58,7 +60,9 @@ $B=C>A>D$.
 
 ### A — diagrams
 
-![[AP-Physics-1/Homework/assets/chapter-4-bucket-tensions.jpg]]
+![[assets/physics-3-chapter-4-bucket-tensions.svg]]
+
+Vector reconstruction of the original bucket-force answers, followed by the separately labeled correction below. $C_1$ and $C_2$ identify the cords; the two buckets hang one below the other. Arrow lengths are schematic.
 
 The source shows upper bucket $B_1$ and lower bucket $B_2$, cords $C_1$ and $C_2$, and their force sketches.
 
@@ -94,7 +98,9 @@ $$
 
 ### A — force diagrams
 
-![[AP-Physics-1/Homework/assets/chapter-4-connected-blocks.jpg]]
+![[assets/physics-3-chapter-4-connected-blocks.svg]]
+
+Reconstructed arrangement and original force directions. Friction on A remains shown; the existing warning explains why the recorded equations omit that force. Arrow lengths are schematic.
 
 ### B — original working
 
@@ -113,7 +119,9 @@ The accelerations must have equal magnitudes; otherwise the string breaks or str
 
 ### A
 
-![[AP-Physics-1/Homework/assets/chapter-4-floor-block.jpg]]
+![[assets/physics-3-chapter-4-floor-block.svg]]
+
+Reconstructed original diagram: only the vertical forces are drawn. The applied horizontal force and friction used in parts B–C were not drawn in this student sketch.
 
 ### B — static friction
 
@@ -138,7 +146,9 @@ The implied friction is $48-5(0.7)=44.5\,\mathrm N$, giving $\mu_k=44.5/49\appro
 
 ### A
 
-![[AP-Physics-1/Homework/assets/chapter-4-incline-block.jpg]]
+![[assets/physics-3-chapter-4-incline-block.svg]]
+
+Reconstructed original $32^\circ$ incline diagram, showing the normal force, uphill friction, and downward weight. Arrow lengths are schematic.
 
 ### B — friction
 

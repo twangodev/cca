@@ -19,7 +19,9 @@ The spreadsheet does not print units in its table; the report identifies force i
 | 0.3 | 0.278 |
 | 0.2 | 0.17 |
 
-![Original force–acceleration plot](assets/newtons-force-acceleration.jpg)
+![[assets/physics-3-newtons-force-acceleration.svg]]
+
+Regenerated from all ten recorded measurements and the original printed trendline; repeated acceleration values are preserved. Lines connecting measurements are guides to the eye.
 
 Original trendline: $a=0.946F+0.0154$.
 
@@ -38,7 +40,9 @@ Original trendline: $a=0.946F+0.0154$.
 | 0.959 | 1.042752868 | 0.458 |
 | 0.969 | 1.031991744 | 0.445 |
 
-![Original acceleration versus inverse-mass plot](assets/newtons-inverse-mass-acceleration.jpg)
+![[assets/physics-3-newtons-inverse-mass-acceleration.svg]]
+
+Regenerated from the ten source-table readings and the original printed inverse-mass trendline. Connecting segments are guides to the eye.
 
 Original trendline: $a=0.615(1/M)-0.185$.
 

@@ -23,9 +23,13 @@ Companion to [[lab-velocity-and-acceleration|Velocity and Acceleration Lab Repor
 | 2.8 | .446 | 0.1592857143 |
 | 2.85 | .472 | 0.1656140351 |
 
-![Original position and velocity-quotient graph](assets/velocity-table1-position-and-quotient.jpg)
+![[assets/physics-3-velocity-table1-position-and-quotient.svg]]
 
-![Original position–time graph](assets/velocity-table1-position-time.jpg)
+Both original series, regenerated from Table 1 on separate unit-labeled panels. The original “velocity” series is the quotient $x/t$, not the slope of position versus time.
+
+![[assets/physics-3-velocity-table1-position-time.svg]]
+
+Table 1 position readings and the original rounded fit, regenerated as a numeric time plot.
 
 Original position fit: $x=0.529t-1.04$.
 
@@ -53,9 +57,13 @@ Original position fit: $x=0.529t-1.04$.
 | 1.4 | .104 | .148 | 0.1057142857 |
 | 1.45 | .111 | .154 | 0.1062068966 |
 
-![Original combined position, velocity, and acceleration-quotient graph](assets/velocity-table2-combined-quotients.jpg)
+![[assets/physics-3-velocity-table2-combined-quotients.svg]]
 
-![Original velocity chart](assets/velocity-table2-velocity-categorical.jpg)
+All three original Table 2 series, regenerated in separate panels so each has the appropriate units. The third remains the recorded $v/t$ quotient, not measured acceleration.
+
+![[assets/physics-3-velocity-table2-velocity-categorical.svg]]
+
+Faithful reconstruction of the original category-index chart. The fit uses zero-based category index $n$, not time in seconds. A numeric-time fit appears below.
 
 > [!warning] Calculation correction
 > The “acceleration” column contains $v/t$. Average acceleration is $\Delta v/\Delta t$. A numeric fit to the recorded velocities gives $a\approx0.2041\,\mathrm{m/s^2}$. The printed trendline $0.0102x+0.00376$ uses equally spaced category indices, not time in seconds.
@@ -81,7 +89,9 @@ Original position fit: $x=0.529t-1.04$.
 | 1.96 | .104 |
 | 2.1025 | .111 |
 
-![Original position–time-squared chart](assets/velocity-table2-position-time-squared.jpg)
+![[assets/physics-3-velocity-table2-position-time-squared.svg]]
+
+Left: the original category-index graph and printed fit. Right: the same measurements placed at their actual squared times, with the numeric least-squares fit described below. No measurements are altered.
 
 The printed fit is $0.00403x+0.0418$. Its $x$ is a category index. A numeric least-squares fit to $t^2$ instead has slope $0.03809\,\mathrm{m/s^2}$. Interpreting that slope as $a/2$ would additionally require zero initial velocity at the chosen time origin, which these readings do not establish.
 
@@ -108,7 +118,9 @@ The spreadsheet repeats Table 2's time and velocity columns for this chart:
 | 1.4 | .148 |
 | 1.45 | .154 |
 
-![Original velocity–time chart](assets/velocity-table2-velocity-time.jpg)
+![[assets/physics-3-velocity-table2-velocity-time.svg]]
+
+The repeated velocity readings, now on a numeric time axis with the corrected fit already discussed above. The slope is approximately $0.2041\,\mathrm{m/s^2}$. The original printed category-index fit is preserved in the preceding chart and source PDF.
 
 The report preserves its original conclusions and labels the distinction between increasing velocity and increasing acceleration.
 
