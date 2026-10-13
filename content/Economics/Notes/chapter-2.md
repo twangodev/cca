@@ -120,7 +120,12 @@ An economic model that shows (at the moment) all combinations of how an economy 
 Using resources to produce the maximum amount of goods and services
 
 #### Production Possibility Curve
-![Production Possibility Curve](../assets/production-possibility-curve.jpg)
+![[../assets/production-possibility-curve.svg|Schematic production frontier with efficient points on the curve, an inefficient point inside, and an impossible point outside]]
+
+This redraw preserves the qualitative relationships in the
+[[../assets/production-possibility-curve.jpg|original diagram]]. The curve and
+marked points illustrate the model; the source does not provide a frontier
+equation, measured production data, or units for the two goods.
 
 Represents the maximum amount of goods and services that can be produced using a fixed amount of resources
 

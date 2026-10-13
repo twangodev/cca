@@ -6,8 +6,13 @@ Conic sections arise from intersecting a plane with a double-napped cone. The no
 
 An ellipse has a constant **sum** of distances to two foci. Let $a>b>0$ denote the semimajor and semiminor lengths; $c^2=a^2-b^2$.
 
-![[assets/ellipse-horizontal.jpg|Ellipse with horizontal major axis]]
-![[assets/ellipse-vertical.jpg|Ellipse with vertical major axis]]
+![[assets/ellipse-horizontal.svg|Ellipse with horizontal major axis, labeled vertices, co-vertices, and foci]]
+![[assets/ellipse-vertical.svg|Ellipse with vertical major axis, labeled vertices, co-vertices, and foci]]
+
+The vector diagrams illustrate the symbolic parameters below; their displayed
+proportions do not assign numerical values to $a$, $b$, or $c$. Original diagrams:
+[[assets/ellipse-horizontal.jpg|horizontal ellipse]] and
+[[assets/ellipse-vertical.jpg|vertical ellipse]].
 
 | Orientation | Equation | Vertices | Co-vertices | Foci |
 | --- | --- | --- | --- | --- |
@@ -20,8 +25,12 @@ The major axis joins the vertices; the minor axis joins the co-vertices. In thes
 
 A hyperbola has a constant **absolute difference** of distances to two foci. Its transverse axis joins the vertices. Let $a,b>0$; $c^2=a^2+b^2$.
 
-![[assets/hyperbola-horizontal.jpg|Hyperbola with horizontal transverse axis]]
-![[assets/hyperbola-vertical.jpg|Hyperbola with vertical transverse axis]]
+![[assets/hyperbola-horizontal.svg|Hyperbola with horizontal transverse axis, vertices, foci, construction rectangle, and asymptotes]]
+![[assets/hyperbola-vertical.svg|Hyperbola with vertical transverse axis, vertices, foci, construction rectangle, and asymptotes]]
+
+The dashed lines are the asymptotes and the dotted rectangle has half-dimensions
+$a$ and $b$. Original diagrams: [[assets/hyperbola-horizontal.jpg|horizontal hyperbola]]
+and [[assets/hyperbola-vertical.jpg|vertical hyperbola]].
 
 | Orientation | Equation | Vertices | Foci | Asymptotes |
 | --- | --- | --- | --- | --- |

@@ -19,7 +19,11 @@ On **one side** of the mean, the approximate bands are:
 | $2\sigma$ to $3\sigma$ | 2.35% |
 | Beyond $3\sigma$ | 0.15% |
 
-![[../assets/distribution-shapes.jpg|Original schematic comparison of symmetric and skewed distributions]]
+![[../assets/distribution-shapes.svg|Illustrative symmetric, left-skewed, and right-skewed distributions with mean and median positions]]
+
+These are explanatory examples, not measured data or a claim that every symmetric
+distribution is normal. The dashed red line marks the mean and the dotted green
+line marks the median. [[../assets/distribution-shapes.jpg|Original comparison]].
 
 In typical skewed distributions, the mean is pulled toward the long tail: mean below median for left skew, above median for right skew. This is a useful tendency rather than a theorem about every possible data set.
 
