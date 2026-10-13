@@ -20,7 +20,9 @@ $$|f(3)-f(0)|+|f(6)-f(3)|=\boxed{\frac95\text{ ft}}.$$
 
 **(f)** Original direction sketch marks $t=0$, position $0$, and $t=3$, position $1.5$:
 
-![[../assets/diagrams/hw2-7-4-direction.jpg|Particle direction sketch]]
+![[../assets/diagrams/ab_home_4-hw27-4-direction.svg|Particle direction and turnaround position]]
+
+Regenerated direction diagram from the written formula: position rises from $0$ to $1.5$ ft by $t=3$ s, then decreases toward $0$.
 
 **(g) Student work:**
 
@@ -31,11 +33,19 @@ $$
 
 At $t=1$, $a(1)=-117/250=\boxed{-0.468\text{ ft/s}^2}$.
 
-**(h) Original position, velocity and acceleration sketches:**
+**(h) Regenerated position, velocity and acceleration plots:**
 
-![[../assets/diagrams/hw2-7-4-position.jpg|Position sketch]]
-![[../assets/diagrams/hw2-7-4-velocity.jpg|Velocity sketch]]
-![[../assets/diagrams/hw2-7-4-acceleration.jpg|Acceleration sketch]]
+![[../assets/diagrams/ab_home_4-hw27-4-position.svg|Particle position over six seconds]]
+
+Exact position plot from the written formula over $0\le t\le6$, marking the maximum $(3,1.5)$.
+
+![[../assets/diagrams/ab_home_4-hw27-4-velocity.svg|Particle velocity over six seconds]]
+
+Exact velocity plot from the written derivative, with the reversal at $t=3$ s.
+
+![[../assets/diagrams/ab_home_4-hw27-4-acceleration.svg|Particle acceleration and its corrected zero crossing]]
+
+Exact acceleration plot from the written derivative. Its positive-time zero is $t=3\sqrt3\approx5.196$ s; the rough source sketch places the crossing nearer $6$. This is a labeled correction to the drawing, preserving the original formula and answers.
 
 **(i)** Slowing down: $(0,3)\cup(3\sqrt3,\infty)$. Speeding up: $(3,3\sqrt3)$.
 
@@ -79,7 +89,9 @@ The source then writes $\lim_{\Delta r\to0}\Delta A=2\pi r\Delta r$, labeling $2
 
 ## 14. Area of an expanding circle
 
-![[../assets/diagrams/hw2-7-14-circle.jpg|Original expanding-circle sketch]]
+![[../assets/diagrams/ab_home_4-hw27-14-circle.svg|Expanding circle and radial rate]]
+
+Vector schematic of the circle, radius $r$, and the given outward radial rate $dr/dt=60$ cm/s. No numerical radius is assumed.
 
 **Student work:** $dr/dt=60\text{ cm/s}$, $A=\pi r^2$, and $dA/dt=2\pi r\,dr/dt$. The written answers are **(a)** $120\pi$, **(b)** $360\pi$, **(c)** $600\pi$; their units are $\text{cm}^2/\text{s}$ from the displayed setup. The radii specified by the textbook are not on this sheet.
 

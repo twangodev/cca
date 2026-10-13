@@ -14,9 +14,11 @@ The race graph and the actual subquestions are not included.
 
 ## 24. Graph sketch
 
-![[../assets/diagrams/hw2-1b-graph-24.png]]
+![[../assets/diagrams/ab_home_4-hw21b-24.svg|Qualitative graph with three zero crossings]]
 
-The original sketch crosses the horizontal axis at about $0$, $2$, and $4$ and has dashed guides at $-1$ and $5$. The textbook prompt is absent; this figure is retained without inventing a formula.
+Qualitative vector reconstruction of the student sketch, preserving the three crossings and dashed guides. The curve is a schematic, not a recovered function or measured data.
+
+The original sketch crosses the horizontal axis at about $0$, $2$, and $4$ and has dashed guides at $-1$ and $5$. The textbook prompt is absent; the redraw preserves the visible features without inventing a formula.
 
 ## 43. Instantaneous velocity at $t=4$
 
@@ -63,7 +65,9 @@ The source says this represents the rate of change in copies/mL on day $11$.
 
 **b. Original reasoning:** with unlimited nutrients, expect exponential growth, so $f'(10)>f'(5)$. With limited nutrients, the comparison depends on the amount of nutrients. Two possible growth sketches are drawn:
 
-![[../assets/diagrams/hw2-1b-bacterial-growth-54.png]]
+![[../assets/diagrams/ab_home_4-hw21b-54.svg|Two proposed bacterial growth sketches]]
+
+Qualitative vector reconstructions of the two student-proposed growth sketches. Only the visible shape and time labels are preserved; the curves are not fitted data or an assumed growth model.
 
 The original growth model or graph is not included, so these interpretations are retained as the student's answers.
 

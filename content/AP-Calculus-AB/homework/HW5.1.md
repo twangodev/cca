@@ -6,6 +6,10 @@ Handwritten work by James Ding. The textbook questions are not included: the int
 
 ### 5
 
+![[../assets/diagrams/ab_home_4-hw51-5.svg|Regenerated shaded region for problem 5]]
+
+Regenerated from the written functions $9-x^2$ and $x+1$, shading the stated interval $-1\le x\le2$.
+
 Original work:
 
 $$
@@ -18,6 +22,10 @@ $$
 $$
 
 ### 9
+
+![[../assets/diagrams/ab_home_4-hw51-9.svg|Regenerated shaded region for problem 9]]
+
+Regenerated from $\sqrt{x+3}$ and $(x+3)/2$, shading the region between their intersections at $x=-3$ and $x=1$.
 
 $$
 \begin{aligned}
@@ -34,6 +42,10 @@ The written substitution is $u=x+3$, $du=dx$.
 
 ### 10
 
+![[../assets/diagrams/ab_home_4-hw51-10.svg|Regenerated shaded region for problem 10]]
+
+Regenerated from $\sin x$ and $2x/\pi$. Both source-shaded lobes are shown; the original integral below evaluates only the right lobe.
+
 Original work integrates one lobe:
 
 $$
@@ -47,6 +59,10 @@ $$
 
 ### 14
 
+![[../assets/diagrams/ab_home_4-hw51-14.svg|Regenerated shaded region for problem 14]]
+
+Regenerated from $4x-x^2$ and $x^2$, with the region between $x=0$ and $x=2$ shaded.
+
 Intersections: $x^2=4x-x^2$, so $2x(x-2)=0$, giving $x=0,2$.
 
 $$
@@ -57,6 +73,10 @@ $$
 
 ### 16
 
+![[../assets/diagrams/ab_home_4-hw51-16.svg|Regenerated shaded region for problem 16]]
+
+Regenerated from $2-\cos x$ and $\cos x$, shading the written interval $0\le x\le2\pi$.
+
 $$
 \int_0^{2\pi}[(2-\cos x)-\cos x]dx
 =\int_0^{2\pi}(2-2\cos x)dx
@@ -64,6 +84,10 @@ $$
 $$
 
 ### 18
+
+![[../assets/diagrams/ab_home_4-hw51-18.svg|Regenerated shaded region for problem 18]]
+
+Regenerated from $\sqrt{x-1}$ and $x-1$, shading the written interval $1\le x\le2$.
 
 The line is $x-y=1$, or $y=x-1$.
 
@@ -77,6 +101,10 @@ The source uses $u=x-1$ for the square-root integral; its $u$ limits should be $
 
 ### 20
 
+![[../assets/diagrams/ab_home_4-hw51-20.svg|Regenerated shaded region for problem 20]]
+
+Two explicitly distinguished redraws of the written curves: the left follows the source shading, which appears below both curves down to the $x$ axis; the right illustrates a conditional between-curves interpretation. The missing textbook prompt determines which region was requested.
+
 The source rewrites $x=y^4$ as $y=\sqrt[4]{x}$ and calculates
 
 $$
@@ -88,12 +116,28 @@ $$
 $$
 
 > [!warning] Area correction
-> The curves cross at $(1,1)$, so this is a signed difference, not their total shaded area. For the region shown from $x=0$ to $2$, split at $1$ and reverse the subtraction in the second integral:
-> $$A=\int_0^1[\sqrt{2-x}-\sqrt[4]x]dx+\int_1^2[\sqrt[4]x-\sqrt{2-x}]dx=\frac{4\sqrt2-4}{3}+\frac{8\sqrt[4]2-8}{5}.$$
+> The curves cross at $(1,1)$, so the written result is a signed difference. **If the requested region is between the curves** over $0\le x\le2$, split at $1$ and reverse the subtraction in the second integral:
+>
+> $$
+> A=\int_0^1[\sqrt{2-x}-\sqrt[4]x]dx+\int_1^2[\sqrt[4]x-\sqrt{2-x}]dx=\frac{4\sqrt2-4}{3}+\frac{8\sqrt[4]2-8}{5}.
+> $$
+
+> [!correction] Clarifying the source shading
+> The prior review called the between-curves result the area of the drawing. On reinspection, the original hatch marks appear below the lower curve and above the $x$ axis. **If that shading is intended**, its area is instead
+>
+> $$
+> A=\int_0^1\sqrt[4]x\,dx+\int_1^2\sqrt{2-x}\,dx=\frac45+\frac23=\frac{22}{15}.
+> $$
+>
+> Both possibilities are labeled in the redraw; the absent textbook prompt prevents selecting one as the requested answer.
 
 ## Page 2
 
 ### 22
+
+![[../assets/diagrams/ab_home_4-hw51-22.svg|Regenerated shaded region for problem 22]]
+
+Regenerated from $y=x$ and $y=x^3$, preserving both shaded lobes on $[-1,1]$. Their areas add even though their signed differences cancel.
 
 Original answer:
 
@@ -106,6 +150,10 @@ $$\int_{-1}^1(x-x^3)dx=0.$$
 
 ### 26
 
+![[../assets/diagrams/ab_home_4-hw51-26.svg|Regenerated shaded region for problem 26]]
+
+Regenerated from $y=x$ and $y=3x-x^2$, with the written interval $2\le x\le3$ shaded.
+
 $$
 \int_2^3[x-(3x-x^2)]dx
 =\int_2^3(x^2-2x)dx
@@ -113,6 +161,10 @@ $$
 $$
 
 ### 28
+
+![[../assets/diagrams/ab_home_4-hw51-28.svg|Regenerated shaded region for problem 28]]
+
+Regenerated from $y=2x^2$, $y=x^2/4$, and $y=3-x$, preserving the piecewise upper boundary and split at $x=1$.
 
 The line is $x+y=3$, or $y=-x+3$. Original split:
 
@@ -138,28 +190,3 @@ $$
 $$
 
 “Represents the change in population which accounts for birth/deaths.” The handwritten rate coefficient in the second parentheses is small; $28.8$ is consistent with the clearly written difference $23.5$. The original prompt and units are absent. The unrounded value is $8821\frac23$.
-
-## Original sketches and visual work
-
-These crops preserve the source diagrams and any visual annotations that accompany the transcribed work. The printable PDF remains linked above.
-
-![[../assets/diagrams/hw5-1-problem-5-region.jpg|problem 5 region]]
-
-![[../assets/diagrams/hw5-1-problem-10-two-lobes.jpg|problem 10 two lobes]]
-
-![[../assets/diagrams/hw5-1-problem-18-region.jpg|problem 18 region]]
-
-![[../assets/diagrams/hw5-1-problem-9-region.jpg|problem 9 region]]
-
-![[../assets/diagrams/hw5-1-problem-14-parabolas.jpg|problem 14 parabolas]]
-
-![[../assets/diagrams/hw5-1-problem-20-crossing-curves.jpg|problem 20 crossing curves]]
-
-![[../assets/diagrams/hw5-1-problem-16-trigonometric-region.jpg|problem 16 trigonometric region]]
-
-![[../assets/diagrams/hw5-1-problem-22-odd-lobes.jpg|problem 22 odd lobes]]
-
-![[../assets/diagrams/hw5-1-problem-26-region.jpg|problem 26 region]]
-
-![[../assets/diagrams/hw5-1-problem-28-piecewise-region.jpg|problem 28 piecewise region]]
-

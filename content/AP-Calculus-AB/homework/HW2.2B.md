@@ -8,13 +8,17 @@ Handwritten homework, reviewed against every source page. Numbering follows the 
 
 **b. Original derivative sketch:**
 
-![[../assets/diagrams/hw2-2b-fuel-economy-derivative-14.png]]
+![[../assets/diagrams/ab_home_4-hw22b-14.svg|Qualitative derivative of fuel economy versus speed]]
+
+Qualitative vector reconstruction of the original $F'(v)$ sketch, preserving its axis labels and zero crossing near $55$ mph. The height and shape do not establish an exact derivative formula.
 
 **c. Original answer:** ideally drive about $55\text{ mph}$. The source graph for $F$ is not included; the derivative sketch crosses zero near this speed.
 
 ## 20. Sine and its derivative (graph question)
 
-![[../assets/diagrams/hw2-2b-sine-and-derivative-20.png]]
+![[../assets/diagrams/ab_home_4-hw22b-20.svg|Sine and cosine derivative plots]]
+
+Exact analytic plots of $\sin x$ and its derivative $\cos x$, corresponding to the two original sketches.
 
 **Original observation:** $\frac{d}{dx}\sin x$ looks similar to $\cos x$.
 
@@ -93,7 +97,9 @@ $$
 
 **b. Original sketch:**
 
-![[../assets/diagrams/hw2-2b-piecewise-function-62.png]]
+![[../assets/diagrams/ab_home_4-hw22b-62.svg|Linear and reciprocal pieces with asymptote at 5]]
+
+Analytic redraw of the pieces visible in the calculations: $5-x$ to the left of $4$, and $1/(5-x)$ to the right, with $f(4)=1$. The original open endpoint at $0$ and asymptote at $5$ are preserved; the missing prompt is still needed to establish the full domain.
 
 **c. Original listed points:** $x=0,5$.
 
@@ -109,7 +115,9 @@ The subquestion wording is absent. The one-sided calculations show continuity bu
 
 **c. Original proposed rate graph:** nearly horizontal at first, falling toward zero near $60$.
 
-![[../assets/diagrams/hw2-2b-temperature-sketches-64.png]]
+![[../assets/diagrams/ab_home_4-hw22b-64.svg|Qualitative temperature and rate sketches]]
+
+Qualitative vector reconstructions of the two independently drawn student sketches. The temperature labels $68$, $90$ and time label $60$ come from the source; the rate panel is unscaled. These are neither measurements nor a jointly consistent inferred heating model.
 
 > [!note] Qualitative model
 > The upper temperature sketch has a changing slope, so an exactly constant rate would not match it. The absent prompt prevents identifying a specific heating model or claiming these as measured values.

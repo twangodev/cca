@@ -2,7 +2,7 @@
 
 Original completed source: [HW1.7A.pdf](../assets/HW1.7A.pdf).
 
-These three handwritten pages contain six proofs. The original scratch calculations are consolidated with their proofs below; crossed-out attempts are superseded by the final work. The student's sketches and personal remark are retained.
+These three handwritten pages contain six proofs. The original scratch calculations are consolidated with their proofs below; crossed-out attempts are superseded by the final work. The sketches are regenerated below, with any corrected labels identified; the personal remark and original PDF are retained.
 
 ## 16. Linear limit at 4
 
@@ -24,7 +24,9 @@ $$
 
 Thus $\lim_{x\to4}(2x-5)=3$.
 
-![[../assets/diagrams/hw17a-question16-graph.png|Student epsilon-delta sketch around x equals four]]
+![[../assets/diagrams/ab_home_4-hw17a-16.svg|Epsilon delta intervals for the limit at 4]]
+
+Regenerated from $f(x)=2x-5$: the symmetric input interval around $4$ maps to the output interval around $3$, with $\delta=\varepsilon/2$. The drawn width is illustrative, not a prescribed numerical $\varepsilon$.
 
 ## 18. Linear limit at negative two
 
@@ -46,7 +48,12 @@ $$
 
 Thus $\lim_{x\to-2}(3x+5)=-1$.
 
-![[../assets/diagrams/hw17a-question18-graph.png|Student sketch of symmetric delta and epsilon intervals]]
+![[../assets/diagrams/ab_home_4-hw17a-18.svg|Corrected epsilon delta intervals at negative 2]]
+
+Regenerated from $f(x)=3x+5$, centered at $(-2,-1)$, with symmetric intervals and $\delta=\varepsilon/3$; the interval width is illustrative.
+
+> [!correction] Signs in the sketch labels
+> The handwritten interval labels read $2\pm\delta$ and $1\pm\varepsilon$, despite the negative coordinates and the correct proof. The regenerated labels use $-2\pm\delta$ and $-1\pm\varepsilon$.
 
 **Original remark:** “In the graph, segments don't look equal, but are supposed to be equal; my drawing skills suck.”
 
@@ -124,7 +131,9 @@ $$
 
 The work sets $M=1$, assumes $\delta\le1$ and $\delta<\varepsilon$, and chooses $\delta=\min(1,\varepsilon)$ in its proof.
 
-![[../assets/diagrams/hw17a-question25-graph.png|Original absolute-value sketch used to bound the squared function]]
+![[../assets/diagrams/ab_home_4-hw17a-25.svg|Absolute value bound used in the epsilon delta proof]]
+
+Vector reconstruction of the original $|x|$ bound, with $M=1$ and $\delta\le1$. This is the auxiliary absolute-value graph used in the proof, rather than the graph of $x^2$.
 
 **Original proof, with the inequality chain made explicit:** Given $\varepsilon>0$, choose $\delta=\min(1,\varepsilon)$. If $0<|x|<\delta$, then $|x|<1$ and $\delta\le\varepsilon$, so
 

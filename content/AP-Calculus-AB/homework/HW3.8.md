@@ -35,7 +35,9 @@ $f(x)=\sqrt[3]{x}-1/x-1$ and $f'(x)=\frac13x^{-2/3}+x^{-2}$; the function is und
 
 $$f(x)=\frac{x}{x^2+1}-\sqrt{1-x},\qquad f'(x)=\frac{1-x^2}{(x^2+1)^2}+\frac{1}{2\sqrt{1-x}}.$$
 
-![[../assets/diagrams/HW3.8-root-sketch.jpg|Original root-location sketch]]
+![[../assets/diagrams/ab_home_4-hw38-25.svg|Newton root location for the rational and square root function]]
+
+Analytic plot of the written function on its real domain $x\le1$, with the written root approximation marked and the endpoint $(1,1/2)$ included.
 
 The work seeks a root near $0.5$. Written iterates: $0.5,0.758702,0.766859,0.766826,0.766826$. Boxed answer: $0.766826$.
 
