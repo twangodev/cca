@@ -10,7 +10,9 @@ $$
 
 with both measurements in inches.
 
-![[../../assets/diagrams/frq41-funnel.png|Funnel showing radius r at height h]]
+![[../../assets/diagrams/ab_exam_1-frq41-funnel.svg|Frq41 funnel]]
+
+Schematic funnel profile generated from the stated radius relation. The arrows show radius $r$ at a variable height $h$; the displayed cross-section height is illustrative, not an additional numerical datum. The oval rim indicates the circular opening in perspective.
 
 ## (a) Average radius
 

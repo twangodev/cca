@@ -15,7 +15,9 @@ Related: [[solids-of-revolution|Washer-method classwork]].
 
 ## 3
 
-![[../assets/diagrams/cw5-3-item-3-shell-sketch.jpg|Original shell-method sketch for item 3]]
+![[../assets/diagrams/ab_exam_1-shell-region-3.svg|Shell region 3]]
+
+Reconstructed from the surviving integral: $0\le x\le1$, $0\le y\le x^{1/3}$, rotated about $x=0$. The bold slice shows shell height; the sketch of the three-dimensional solid remains in the original PDF.
 
 **Student work:**
 
@@ -30,7 +32,9 @@ $$
 
 ## 4
 
-![[../assets/diagrams/cw5-3-item-4-shell-sketch.jpg|Original shell-method sketch for item 4]]
+![[../assets/diagrams/ab_exam_1-shell-region-4.svg|Shell region 4]]
+
+Reconstructed from the surviving integral: $1\le x\le2$, $0\le y\le x^3$, rotated about $x=0$. The bold slice shows shell height; the original PDF retains the three-dimensional sketch.
 
 **Student work:**
 
@@ -45,7 +49,9 @@ $$
 
 ## 5
 
-![[../assets/diagrams/cw5-3-item-5-shell-sketch.jpg|Original shell-method sketch for item 5]]
+![[../assets/diagrams/ab_exam_1-shell-region-5.svg|Shell region 5]]
+
+Reconstructed from the surviving integral: $0\le x\le2$, $0\le y\le x^2$, rotated about $x=0$. The bold slice shows shell height; the original PDF retains the three-dimensional sketch.
 
 **Student work:**
 
@@ -60,7 +66,9 @@ $$
 
 ## 6
 
-![[../assets/diagrams/cw5-3-item-6-shell-sketch.jpg|Original shaded region between a parabola and a line]]
+![[../assets/diagrams/ab_exam_1-shell-region-6.svg|Shell region 6]]
+
+Analytic redraw of the region between $y=4x-x^2$ and $y=x$. **Corrected intersection label:** $(3,3)$, as explained below. The original handwritten label is preserved in the source PDF.
 
 **Student work:**
 
@@ -81,7 +89,9 @@ $$
 
 ## 7
 
-![[../assets/diagrams/cw5-3-item-7-shell-sketch.jpg|Original shaded region meeting at (2,4)]]
+![[../assets/diagrams/ab_exam_1-shell-region-7.svg|Shell region 7]]
+
+Analytic redraw of the region between $y=6x-2x^2$ and $y=x^2$, meeting at $(2,4)$. The marked vertical slice represents a cylindrical shell about $x=0$.
 
 **Student work:**
 

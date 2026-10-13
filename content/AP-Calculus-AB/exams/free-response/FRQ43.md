@@ -8,7 +8,9 @@ Fuel consumption rate $R(t)$, in gallons per minute, is twice differentiable and
 | --- | --- | --- | --- | --- | --- | --- |
 | $R(t)$ | 20 | 30 | 40 | 55 | 65 | 70 |
 
-![[../../assets/diagrams/frq43-fuel-graph.png|Original increasing fuel-consumption-rate graph]]
+![[../../assets/diagrams/ab_exam_1-frq43-fuel-schematic.svg|Frq43 fuel schematic]]
+
+The six marked points reproduce the table exactly. The connecting curve is a qualitative redraw of the supplied sketch, not a recovered formula for $R(t)$; use the table for numerical calculations.
 
 ## (a) Approximate derivative
 

@@ -18,9 +18,11 @@ The function $f$ is continuous on $[0,4]$ and twice differentiable except at $x=
 
 ## (b) Sketch a function with all the characteristics of $f$.
 
-**Original sketch:**
+**Reconstructed qualitative sketch:**
 
-![[../../assets/diagrams/frq29-original-function-sketch.png|Student sketch of f]]
+![[../../assets/diagrams/ab_exam_1-frq29-function-schematic.svg|Frq29 function schematic]]
+
+Qualitative vector schematic of the original shape, with the four coordinates fixed by the table. The horizontal tangent at $x=1$ and the corner at $x=2$ are made explicit. This drawing supplies no function formula: the table, rather than measurements from the schematic, specifies the exact derivative and second-derivative values.
 
 > [!note] Review of the sketch
 > The required graph passes through $(0,-1)$, $(1,0)$, $(2,2)$, and $(3,0)$, with a horizontal tangent at $1$, a nondifferentiable maximum at $2$, and slope $-3$ at $3$. Concavity alternates down/up/down/up across the four open subintervals. The drawing is qualitative; the table fixes these exact conditions.

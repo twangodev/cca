@@ -8,9 +8,11 @@ $$\frac{dy}{dx}=-\frac{2x}{y}.$$
 
 ## (a) Sketch the slope field at the twelve indicated points.
 
-**Original slope-field sketch:**
+**Regenerated slope field:**
 
-![[../../assets/diagrams/frq33-original-slope-field.png|Student slope field]]
+![[../../assets/diagrams/ab_exam_1-frq33-slope-field.svg|Frq33 slope field]]
+
+Generated slope field using $dy/dx=-2x/y$ at exactly the twelve indicated points. No segments are added at $y=0$, where the equation is undefined.
 
 **Review of the plotted slopes:**
 

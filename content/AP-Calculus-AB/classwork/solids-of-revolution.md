@@ -11,7 +11,9 @@ Related: [[../exams/derivative-practice|Derivative exam practice]] and
 
 ## Regions and axes
 
-![[assets/solids-of-revolution-regions.jpg|Three regions inside a rectangle, separated by a line and a parabola]]
+![[../assets/diagrams/ab_exam_1-washer-regions.svg|Washer regions]]
+
+Analytic redraw of the three original regions, with their boundary curves and rectangle vertices.
 
 The rectangle has vertices $A=(0,0)$, $B=(2,0)$, $C=(2,4)$, and $D=(0,4)$.
 The line is $y=2x$, and the parabola is $y=x^2$.

@@ -8,7 +8,9 @@ Original completed worksheet: [FRQ 12](../../assets/FRQ12.pdf).
 Related: [[../../classwork/cylindrical-shells|Shell-method classwork]] and
 [[../../classwork/solids-of-revolution|Washer-method classwork]].
 
-![[../../assets/diagrams/frq12-logarithm-line-region.jpg|Region R above the x-axis and below ln x and 5−x]]
+![[../../assets/diagrams/ab_exam_1-frq12-region.svg|Frq12 region]]
+
+Analytic redraw using the stated logarithm and line; the shaded region is $R$.
 
 Let $R$ be the first-quadrant region bounded by the $x$-axis, $y=\ln x$, and
 $y=5-x$.

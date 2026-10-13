@@ -9,7 +9,9 @@ Original completed worksheet: [FRQ 22](../../assets/FRQ22.pdf).
 Let $f$ be defined on $[-5,5]$, with $f(1)=3$. The graph of $f'$ consists of two
 semicircles and two line segments:
 
-![[../../assets/diagrams/frq22-derivative-graph.jpg|Derivative graph with an upper radius-1 semicircle, a lower radius-2 semicircle, and two line segments]]
+![[../../assets/diagrams/ab_exam_1-frq22-derivative.svg|Frq22 derivative]]
+
+Exact redraw of the supplied semicircles and line segments. The arcs have radii 1 and 2, respectively.
 
 The upper semicircle runs from $(-5,0)$ to $(-3,0)$, centered at $(-4,0)$.
 The lower semicircle runs from $(-3,0)$ to $(1,0)$, centered at $(-1,0)$.

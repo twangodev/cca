@@ -32,7 +32,9 @@ where $t$ is in seconds and $s$ in meters.
 6. Negative motion on $(2,6)$.
 7. The original diagram shows travel to the right until $t=2$, return until $t=6$, and subsequent rightward travel.
 
-![[../../assets/diagrams/Practice-Particle-motion-diagram.png|Original motion diagram]]
+![[../../assets/diagrams/ab_exam_1-particle-motion.svg|Particle motion]]
+
+Reconstructed motion diagram from the stated position function: $s(0)=s(6)=0$ and $s(2)=32$ meters. Arrows indicate direction on the three time intervals, rather than a velocity scale.
 
 8. $t^3-12t^2+36t=t(t-6)^2=0$; first positive return time is 6 seconds.
 9. The written setup is
