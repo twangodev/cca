@@ -29,7 +29,9 @@ This minimum is correct on the real domain, where the radicand is nonnegative. N
 
 **Student answers:** Minimum 0; maximum 3.
 
-![[assets/ws-maximum-minimum-1-q4-semicircle.jpg|Student's upper semicircle with its peak labeled 3]]
+![[assets/precalc_4-maximum-semicircle.svg|Maximum semicircle]]
+
+Upper semicircle regenerated from $y=\sqrt{9-x^2}$; extrema occur at the marked points.
 
 The real domain is $[-3,3]$: the minimum occurs at $x=\pm3$ and the maximum at $x=0$.
 
@@ -37,7 +39,9 @@ The real domain is $[-3,3]$: the minimum occurs at $x=\pm3$ and the maximum at $
 
 **Question:** Find $P=(x,0)$ on the $x$-axis minimizing the sum of the squared distances from $P$ to $(0,0)$ and to $(3,2)$.
 
-![[assets/ws-maximum-minimum-1-q5-distances.jpg|Student's sketch of the two distances from P on the horizontal axis]]
+![[assets/precalc_4-minimum-distances.svg|Minimum distances]]
+
+Distance diagram regenerated from the stated points, showing the minimizing point $P=(3/2,0)$ established by the written calculation.
 
 **Student work:** Let the sum be $S$ (the handwritten capital $S$ resembles a 5).
 

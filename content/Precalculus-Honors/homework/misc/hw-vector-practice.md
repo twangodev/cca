@@ -20,11 +20,11 @@ The original labels the components $F'$ and $F''$; $F_x,F_y$ make those labels e
 
 ## 2. Two supporting tensions
 
-![[assets/hw-vector-practice-q2-load.jpg|Student's 100 lb load sketch]]
+![[assets/precalc_4-vector-tensions.svg|Vector tensions]]
 
-![[assets/hw-vector-practice-q2-supports.jpg|Student's two-support sketch]]
+Schematic reconstruction of the symmetric 100 lb load and the student’s tension triangle, preserving the $20^\circ$/$70^\circ$ angles.
 
-![[assets/hw-vector-practice-q2-tension.jpg|Student's symmetric support and right-triangle sketches for a 100 lb load]]
+
 
 The sketch shows a 100 lb load split between two supports. The right triangle has a vertical side of 50, a $70^\circ$ angle at the lower right and a $20^\circ$ angle at the top.
 
@@ -34,7 +34,9 @@ $$T=\frac{50}{\sin70^\circ}\approx53.2089\text{ lb}.$$
 
 ## 3. Difference of two velocity vectors
 
-![[assets/hw-vector-practice-q3-velocity.jpg|Student's velocity triangle with sides 800 and 875 and an 8 degree included angle]]
+![[assets/precalc_4-vector-velocity.svg|Vector velocity]]
+
+Velocity triangle regenerated from lengths 800 and 875 and their $8^\circ$ separation. The displayed orientation follows the source’s 140° and 148° reference annotations; no geographic word problem is inferred.
 
 **Student work:**
 
@@ -49,7 +51,9 @@ The student records $x+32^\circ\approx53.3676^\circ$ or $126.632^\circ$, and box
 
 ## 4. Work as a dot product
 
-![[assets/hw-vector-practice-q4-work.jpg|Student's 100-unit force triangle at 50 degrees]]
+![[assets/precalc_4-vector-work.svg|Vector work]]
+
+Force-component triangle regenerated from magnitude 100 and angle $50^\circ$, with the horizontal displacement vector of length 30 shown separately.
 
 **Student work:**
 
@@ -59,8 +63,9 @@ $$W=F\cdot D=(100\cos50^\circ)(30)+(100\sin50^\circ)(0)\approx1928.36\text{ ft-l
 
 ## 5. Equilibrium at $45^\circ$
 
-![[assets/hw-vector-practice-q5-forces.jpg|Student's equilibrium force sketch]]
+![[assets/precalc_4-vector-equilibrium.svg|Vector equilibrium]]
 
-![[assets/hw-vector-practice-q5-equilibrium.jpg|Student's force diagram and 45-45-90 triangle for a 1 lb downward load]]
+Equilibrium diagram and $45^\circ$–$45^\circ$–$90^\circ$ component triangle regenerated from the student’s labeled forces.
+
 
 **Student answers:** $U=1\text{ lb}$ and $T=\sqrt2\text{ lb}\approx1.4142\text{ lb}$. The right-triangle sketch has legs of 1 lb and hypotenuse $\sqrt2$.

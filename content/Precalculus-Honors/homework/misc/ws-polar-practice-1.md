@@ -14,7 +14,9 @@ At $t=0$, $(x,y)=(0,3)$; at $t=\pi/2$, $(x,y)=(2,0)$. The written direction is *
 
 > [!warning] Correction
 > Increasing $t$ moves from the top of the ellipse $(0,3)$ to the right $(2,0)$, so the direction is **clockwise**. The arrows on the original sketch also point clockwise.
-![[assets/ws-polar-practice-1-q1-ellipse-direction.jpg]]
+![[assets/precalc_4-polar-ellipse.svg|Polar ellipse]]
+
+Ellipse regenerated from $x=2\sin t$, $y=3\cos t$. Arrows follow increasing $t$ clockwise, preserving the original sketch’s arrow direction and the existing correction to the written phrase.
 
 ## 2. Convert polar coordinates to rectangular coordinates
 
