@@ -13,7 +13,7 @@ engine. This repository owns content and site configuration, not a Svelte app.
   folder index pages useful and connect related notes with links.
 - Publishing code belongs in `twangodev/twiki`, locally at `../twiki`. Follow its
   AGENTS.md when changing the engine. Never patch installed/generated sources.
-- `.twiki/` and `node_modules/` are generated and must not be committed.
+- `build/twiki/`, legacy `.twiki/`, and `node_modules/` are generated and must not be committed.
 - Run `bun run check` and `bun run build` before committing publishing changes.
 - Use incremental Conventional Commits. Do not push unless explicitly requested.
 

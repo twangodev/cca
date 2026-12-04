@@ -1,12 +1,12 @@
 {
   "version": 1,
   "contentDir": "content",
-  "discovery": "filesystem",
+  "discovery": "git",
   "publication": "public",
   "site": {
     "name": "CCA Guide",
     "title": "CCA Guide",
-    "url": "http://127.0.0.1:4175",
+    "url": "https://cca.twango.dev",
     "description": "Courses, calculators, and reference material from California Crosspoint Academy.",
     "author": {
       "name": "James Ding",
@@ -71,6 +71,12 @@
         "fallback": "Unassigned"
       }
     }
+  },
+  "cloudflare": {
+    "name": "cca",
+    "workers_dev": false,
+    "preview_urls": false,
+    "routes": [{ "pattern": "cca.twango.dev", "custom_domain": true }]
   },
   "$schema": "./node_modules/@twango/twiki/cli/twiki.schema.json"
 }

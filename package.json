@@ -7,10 +7,12 @@
     "twiki": "twiki",
     "dev": "twiki dev -- --host 127.0.0.1",
     "check": "twiki check",
+    "check:links": "twiki check --links",
     "build": "twiki build --target cloudflare",
-    "preview": "twiki preview -- --port 4175"
+    "preview": "twiki preview -- --port 4175",
+    "deploy": "twiki deploy"
   },
   "devDependencies": {
-    "@twango/twiki": "file:../twiki"
+    "@twango/twiki": "0.11.1"
   }
 }
