@@ -21,6 +21,18 @@ jobs:
       name: production
       url: https://cca.twango.dev
     steps:
+      - name: Verify Cloudflare custom domain
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        shell: bash
+        run: |
+          curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains?service=cca&environment=production" | jq -e '.success and ([.result[].hostname] == ["cca.twango.dev"])'
+      - name: Free runner space for archive packaging
+        shell: bash
+        run: |
+          sudo rm -rf -- /usr/local/lib/android/sdk
+          df -h "$GITHUB_WORKSPACE"
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
@@ -47,7 +59,6 @@ jobs:
         run: |
           api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers"
           authorization="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
-          curl -fsS -H "$authorization" "$api/domains?service=cca&environment=production" | jq -e '.success and ([.result[].hostname] == ["cca.twango.dev"])'
           endpoints=$(curl -fsS -H "$authorization" "$api/scripts/cca/subdomain")
           if ! jq -e '.success and (.result.enabled == false and .result.previews_enabled == false)' <<< "$endpoints" > /dev/null; then
             curl -fsS -H "$authorization" -H 'Content-Type: application/json' -d '{"enabled":false,"previews_enabled":false}' "$api/scripts/cca/subdomain" | jq -e '.success and (.result.enabled == false and .result.previews_enabled == false)'
